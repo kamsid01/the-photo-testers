@@ -747,10 +747,37 @@
         "cls": ""
       },
       {
+        "type": "h3",
+        "text": "Can Aftershoot run on an older laptop?",
+        "id": "can-aftershoot-run-on-an-older-laptop"
+      },
+      {
         "type": "p",
         "runs": [
           {
-            "t": "The trade-off is that your computer does the work, so it leans on your hardware. Aftershoot recommends 16GB of RAM and benefits from a dedicated GPU. On an older laptop, a big wedding will tie up your machine for a while."
+            "t": "Yes, in many cases—provided your Windows or macOS laptop meets Aftershoot’s documented minimum of "
+          },
+          {
+            "t": "8 GB of RAM and a relatively recent CPU",
+            "b": 1
+          },
+          {
+            "t": " ("
+          },
+          {
+            "t": "Aftershoot technical FAQ",
+            "href": "https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot",
+            "ext": true
+          },
+          {
+            "t": "). Because routine culling and editing run locally on your machine, older hardware may run slower on large galleries, and Aftershoot specifically warns that "
+          },
+          {
+            "t": "preview rendering and retouching may not work reliably on systems using Intel Integrated Graphics (iGPU) or GPUs with less than 2 GB of VRAM",
+            "b": 1
+          },
+          {
+            "t": ". Aftershoot’s technical FAQ lists those minimum requirements rather than publishing a separate 16 GB recommended tier, and lets you adjust how much processing power the app uses—so testing a real shoot during the 30-day free trial is the most reliable way to check how your laptop handles previews and retouching."
           }
         ],
         "cls": ""
@@ -12766,10 +12793,93 @@
         "cls": ""
       },
       {
+        "type": "h3",
+        "text": "Which photography CRM can send an email reminder before a shoot?",
+        "id": "which-photography-crm-can-send-an-email-reminder-before-a-shoot"
+      },
+      {
         "type": "p",
         "runs": [
           {
-            "t": "Crucially, Dubsado's built-in scheduler is not available on its Starter tier ($35/mo monthly or $335/yr annual). To embed interactive client booking calendars, automate confirmation emails, or attach questionnaires to appointments, photographers must subscribe to Dubsado Premier at $55/month billed monthly or $525/year billed annually."
+            "t": "Dubsado can automate pre-session email reminders for booked shoots, though both schedulers and flows require a "
+          },
+          {
+            "t": "Dubsado Premier plan",
+            "b": 1
+          },
+          {
+            "t": " ($55/month billed monthly or $525/year billed annually; Starter workspaces cannot access schedulers or flows—"
+          },
+          {
+            "t": "Dubsado scheduler flow documentation",
+            "href": "https://help.dubsado.com/en/articles/15546581-send-a-scheduler-in-a-flow",
+            "ext": true
+          },
+          {
+            "t": "). To set up a reminder for a shoot booked through Dubsado’s scheduler:"
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Open "
+            },
+            {
+              "t": "Events → Scheduler templates",
+              "b": 1
+            },
+            {
+              "t": " and select your scheduler template."
+            }
+          ],
+          [
+            {
+              "t": "Go to "
+            },
+            {
+              "t": "Advanced → Reminders → Add a reminder",
+              "b": 1
+            },
+            {
+              "t": " ("
+            },
+            {
+              "t": "Dubsado advanced scheduler settings",
+              "href": "https://help.dubsado.com/en/articles/15546571-advanced-scheduler-settings",
+              "ext": true
+            },
+            {
+              "t": ")."
+            }
+          ],
+          [
+            {
+              "t": "Choose the email template you want sent before the session."
+            }
+          ],
+          [
+            {
+              "t": "Set the send time—for example, "
+            },
+            {
+              "t": "24 hours before the appointment",
+              "b": 1
+            },
+            {
+              "t": " (an adjustable example; Dubsado supports minutes, hours, days, weeks, or months, and new reminders start at 1 hour before)."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Dubsado sends a confirmation when the client books. If the appointment is rescheduled, pending reminders move to the new time. Dubsado skips any reminder whose new send time has already passed and does not resend reminders the client already received."
           }
         ],
         "cls": ""
@@ -12804,7 +12914,7 @@
           ],
           [
             {
-              "t": "Free trial with no time limit (capped at a few clients)"
+              "t": "21-day free trial with unlimited clients and projects"
             }
           ]
         ],
