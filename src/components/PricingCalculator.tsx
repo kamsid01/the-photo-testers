@@ -379,6 +379,21 @@ export function PricingCalculator() {
                       step={f.sliderStep || f.inputStep}
                       value={f.sliderVal}
                       onChange={(e) => updateField(f.k, e.target.value)}
+                      onKeyDown={(e) => {
+                        if (f.k !== 'take') return;
+                        const delta =
+                          e.key === 'ArrowRight' || e.key === 'ArrowUp'
+                            ? 1000
+                            : e.key === 'ArrowLeft' || e.key === 'ArrowDown'
+                            ? -1000
+                            : 0;
+                        if (!delta) return;
+                        e.preventDefault();
+                        const current = Number(f.value);
+                        const base = Number.isFinite(current) ? current : f.sliderVal;
+                        const nextVal = Math.min(f.sMax!, Math.max(f.sMin!, base + delta));
+                        updateField(f.k, String(nextVal));
+                      }}
                       className="flex-1 min-w-0 h-8 accent-[#3159D7] cursor-pointer"
                     />
                   )}

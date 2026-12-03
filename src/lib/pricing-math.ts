@@ -136,7 +136,7 @@ export function getPricingFieldSpecs(cur: Currency): PricingFieldSpec[] {
       min: 1,
       max: 1000000,
       inputStep: 1,
-      sliderStep: 5000,
+      sliderStep: 1,
       sMin: 10000,
       sMax: 150000,
       check: (v) =>
@@ -177,7 +177,7 @@ export function getPricingFieldSpecs(cur: Currency): PricingFieldSpec[] {
       min: 0,
       max: 1000000,
       inputStep: 1,
-      sliderStep: 500,
+      sliderStep: 1,
       check: (v) =>
         v < 0
           ? 'Costs can’t be negative.'
