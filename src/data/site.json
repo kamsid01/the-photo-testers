@@ -113,6 +113,38 @@
   ],
   "articles": [
     {
+      "slug": "lightroom-vs-lightroom-classic",
+      "short": "Lightroom vs Lightroom Classic",
+      "metaTitle": "Lightroom vs Lightroom Classic for Wedding Photographers",
+      "metaDescription": "Choose Lightroom or Lightroom Classic for wedding work. Compare local and cloud storage, Smart Previews, AI editing handoffs and a 70 GB wedding example.",
+      "cat": "ai-culling-editing",
+      "type": "comparison",
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "checked": "December 2026",
+      "img": null,
+      "vs": [
+        "Lightroom",
+        "Lightroom Classic"
+      ],
+      "summary": "Choose Lightroom or Lightroom Classic for wedding work. Compare local and cloud storage, Smart Previews, AI editing handoffs and a 70 GB wedding example.",
+      "evidence": "research",
+      "chooseIf": [
+        {
+          "name": "Lightroom Classic",
+          "text": "your wedding archive lives on drives, you deliver from the studio or send catalogs to an editor, and you want a predictable way to get from cards to full-resolution delivery with Smart Previews away from the desk."
+        },
+        {
+          "name": "Lightroom",
+          "text": "you are a solo photographer who wants the same cloud originals within reach on desktop, tablet, and phone, or you want to browse a local folder in the Local tab and Copy to Cloud only selected sneak peeks."
+        }
+      ],
+      "alts": [
+        "aftershoot-vs-imagen",
+        "best-ai-culling-editing-software"
+      ]
+    },
+    {
       "slug": "aftershoot-vs-evoto",
       "short": "Aftershoot vs Evoto",
       "metaTitle": "Aftershoot vs Evoto (2026): Pricing, Retouching, Culling Compared",
