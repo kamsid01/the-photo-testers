@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const url = `https://www.thephototesters.com/category/${slug}`;
   const title = `${c.name} — Reviews, Comparisons & Guides | The Photo Testers`;
-  const description = c.desc || c.liveDesc;
+  const description = c.metaDescription || c.desc || c.liveDesc;
 
   const isDeveloping = !c.published;
 

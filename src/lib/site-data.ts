@@ -91,6 +91,7 @@ export interface CategoryData {
   title: string;
   desc: string;
   liveDesc?: string;
+  metaDescription?: string;
   status: string;
   img?: string;
   startHere?: string;
