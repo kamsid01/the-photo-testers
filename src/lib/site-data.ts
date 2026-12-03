@@ -67,6 +67,7 @@ export interface ArticleSummary {
   short: string;
   title: string;
   metaTitle?: string;
+  metaDescription?: string;
   href: string;
   summary: string;
   readMins: number;
@@ -253,6 +254,7 @@ export function getSiteData(): SiteData {
         img: thumbnail,
         title: c.title,
         metaTitle: (a as any).metaTitle || (c as any).metaTitle || undefined,
+        metaDescription: (a as any).metaDescription || undefined,
         href: `/${a.slug}`,
         typeLabel: typesMap[a.type],
         catName: catBy[a.cat].name,

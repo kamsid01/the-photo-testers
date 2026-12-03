@@ -23,16 +23,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const canonicalUrl = `https://www.thephototesters.com/${slug}`;
+  const metaDesc = a.metaDescription || a.summary;
 
   return {
     title: a.metaTitle || a.title,
-    description: a.summary,
+    description: metaDesc,
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
       title: a.metaTitle || a.title,
-      description: a.summary,
+      description: metaDesc,
       type: 'article',
       url: canonicalUrl,
       images: [
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     twitter: {
       card: 'summary_large_image',
       title: a.title,
-      description: a.summary,
+      description: metaDesc,
       images: [a.img ? (a.img.startsWith('/') ? a.img : `/${a.img}`) : `/og/default.jpg`],
     },
   };

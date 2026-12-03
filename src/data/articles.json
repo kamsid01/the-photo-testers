@@ -6476,7 +6476,7 @@
   },
   "aftershoot-vs-imagen": {
     "title": "Aftershoot vs Imagen for Wedding Photographers: Pricing and Offline Editing",
-    "meta": "By The Photo Testers team · Published July 2026 · Updated November 24, 2026 · 10 min read",
+    "meta": "By The Photo Testers team · Published July 2026 · Updated December 3, 2026 · 10 min read",
     "disclosure": "We evaluate tools through structured research, published vendor benchmarks, and verified user feedback. Some links below are affiliate links.",
     "blocks": [
       {
@@ -6984,7 +6984,7 @@
             "b": 1
           },
           {
-            "t": " Your images remain on your computer for routine work (uploads occur only if you enable album-level learning or train a custom editing profile), you can work on a plane or at a venue with bad wifi, and there is no upload wait. The trade-off is that your machine does the work, and Aftershoot wants 16GB of RAM as a minimum."
+            "t": " Your images remain on your computer for routine work (uploads occur only if you enable album-level learning or train a custom editing profile), you can work on a plane or at a venue with bad wifi, and there is no upload wait. The trade-off is that your machine does the work: Aftershoot lists 8 GB of RAM and a relatively recent CPU as its minimum, and warns that some integrated or low-memory GPUs can limit previews and retouching."
           }
         ],
         "cls": ""
@@ -9473,7 +9473,7 @@
   },
   "best-crm-wedding-photographers": {
     "title": "Best CRM for Wedding Photographers (2026)",
-    "meta": "By The Photo Testers · Updated June 2026 · 8 min read",
+    "meta": "By The Photo Testers · Updated December 2026 · 8 min read",
     "disclosure": "We evaluate tools through structured research, verified user feedback, and published vendor specifications. Some links below are affiliate links.",
     "blocks": [
       {
@@ -10181,6 +10181,402 @@
         "text": "View Táve",
         "href": "https://tave.com",
         "ext": 1
+      },
+      {
+        "type": "h2",
+        "text": "Which photography CRMs support two-way texting?",
+        "id": "which-photography-crms-support-two-way-texting"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Among the five CRMs shortlisted here, "
+          },
+          {
+            "t": "HoneyBook",
+            "b": 1
+          },
+          {
+            "t": " and "
+          },
+          {
+            "t": "Táve (now VSCO Workspace)",
+            "b": 1
+          },
+          {
+            "t": " support two-way texting inside the CRM—HoneyBook through its paid Business Phone & SMS add-on and VSCO Workspace through a connected Quo (formerly OpenPhone) account—but both are currently limited to "
+          },
+          {
+            "t": "US and Canada",
+            "b": 1
+          },
+          {
+            "t": " sender numbers. For "
+          },
+          {
+            "t": "UK",
+            "b": 1
+          },
+          {
+            "t": " wedding photographers, none of the five currently offers a verified native two-way CRM SMS inbox: "
+          },
+          {
+            "t": "Studio Ninja",
+            "b": 1
+          },
+          {
+            "t": " drafts SMS or WhatsApp follow-ups that open in your own phone’s messaging app, "
+          },
+          {
+            "t": "Dubsado",
+            "b": 1
+          },
+          {
+            "t": " requires its Premier plan plus Zapier and an external SMS provider such as Twilio, and "
+          },
+          {
+            "t": "Pixieset Studio",
+            "b": 1
+          },
+          {
+            "t": " documents email in its Studio Manager Inbox without a verified native two-way SMS inbox."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "How to read the labels below: ",
+            "b": 1
+          },
+          {
+            "t": "Two-way in CRM",
+            "b": 1
+          },
+          {
+            "t": " logs client text replies inside your CRM project or contact thread; "
+          },
+          {
+            "t": "Device app handoff",
+            "b": 1
+          },
+          {
+            "t": " drafts the text in the CRM but sends and receives through your own phone or WhatsApp; "
+          },
+          {
+            "t": "Reminder only",
+            "b": 1
+          },
+          {
+            "t": " sends automated one-way alerts; "
+          },
+          {
+            "t": "Via external service",
+            "b": 1
+          },
+          {
+            "t": " relies on Zapier and a separate SMS provider; and "
+          },
+          {
+            "t": "Email documented",
+            "b": 1
+          },
+          {
+            "t": " means email is documented while a native two-way SMS inbox could not be verified."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "CRM"
+            }
+          ],
+          [
+            {
+              "t": "Texting and replies"
+            }
+          ],
+          [
+            {
+              "t": "US/UK and required plan"
+            }
+          ],
+          [
+            {
+              "t": "Fees and source"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "HoneyBook",
+                "b": 1
+              }
+            ],
+            [
+              {
+                "t": "Two-way in CRM (add-on) + automated reminders. ",
+                "b": 1
+              },
+              {
+                "t": "Business Phone & SMS gives a dedicated number; client SMS replies stay in the HoneyBook project timeline alongside emails and files. Separately, automated one-way meeting and payment SMS reminders send to opted-in clients."
+              }
+            ],
+            [
+              {
+                "t": "US & Canada only",
+                "b": 1
+              },
+              {
+                "t": " for Business Phone & SMS (not available for UK accounts). Business Phone & SMS works with "
+              },
+              {
+                "t": "any HoneyBook plan, including Starter",
+                "b": 1
+              },
+              {
+                "t": "; separate automated meeting and payment SMS reminders require Essentials or Premium (2FA SMS is on all plans)."
+              }
+            ],
+            [
+              {
+                "t": "$8/mo (300 SMS), $15/mo (700), or $20/mo (1,000); inbound and outbound texts count (1 voice min = 1 SMS), and HoneyBook automatically purchases another bundle at your current tier when credits reach zero. "
+              },
+              {
+                "t": "HoneyBook Business Messaging",
+                "href": "https://www.honeybook.com/product/business-messaging"
+              },
+              {
+                "t": " · "
+              },
+              {
+                "t": "Business Phone & SMS",
+                "href": "https://help.honeybook.com/en/articles/15123809-getting-started-with-business-phone-sms"
+              },
+              {
+                "t": " · "
+              },
+              {
+                "t": "SMS reminders",
+                "href": "https://help.honeybook.com/en/articles/8507445-send-automated-sms-reminders-to-clients"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Táve (VSCO Workspace)",
+                "b": 1
+              }
+            ],
+            [
+              {
+                "t": "Two-way in CRM via connected phone provider. ",
+                "b": 1
+              },
+              {
+                "t": "Connects a Quo (formerly OpenPhone) account to send and receive texts; client replies sync to the job’s Messages tab, the contact’s address book profile, and the Messages sidebar."
+              }
+            ],
+            [
+              {
+                "t": "US & Canada sender numbers; UK outgoing SMS N/A. ",
+                "b": 1
+              },
+              {
+                "t": "VSCO confirms Quo issues US or Canadian business numbers; Quo separately lists outgoing SMS to the UK as N/A on its UK rate page. Requires VSCO Workspace plus a Quo Starter or Business account; legacy Táve plan eligibility is not confirmed in public documentation."
+              }
+            ],
+            [
+              {
+                "t": "Separate Quo plan plus $0.01 per outgoing API segment (up to 160 standard characters) billed by Quo. "
+              },
+              {
+                "t": "VSCO Workspace Quo setup",
+                "href": "https://help.workspace.vsco.co/en/articles/13253134-setting-up-a-quo-openphone-integration-for-text-messaging"
+              },
+              {
+                "t": " · "
+              },
+              {
+                "t": "Sending & receiving texts",
+                "href": "https://help.workspace.vsco.co/en/articles/13253234-sending-and-receiving-text-messages"
+              },
+              {
+                "t": " · "
+              },
+              {
+                "t": "Quo UK rates",
+                "href": "https://www.quo.com/rate/united-kingdom"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Studio Ninja",
+                "b": 1
+              }
+            ],
+            [
+              {
+                "t": "Device app handoff (SMS & WhatsApp). ",
+                "b": 1
+              },
+              {
+                "t": "Drafts personalized follow-ups with variables after sending an email, quote, contract, questionnaire, or invoice, then opens your phone’s SMS or WhatsApp / WhatsApp Business app to send. Client replies return to your own phone or WhatsApp, not a CRM inbox."
+              }
+            ],
+            [
+              {
+                "t": "US & UK supported",
+                "b": 1
+              },
+              {
+                "t": " via your own mobile carrier or WhatsApp. Included with your Studio Ninja subscription (no Pro vs. Master tier restriction is stated in release notes)."
+              }
+            ],
+            [
+              {
+                "t": "$0 / £0 extra to Studio Ninja (standard mobile carrier or WhatsApp terms apply). "
+              },
+              {
+                "t": "Studio Ninja SMS & WhatsApp Follow-ups",
+                "href": "https://help.studioninja.co/en/articles/14192029-what-s-new-in-studio-ninja"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Dubsado",
+                "b": 1
+              }
+            ],
+            [
+              {
+                "t": "Via external service only. ",
+                "b": 1
+              },
+              {
+                "t": "No native SMS inbox or built-in text reminders; native messaging is email and the client portal. Outbound SMS requires Zapier plus an external provider such as Twilio, and client replies go to that external provider rather than the Dubsado project thread."
+              }
+            ],
+            [
+              {
+                "t": "US & UK depend on SMS provider",
+                "b": 1
+              },
+              {
+                "t": " (e.g., Twilio). Requires Dubsado Premier for Zapier access; Starter does not include Zapier."
+              }
+            ],
+            [
+              {
+                "t": "Separate Zapier and SMS provider (e.g., Twilio) fees. "
+              },
+              {
+                "t": "Dubsado Premier features",
+                "href": "https://www.dubsado.com/pricing"
+              },
+              {
+                "t": " · "
+              },
+              {
+                "t": "Upgrade to Premier",
+                "href": "https://help.dubsado.com/en/articles/15920718-upgrade-to-the-premier-plan"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Pixieset Studio",
+                "b": 1
+              }
+            ],
+            [
+              {
+                "t": "Email documented. ",
+                "b": 1
+              },
+              {
+                "t": "Studio Manager documents email. We could not verify a native two-way SMS inbox."
+              }
+            ],
+            [
+              {
+                "t": "US & UK email",
+                "b": 1
+              },
+              {
+                "t": " across all Studio Manager plans; native two-way SMS not verified in either region."
+              }
+            ],
+            [
+              {
+                "t": "Pixieset documents email in Studio Manager. We could not verify a native SMS add-on or its pricing. "
+              },
+              {
+                "t": "Pixieset Studio Manager Inbox",
+                "href": "https://help.pixieset.com/hc/en-us/articles/24756455905037-Managing-Client-Communication-with-Inbox"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "In practice, one-way reminders and two-way texting solve different wedding-day problems. A "
+          },
+          {
+            "t": "one-way reminder",
+            "b": 1
+          },
+          {
+            "t": " is enough to nudge a couple 24 hours before an engagement shoot or flag an upcoming deposit due date. "
+          },
+          {
+            "t": "Two-way texting",
+            "b": 1
+          },
+          {
+            "t": " matters when a couple texts back about a venue gate code, a rain backup, or a 15-minute arrival change and you want that reply logged in the same project record instead of buried on your personal phone."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If you do not need two-way texting and only want reliable automated shoot nudges across both US and UK clients, see how to "
+          },
+          {
+            "t": "set up a pre-session email reminder",
+            "href": "/photography-crm-built-in-scheduler#which-photography-crm-can-send-an-email-reminder-before-a-shoot"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "SMS capabilities, regional availability, and pricing verified December 2, 2026 against official vendor documentation.",
+            "i": 1
+          }
+        ]
       },
       {
         "type": "h2",
