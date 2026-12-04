@@ -89,6 +89,7 @@ export interface CategoryData {
   slug: string;
   name: string;
   title: string;
+  metaTitle?: string;
   desc: string;
   liveDesc?: string;
   metaDescription?: string;

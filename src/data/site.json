@@ -60,7 +60,8 @@
         "AI culling and editing software automates the slowest parts of post-production: selecting the keepers from thousands of shots, applying your editing style across a whole gallery, and retouching portraits. Used well, these tools cut hours off every wedding or portrait session.",
         "It helps to be clear about three different jobs. Culling is picking the best frames and removing blinks, blurs and duplicates. Editing is applying your color and tone across the set. Retouching is the close-up work on skin, glare and backgrounds. Some tools are excellent at one of these; some do all three. When comparing, weigh culling accuracy, editing quality (skin tones especially), whether the tool runs offline or in the cloud, and the pricing model, a flat monthly fee versus per-photo pricing changes the cost a lot depending on your volume."
       ],
-      "metaDescription": "Compare AI culling and editing software for photographers. Find out which tools work offline, what they cost, and how Aftershoot and Imagen handle large shoots."
+      "metaDescription": "Compare AI culling and editing software for photographers. Find out which tools work offline, what they cost, and how Aftershoot and Imagen handle large shoots.",
+      "metaTitle": "AI Culling & Editing Software Guides | The Photo Testers"
     },
     {
       "slug": "booking-scheduling",
@@ -215,7 +216,8 @@
       "evidence": "editorial",
       "pull": "What used to be hours of manual sorting becomes a review rather than a search.",
       "updated": "2026-10-29",
-      "checked": "October 2026"
+      "checked": "October 2026",
+      "metaTitle": "How AI Culling Changed Wedding Post-Production & Its Limits"
     },
     {
       "slug": "aftershoot-review",
@@ -417,7 +419,7 @@
       "checked": "October 2026",
       "from": "FilterPixel",
       "updated": "2026-11-25",
-      "metaTitle": "FilterPixel Alternatives for Photographers (2026): Offline Speed, Pricing & Migration"
+      "metaTitle": "FilterPixel Alternatives (2026): Speed, Pricing & Migration"
     },
     {
       "slug": "aftershoot-vs-imagen",

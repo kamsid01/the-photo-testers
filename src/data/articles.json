@@ -3901,7 +3901,15 @@
         "type": "p",
         "runs": [
           {
-            "t": "Aftershoot needs Windows 10+ or macOS 11+, 8 to 16GB of RAM (16GB recommended), and a dedicated GPU makes a real difference in speed. That's the honest catch: because it runs locally, a big wedding on an older laptop will tie up your machine for a while. On a well-specced desktop, though, it's quick and the all-in-one workflow is genuinely convenient."
+            "t": "Aftershoot's documented minimum is 8 GB of RAM and a relatively recent CPU ("
+          },
+          {
+            "t": "Aftershoot technical FAQ",
+            "href": "https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot",
+            "ext": true
+          },
+          {
+            "t": "), though 16 GB is more comfortable for large RAW batches and a dedicated GPU helps with speed. That's the honest catch: because it runs locally, a big wedding on an older laptop will tie up your machine for a while. On a well-specced desktop, though, it's quick and the all-in-one workflow is genuinely convenient."
           }
         ],
         "cls": ""
@@ -3934,7 +3942,7 @@
         "cons": [
           [
             {
-              "t": "Speed depends on your hardware; wants 16GB RAM"
+              "t": "Speed depends on your hardware (8 GB RAM minimum; 16 GB more comfortable for large RAW batches)"
             }
           ],
           [
@@ -5831,7 +5839,15 @@
         "type": "p",
         "runs": [
           {
-            "t": "The honest trade-off versus FilterPixel: Aftershoot's culling uses a general model that learns from your behavior over time, whereas FilterPixel's DeepCull is pre-trained per genre and works from the first use. And because Aftershoot Completecesses locally, it leans on your hardware, so an older laptop will feel it."
+            "t": "The honest trade-off versus FilterPixel: Aftershoot's culling uses a general model that learns from your behavior over time, whereas FilterPixel's DeepCull is pre-trained per genre and works from the first use. And because Aftershoot processes files locally, it leans on your hardware: Aftershoot's documented minimum is 8 GB of RAM and a relatively recent CPU ("
+          },
+          {
+            "t": "Aftershoot technical FAQ",
+            "href": "https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot",
+            "ext": true
+          },
+          {
+            "t": "), though 16 GB is more comfortable for large RAW batches."
           }
         ],
         "cls": ""
@@ -5874,7 +5890,7 @@
           ],
           [
             {
-              "t": "Needs decent hardware (16GB RAM) since it runs locally"
+              "t": "Documented minimum is 8 GB RAM and a relatively recent CPU; 16 GB is more comfortable for large RAW batches"
             }
           ]
         ]

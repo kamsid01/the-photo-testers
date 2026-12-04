@@ -47,15 +47,19 @@ This project is configured with [IndexNow](https://www.indexnow.org/) to instant
 
 Whenever you push new posts or page updates:
 
-1. Wait for Vercel deployment to finish (so `sitemap.xml` is updated).
-2. Run the submission script:
+1. Wait for Vercel deployment to finish (so the changed URLs and key file are live).
+2. Submit only the genuinely changed canonical URL(s):
    ```bash
-   npm run indexnow
+   npm run indexnow -- https://www.thephototesters.com/filterpixel-alternatives
    ```
-   Or directly:
+   Or directly with Node:
    ```bash
-   node scripts/indexnow.mjs
+   node scripts/indexnow.mjs https://www.thephototesters.com/filterpixel-alternatives
+   ```
+   To explicitly submit every URL from `sitemap.xml` (cannot be combined with explicit URLs), pass `--all`:
+   ```bash
+   node scripts/indexnow.mjs --all
    ```
 
-The script will fetch the latest sitemap URLs and submit them to `https://api.indexnow.org/indexnow`.
+The script compares the downloaded key file bytes strictly against the UTF-8 bytes of the configured key, validates that every URL uses `https://www.thephototesters.com`, and POSTs only the specified URL(s) to `https://api.indexnow.org/indexnow`.
 

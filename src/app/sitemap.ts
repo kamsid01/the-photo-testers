@@ -24,7 +24,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
 
   const staticPages = Object.entries(staticPageDates).map(([route, dateStr]) => ({
-    url: `${baseUrl}${route}`,
+    url: route === '' ? `${baseUrl}/` : `${baseUrl}${route}`,
     lastModified: new Date(`${dateStr}T00:00:00.000Z`),
     changeFrequency: 'monthly' as const,
     priority: route === '' ? 1.0 : 0.8,

@@ -3,19 +3,23 @@
 /**
  * scripts/indexnow.mjs
  *
- * Submits all URLs from the site's sitemap to the IndexNow API.
+ * Submits changed canonical URLs (or --all sitemap URLs) to IndexNow.
  * Protocol reference: https://www.indexnow.org/documentation
+ *
+ * Usage:
+ *   npm run indexnow -- https://www.thephototesters.com/filterpixel-alternatives
+ *   node scripts/indexnow.mjs https://www.thephototesters.com/filterpixel-alternatives
+ *   node scripts/indexnow.mjs --all
  */
 
 const HOST = 'www.thephototesters.com';
 const KEY = '91de477695d340d9a5507098928c96ab';
+const KEY_BYTES = Buffer.from(KEY, 'utf8');
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
+const KEY_FETCH_URL = process.env.INDEXNOW_KEY_URL || KEY_LOCATION;
 const SITEMAP_URL = process.env.SITEMAP_URL || `https://${HOST}/sitemap.xml`;
-
-const ENDPOINTS = [
-  'https://api.indexnow.org/indexnow',
-  'https://yandex.com/indexnow',
-];
+const ENDPOINT = process.env.INDEXNOW_ENDPOINT || 'https://api.indexnow.org/indexnow';
+const USAGE = 'Usage: node scripts/indexnow.mjs <canonical-url...> | --all';
 
 function decodeXmlEntities(str) {
   return str
@@ -32,41 +36,41 @@ async function fetchSitemapUrls(sitemapUrl) {
   if (!response.ok) {
     throw new Error(`Failed to fetch sitemap (${response.status} ${response.statusText})`);
   }
-
   const xml = await response.text();
   const matches = [...xml.matchAll(/<loc>(.*?)<\/loc>/gs)];
-
   if (!matches.length) {
     throw new Error(`No <loc> entries found in sitemap at ${sitemapUrl}`);
   }
-
-  const urls = matches
-    .map(m => decodeXmlEntities(m[1].trim()))
-    .filter(Boolean);
-
-  // Deduplicate URLs
-  return Array.from(new Set(urls));
+  return Array.from(new Set(matches.map((m) => decodeXmlEntities(m[1].trim())).filter(Boolean)));
 }
 
 async function verifyKeyFile() {
-  console.log(`Verifying key file at: ${KEY_LOCATION}`);
-  try {
-    const res = await fetch(KEY_LOCATION);
-    const text = (await res.text()).trim();
-    if (res.status === 200 && text === KEY) {
-      console.log(`✓ Key file verified successfully (HTTP 200 OK)`);
-      return true;
-    } else {
-      console.warn(`⚠ Key file returned HTTP ${res.status}. Content: "${text.slice(0, 50)}"`);
-      return false;
-    }
-  } catch (err) {
-    console.warn(`⚠ Could not reach key file: ${err.message}`);
-    return false;
+  console.log(`Verifying key file at: ${KEY_FETCH_URL}`);
+  const res = await fetch(KEY_FETCH_URL, { redirect: 'manual' });
+  const downloadedBytes = Buffer.from(await res.arrayBuffer());
+  if (res.status === 200 && downloadedBytes.equals(KEY_BYTES)) {
+    console.log(`✓ Key file verified byte-for-byte (HTTP 200, exact ${downloadedBytes.length} UTF-8 bytes)`);
+    return true;
   }
+  console.error(
+    `✗ Key file verification failed: HTTP ${res.status}, received ${downloadedBytes.length} bytes (expected exact ${KEY_BYTES.length} UTF-8 bytes)`
+  );
+  return false;
 }
 
-async function submitToEndpoints(urls) {
+function validateUrls(urls) {
+  const valid = [];
+  for (const raw of urls) {
+    const parsed = new URL(raw);
+    if (parsed.protocol !== 'https:' || parsed.host !== HOST) {
+      throw new Error(`URL host mismatch: "${raw}" must use https://${HOST}`);
+    }
+    valid.push(parsed.href);
+  }
+  return Array.from(new Set(valid));
+}
+
+async function submitUrls(urls) {
   const payload = {
     host: HOST,
     key: KEY,
@@ -74,57 +78,47 @@ async function submitToEndpoints(urls) {
     urlList: urls,
   };
 
-  let successCount = 0;
+  console.log(`Submitting ${urls.length} URL(s) to ${ENDPOINT}`);
+  console.log(`Request payload: ${JSON.stringify(payload)}`);
 
-  for (const endpoint of ENDPOINTS) {
-    console.log(`Submitting ${urls.length} URLs to IndexNow endpoint: ${endpoint}...`);
+  const response = await fetch(ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'User-Agent': 'ThePhotoTesters-IndexNow/1.0 (+https://www.thephototesters.com)',
+    },
+    body: JSON.stringify(payload),
+  });
 
-    try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json; charset=utf-8',
-        },
-        body: JSON.stringify(payload),
-      });
+  const bodyText = await response.text();
+  console.log(`Response: HTTP ${response.status} ${response.statusText}${bodyText ? ` — ${bodyText}` : ''}`);
 
-      const bodyText = await response.text();
-
-      if (response.status === 200) {
-        console.log(`✓ Submission to ${endpoint} successful: HTTP 200 OK`);
-        successCount++;
-      } else if (response.status === 202) {
-        console.log(`✓ Submission to ${endpoint} accepted: HTTP 202 Accepted`);
-        successCount++;
-      } else {
-        console.warn(`⚠ Endpoint ${endpoint} returned HTTP ${response.status}: ${bodyText || response.statusText}`);
-      }
-    } catch (err) {
-      console.warn(`⚠ Error submitting to ${endpoint}: ${err.message}`);
-    }
-  }
-
-  if (successCount === 0) {
-    console.error(`✗ All IndexNow endpoint submissions failed.`);
+  if (response.status !== 200 && response.status !== 202) {
     process.exit(1);
-  } else {
-    console.log(`✓ Successfully submitted to ${successCount} IndexNow endpoint(s). URLs are synced across search engines.`);
   }
 }
 
 async function main() {
-  console.log('--- IndexNow Submission Tool ---');
-  await verifyKeyFile();
+  const args = process.argv.slice(2);
+  const flags = args.filter((a) => a.startsWith('--'));
+  const unknownFlags = flags.filter((f) => f !== '--all');
+  const useAll = flags.includes('--all');
+  const cliUrls = args.filter((a) => !a.startsWith('--'));
 
-  const urls = await fetchSitemapUrls(SITEMAP_URL);
-  console.log(`Extracted ${urls.length} URLs from sitemap:`);
-  urls.forEach((u, i) => console.log(`  [${i + 1}] ${u}`));
+  if (unknownFlags.length > 0 || (useAll && cliUrls.length > 0) || (!useAll && cliUrls.length === 0)) {
+    console.error(USAGE);
+    process.exit(1);
+  }
 
-  await submitToEndpoints(urls);
-  console.log('--- Done ---');
+  const keyOk = await verifyKeyFile();
+  if (!keyOk) process.exit(1);
+
+  const rawUrls = useAll ? await fetchSitemapUrls(SITEMAP_URL) : cliUrls;
+  const urls = validateUrls(rawUrls);
+  await submitUrls(urls);
 }
 
 main().catch((err) => {
-  console.error('Fatal error:', err);
+  console.error('Fatal error:', err.message || err);
   process.exit(1);
 });
