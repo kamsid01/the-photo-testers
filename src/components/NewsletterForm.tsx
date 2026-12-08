@@ -161,12 +161,19 @@ export function NewsletterForm() {
           err
         ) : (
           <>
-            Occasional updates. Request removal at any time via the form on{' '}
+            We use your email to send editorial updates. Request removal through our{' '}
             <Link
               href="/contact"
               style={{ color: '#20221F', textDecoration: 'underline' }}
             >
-              /contact
+              Contact form
+            </Link>
+            . Read our{' '}
+            <Link
+              href="/privacy"
+              style={{ color: '#20221F', textDecoration: 'underline' }}
+            >
+              Privacy Policy
             </Link>
             .
           </>

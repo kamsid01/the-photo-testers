@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { getSiteData } from '@/lib/site-data';
+import { CookieSettingsButton } from '@/components/CookieSettingsButton';
 
 const site = getSiteData();
 
@@ -17,7 +18,7 @@ export function Footer() {
         style={{
           maxWidth: '1280px',
           margin: '0 auto',
-          padding: '56px clamp(16px,4vw,40px) 32px',
+          padding: '56px clamp(16px,4vw,40px) 36px',
         }}
       >
         <div
@@ -205,11 +206,11 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/affiliate-disclosure"
+                  href="/contact"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
                 >
-                  Affiliate disclosure
+                  Contact &amp; corrections
                 </Link>
               </li>
             </ul>
@@ -226,26 +227,56 @@ export function Footer() {
                 color: '#20221F',
               }}
             >
-              Contact
+              Legal
             </h2>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
-              <li>
-                <Link
-                  href="/contact"
-                  className="pt-hover-blue pt-hover-light-underline"
-                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
-                >
-                  Contact &amp; corrections
-                </Link>
-              </li>
               <li>
                 <Link
                   href="/privacy"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
                 >
-                  Privacy
+                  Privacy Policy
                 </Link>
+              </li>
+              <li>
+                <Link
+                  href="/terms"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
+                >
+                  Terms of Use
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/cookies"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
+                >
+                  Cookie Policy
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/legal"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
+                >
+                  Legal Notice
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/affiliate-disclosure"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
+                >
+                  Affiliate Disclosure
+                </Link>
+              </li>
+              <li>
+                <CookieSettingsButton variant="footer-link" />
               </li>
             </ul>
           </div>

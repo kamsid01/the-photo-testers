@@ -1,6 +1,16 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      { source: '/terms-and-conditions', destination: '/terms', permanent: true },
+      { source: '/terms-of-service', destination: '/terms', permanent: true },
+      { source: '/terms-of-use', destination: '/terms', permanent: true },
+      { source: '/cookie-policy', destination: '/cookies', permanent: true },
+      { source: '/legal-notice', destination: '/legal', permanent: true },
+      { source: '/legal-services', destination: '/legal', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

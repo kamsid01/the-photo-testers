@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { InfoLayout } from '@/components/info/InfoLayout';
+import { CookieSettingsButton } from '@/components/CookieSettingsButton';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | The Photo Testers',
@@ -38,76 +39,88 @@ export default function PrivacyPage() {
     <InfoLayout currentPage="privacy">
       <header className="mb-7">
         <h1 className="m-0 mb-2.5 font-serif font-medium text-[clamp(36px,4.4vw,52px)] leading-[1.05] tracking-[-0.015em] text-[#20221F]">
-          Privacy policy
+          Privacy Policy
         </h1>
-        <p className="m-0 text-[15px] text-[#60645F]">Last updated: November 2026</p>
+        <p className="m-0 text-[15px] text-[#60645F]">Last updated: December 8, 2026</p>
       </header>
 
       <div className="text-[17.5px] leading-[1.68] text-[#20221F] font-sans">
-        <p className="m-0 mb-4 text-[#4A4E49]">
-          This policy explains what information The Photo Testers collects and how we use it. We keep our privacy policy concise and aligned with how the site actually works.
-        </p>
-
-        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
-          What we collect
-        </h2>
-        <p className="m-0 mb-3 text-[#4A4E49]">
-          <strong className="font-semibold text-[#20221F]">Email address and messages:</strong> only if you choose to subscribe to our newsletter or reach out via our contact form. We use it to send you new comparisons, tool updates, and pricing notifications or to reply to your inquiry. Nothing else. You can request removal from our update list at any time by submitting a request through our{' '}
-          <Link href="/contact" className="text-[#3159D7] underline hover:text-[#20221F]">
-            contact form
-          </Link>.
-        </p>
-        <p className="m-0 mb-3 text-[#4A4E49]">
-          <strong className="font-semibold text-[#20221F]">Interactive tools and share links:</strong> our calculators, cost comparisons, and culling finder run entirely in your browser. Numbers you enter (such as income targets, business costs, tax rates, shoot counts, hours, or edited photo volumes) are never stored on our servers or sent to analytics. When you explicitly create a custom share link, values are placed in the browser URL hash fragment (<code>#...</code>), which is not sent to our web server.
-        </p>
-        <p className="m-0 mb-3 text-[#4A4E49]">
-          <strong className="font-semibold text-[#20221F]">First-party measurement and server logs:</strong> we do not use third-party client-side analytics trackers (such as Google Analytics) and we do not set tracking cookies. We use a lightweight, cookie-free first-party event endpoint (<code>/api/track</code>) to count aggregated site visits, calculator completions (counted once per session without recording your numbers), share-link copies, and partner widget click-throughs (recording only the event name, page path, and referring partner/domain). Our web hosting infrastructure may also retain standard technical access logs for security and reliability.
-        </p>
-        <p className="m-0 mb-4 text-[#4A4E49]">
-          <strong className="font-semibold text-[#20221F]">Cookies and affiliate links:</strong> our site does not set advertising or tracking cookies. When you click an outbound commercial link to a software vendor, the destination vendor or its affiliate network may set a referral cookie under its own privacy policy to attribute a commission.
-        </p>
-
-        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
-          How we use it
+        <h2 className="mt-[1.2em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
+          Who we are and how to reach us
         </h2>
         <p className="m-0 mb-4 text-[#4A4E49]">
-          We use submitted contact and newsletter information solely to reply to inquiries and manage update requests. We never sell, rent, or trade your personal data to third parties.
-        </p>
-
-        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
-          Third-party services
-        </h2>
-        <p className="m-0 mb-2.5 text-[#4A4E49]">
-          The following third-party services handle specific site functions under their own privacy policies:
-        </p>
-        <ul className="m-0 mb-4 pl-5 list-disc text-[#4A4E49] space-y-1.5">
-          <li>
-            <strong className="text-[#20221F]">Form delivery (FormSubmit):</strong> delivers messages submitted through the contact and newsletter forms to our editorial inbox.
-          </li>
-          <li>
-            <strong className="text-[#20221F]">Affiliate networks and vendors:</strong> when you click a commercial link to a vendor website, the destination platform may track the referral to assign commission.
-          </li>
-        </ul>
-
-        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
-          Your rights and choices
-        </h2>
-        <p className="m-0 mb-4 text-[#4A4E49]">
-          You have the right to request access to any personal data we hold about you, request corrections, or ask for complete deletion of your records. You can also opt out of email communications or request data removal at any time by submitting a request through our{' '}
-          <Link href="/contact" className="text-[#3159D7] underline hover:text-[#20221F]">
-            contact form
-          </Link>.
-        </p>
-
-        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
-          Contact
-        </h2>
-        <p className="m-0 text-[#4A4E49]">
-          Questions regarding your privacy or data protection? Reach out to us through our{' '}
+          The Photo Testers publishes software guides and tools for photographers. Use our{' '}
           <Link href="/contact" className="text-[#3159D7] underline hover:text-[#20221F]">
             Contact
           </Link>{' '}
-          page.
+          form for privacy questions, newsletter removal or requests about information you have
+          shared with us.
+        </p>
+
+        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
+          Contact and newsletter
+        </h2>
+        <p className="m-0 mb-4 text-[#4A4E49]">
+          When you contact us, we receive the name, email address, topic and message you submit so
+          our editorial team can respond. When you sign up for updates, we receive your email
+          address so we can manage your subscription. FormSubmit delivers these submissions to our
+          editorial inbox and documents that it retains a submission archive for 30 days separately
+          from our own inbox and update list. Sending a general inquiry does not subscribe you to
+          the newsletter. To leave the update list, use the{' '}
+          <Link href="/contact" className="text-[#3159D7] underline hover:text-[#20221F]">
+            Contact
+          </Link>{' '}
+          form. We never sell, rent, or trade your personal data to third parties.
+        </p>
+
+        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
+          Calculators and shared links
+        </h2>
+        <p className="m-0 mb-4 text-[#4A4E49]">
+          The calculators work in your browser. We exclude the financial and workflow figures you
+          enter from measurement events. If you create a custom share link, it can contain your
+          selected values in the part of the URL after the{' '}
+          <code className="text-[15.5px] bg-[#F1EFE9] px-1.5 py-0.5 rounded text-[#20221F]">#</code>{' '}
+          symbol. Someone you share the link with can see those values.
+        </p>
+
+        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
+          Optional measurement and hosting
+        </h2>
+        <p className="m-0 mb-4 text-[#4A4E49]">
+          With your permission, we record page visits and selected tool interactions using our own
+          measurement endpoint. An event can include its name, page path, time and referring domain
+          or partner code. We use these records to compile usage counts.{' '}
+          <CookieSettingsButton variant="inline-link" /> lets you change your choice. Our hosting
+          provider, Vercel, may separately process technical requests and access logs to deliver and
+          protect the site.
+        </p>
+
+        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
+          Cookies, browser storage and affiliate links
+        </h2>
+        <p className="m-0 mb-4 text-[#4A4E49]">
+          We remember your privacy choice in a first-party cookie. When optional measurement is
+          enabled, some tools also use temporary session storage to avoid double-counting. Our{' '}
+          <Link href="/cookies" className="text-[#3159D7] underline hover:text-[#20221F]">
+            Cookie Policy
+          </Link>{' '}
+          explains both. If you follow an affiliate link, the destination vendor or its network may
+          set a referral cookie under its own policy.
+        </p>
+
+        <h2 className="mt-[1.6em] mb-[0.5em] font-serif font-medium text-[28px] leading-[1.15] text-[#20221F]">
+          Your choices and rights
+        </h2>
+        <p className="m-0 text-[#4A4E49]">
+          You can decline or withdraw optional measurement through{' '}
+          <CookieSettingsButton variant="inline-link" />, request newsletter removal, or ask to
+          access, correct or delete personal information you have provided. Use the{' '}
+          <Link href="/contact" className="text-[#3159D7] underline hover:text-[#20221F]">
+            Contact
+          </Link>{' '}
+          form and tell us what you need. Other rights and complaint options may apply depending on
+          where you live.
         </p>
       </div>
     </InfoLayout>

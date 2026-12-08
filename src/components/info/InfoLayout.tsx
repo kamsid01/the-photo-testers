@@ -2,16 +2,27 @@ import React from 'react';
 import Link from 'next/link';
 
 interface InfoLayoutProps {
-  currentPage: 'about' | 'how-we-review' | 'affiliate-disclosure' | 'privacy' | 'contact';
+  currentPage:
+    | 'about'
+    | 'how-we-review'
+    | 'affiliate-disclosure'
+    | 'privacy'
+    | 'terms'
+    | 'cookies'
+    | 'legal'
+    | 'contact';
   children: React.ReactNode;
 }
 
 const NAV_ITEMS = [
   { href: '/about', label: 'About', key: 'about' },
   { href: '/how-we-review', label: 'How we review', key: 'how-we-review' },
-  { href: '/affiliate-disclosure', label: 'Affiliate disclosure', key: 'affiliate-disclosure' },
-  { href: '/privacy', label: 'Privacy', key: 'privacy' },
   { href: '/contact', label: 'Contact', key: 'contact' },
+  { href: '/privacy', label: 'Privacy Policy', key: 'privacy' },
+  { href: '/terms', label: 'Terms of Use', key: 'terms' },
+  { href: '/cookies', label: 'Cookie Policy', key: 'cookies' },
+  { href: '/legal', label: 'Legal Notice', key: 'legal' },
+  { href: '/affiliate-disclosure', label: 'Affiliate Disclosure', key: 'affiliate-disclosure' },
 ];
 
 export function InfoLayout({ currentPage, children }: InfoLayoutProps) {

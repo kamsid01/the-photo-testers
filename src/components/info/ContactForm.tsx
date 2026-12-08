@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, Suspense } from 'react';
+import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 
 type TopicKey = 'correction' | 'suggestion' | 'general';
@@ -285,7 +286,11 @@ function ContactFormInner() {
           {submitting ? 'Sending...' : 'Send message'}
         </button>
         <p className="m-0 text-[14px] text-[#60645F]">
-          Delivered straight to the editorial team.
+          We use these details to respond to your message. Read our{' '}
+          <Link href="/privacy" className="text-[#3159D7] underline hover:text-[#20221F]">
+            Privacy Policy
+          </Link>
+          .
         </p>
       </div>
     </form>
