@@ -173,10 +173,10 @@
             "href": "/photography-crm-vat-gdpr-europe"
           },
           {
-            "t": ", and the pricing models vary more than you would expect. If you want a plain-language comparison without the vendor spin, we keep one over at "
+            "t": ", and the pricing models vary more than you would expect. If you want a plain-language comparison without the vendor spin, we keep one in "
           },
           {
-            "t": "The Photo Testers",
+            "t": "our wedding photography CRM guide",
             "href": "/best-crm-wedding-photographers"
           },
           {
@@ -456,10 +456,10 @@
         "type": "p",
         "runs": [
           {
-            "t": "First, match the tool to your real bottleneck. Some tools are built for culling, some lean harder into editing, and the pricing models differ in ways that matter a lot depending on your volume: a flat monthly fee is very different from paying per photo once you are processing several big weddings a month. If you want a plain-language breakdown of how the main options compare, we put one together over at "
+            "t": "First, match the tool to your real bottleneck. Some tools are built for culling, some lean harder into editing, and the pricing models differ in ways that matter a lot depending on your volume: a flat monthly fee is very different from paying per photo once you are processing several big weddings a month. If you want a plain-language breakdown of how the main options compare, we put one together in "
           },
           {
-            "t": "The Photo Testers",
+            "t": "our AI culling and editing software guide",
             "href": "/best-ai-culling-editing-software"
           },
           {
@@ -553,7 +553,7 @@
   "aftershoot-review": {
     "title": "Aftershoot Review 2026: Is It Worth It for Photographers?",
     "meta": "By The Photo Testers team · Published September 28, 2026 · Updated November 24, 2026 · 8 min read",
-    "disclosure": "How we assess tools: we track each tool’s current pricing, features, and documentation, and weigh what verified users and independent reviewers report. Where we cite an accuracy or speed figure, we say who measured it. Some links below are affiliate links, which means we earn a commission if you sign up through them. It does not change what we write. Always confirm current pricing on the vendor’s own page.",
+    "disclosure": "How we assess tools: We track each tool’s current pricing, features, and documentation, and weigh what verified users and independent reviewers report. Where we cite an accuracy or speed figure, we say who measured it. Some links below are affiliate links, which means we earn a commission if you sign up through them. It does not change what we write. Always confirm current pricing on the vendor’s own page.",
     "blocks": [
       {
         "type": "box",
@@ -1014,6 +1014,35 @@
           {
             "t": "how AI culling changed wedding post-production",
             "href": "/how-ai-culling-changed-wedding-post-production"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "Aftershoot alternatives",
+            "href": "/aftershoot-alternatives"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "FilterPixel alternatives",
+            "href": "/filterpixel-alternatives"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "best AI culling and editing software",
+            "href": "/best-ai-culling-editing-software"
           },
           {
             "t": "."
@@ -1617,6 +1646,35 @@
           {
             "t": "Narrative Select alternatives",
             "href": "/narrative-select-alternatives"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "Aftershoot alternatives",
+            "href": "/aftershoot-alternatives"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "FilterPixel alternatives",
+            "href": "/filterpixel-alternatives"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "best AI culling and editing software",
+            "href": "/best-ai-culling-editing-software"
           },
           {
             "t": "."
@@ -3053,6 +3111,28 @@
           {
             "t": "Fylm.ai alternatives for color grading",
             "href": "/fylm-ai-alternatives"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "HoneyBook alternatives for photographers",
+            "href": "/honeybook-alternatives-photographers"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "photography CRM with a built-in scheduler",
+            "href": "/photography-crm-built-in-scheduler"
           },
           {
             "t": "."
@@ -8457,6 +8537,35 @@
         ]
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "FilterPixel alternatives",
+            "href": "/filterpixel-alternatives"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "Aftershoot alternatives",
+            "href": "/aftershoot-alternatives"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "best AI culling and editing software",
+            "href": "/best-ai-culling-editing-software"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -11070,6 +11179,35 @@
         ]
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "HoneyBook alternatives for photographers",
+            "href": "/honeybook-alternatives-photographers"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "photography CRM with a built-in scheduler",
+            "href": "/photography-crm-built-in-scheduler"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "best CRM for wedding photographers",
+            "href": "/best-crm-wedding-photographers"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -13384,6 +13522,42 @@
         ]
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "HoneyBook alternatives for photographers",
+            "href": "/honeybook-alternatives-photographers"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "photography CRM with a built-in scheduler",
+            "href": "/photography-crm-built-in-scheduler"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "best CRM for wedding photographers",
+            "href": "/best-crm-wedding-photographers"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "Pic-Time vs Pixieset vs ShootProof comparison",
+            "href": "/pic-time-vs-pixieset-vs-shootproof"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -14991,6 +15165,35 @@
           {
             "t": "UK and EU photography CRMs for VAT and GDPR",
             "href": "/photography-crm-vat-gdpr-europe"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "HoneyBook alternatives for photographers",
+            "href": "/honeybook-alternatives-photographers"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "photography CRM with a built-in scheduler",
+            "href": "/photography-crm-built-in-scheduler"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "best CRM for wedding photographers",
+            "href": "/best-crm-wedding-photographers"
           },
           {
             "t": "."
@@ -20453,6 +20656,35 @@
           {
             "t": "FilterPixel alternatives",
             "href": "/filterpixel-alternatives"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Related comparisons in this guide cluster: "
+          },
+          {
+            "t": "Aftershoot alternatives",
+            "href": "/aftershoot-alternatives"
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "best AI culling and editing software",
+            "href": "/best-ai-culling-editing-software"
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "Pic-Time vs Pixieset vs ShootProof comparison",
+            "href": "/pic-time-vs-pixieset-vs-shootproof"
           },
           {
             "t": "."
