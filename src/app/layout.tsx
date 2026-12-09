@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { SiteChrome } from "@/components/SiteChrome";
+import { Footer } from "@/components/Footer";
 import { PageViewTracker } from "@/components/PageViewTracker";
 
 export const metadata: Metadata = {
@@ -59,7 +60,7 @@ export default function RootLayout({
         }}
       >
         <PageViewTracker />
-        <SiteChrome>{children}</SiteChrome>
+        <SiteChrome footer={<Footer />}>{children}</SiteChrome>
       </body>
     </html>
   );

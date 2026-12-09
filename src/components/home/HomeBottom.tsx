@@ -8,8 +8,12 @@ import {
   GALLERY_DEFAULT_PHOTOS,
   GALLERY_DEFAULT_SHOOTS,
 } from '@/lib/gallery-plans';
+import dynamic from 'next/dynamic';
 import { SERIF, h2Serif, lede, sectionHead, linkStrong } from '../ui';
-import { NewsletterForm } from '../NewsletterForm';
+
+const NewsletterForm = dynamic(() =>
+  import('../NewsletterForm').then((m) => m.NewsletterForm)
+);
 
 const CMP_META: Record<string, { decision: string; pos: string[] }> = {
   'aftershoot-vs-imagen': {
