@@ -101,19 +101,22 @@ export default function AboutPage() {
         <ul className="list-none m-0 mb-6 p-0 border-t border-[#DFE2DB] text-[16px]">
           {categories.map((c) => (
             <li key={c.slug} className="border-b border-[#DFE2DB]">
-              <Link
-                href={c.href}
-                className="flex justify-between items-center gap-4 py-3 no-underline text-[#20221F] hover:text-[#3159D7]"
-              >
-                <span className="font-medium">{c.name}</span>
-                <span
-                  className={`text-[15px] ${
-                    c.published ? 'text-[#1F6B3A] font-medium' : 'text-[#60645F]'
-                  }`}
+              {c.published ? (
+                <Link
+                  href={c.href}
+                  className="flex justify-between items-center gap-4 py-3 no-underline text-[#20221F] hover:text-[#3159D7]"
                 >
-                  {c.published ? `${c.count} ${c.count === 1 ? 'article' : 'articles'}` : 'In development'}
-                </span>
-              </Link>
+                  <span className="font-medium">{c.name}</span>
+                  <span className="text-[15px] text-[#1F6B3A] font-medium">
+                    {`${c.count} ${c.count === 1 ? 'article' : 'articles'}`}
+                  </span>
+                </Link>
+              ) : (
+                <div className="flex justify-between items-center gap-4 py-3 text-[#20221F]">
+                  <span className="font-medium">{c.name}</span>
+                  <span className="text-[15px] text-[#60645F]">In development</span>
+                </div>
+              )}
             </li>
           ))}
         </ul>

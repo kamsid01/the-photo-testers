@@ -2,6 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { RenderedRun } from '@/lib/site-data';
+import { getImageDimensions } from '@/lib/image-dimensions';
+import { ScrollableTable } from './ScrollableTable';
 
 export function InlineRuns({ runs }: { runs: RenderedRun[] }) {
   if (!runs || !runs.length) return null;
@@ -174,16 +176,12 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
         if (b.isTable) {
           return (
             <figure key={idx} className="my-4 font-sans">
-              <div
-                role="region"
-                aria-label={b.label}
-                tabIndex={0}
-                className="overflow-x-auto max-w-full border border-[#DFE2DB] bg-white rounded"
-              >
+              <ScrollableTable>
                 <table
                   style={{ minWidth: b.minW }}
                   className="w-full border-collapse text-[15px] leading-[1.45]"
                 >
+                  {b.label && <caption className="sr-only">{b.label}</caption>}
                   <thead>
                     <tr>
                       {b.head.map((h: { text: string }, hi: number) => (
@@ -213,30 +211,31 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
                     ))}
                   </tbody>
                 </table>
-              </div>
-              <figcaption className="mt-1.5 text-[13px] text-[#60645F]">
-                Scroll the table sideways to see every column.
-              </figcaption>
+              </ScrollableTable>
             </figure>
           );
         }
 
         if (b.isImg) {
+          const imgDims = getImageDimensions(b.src);
           return (
             <figure key={idx} className="my-5">
               <div
                 style={{ aspectRatio: b.ratio }}
                 className="border border-[#DFE2DB] rounded overflow-hidden bg-[#F3F2EE] relative w-full"
               >
-                <img
+                <Image
                   src={b.src}
-                  alt={b.alt}
+                  alt={b.alt || b.cap || 'Software interface screenshot'}
+                  width={imgDims.width}
+                  height={imgDims.height}
+                  sizes="(max-width: 768px) 100vw, 440px"
                   loading="lazy"
                   style={{
                     width: '100%',
                     height: '100%',
-                    objectFit: 'cover',
-                    objectPosition: b.pos,
+                    objectFit: b.src.includes('pixieset') ? 'contain' : 'cover',
+                    objectPosition: b.src.includes('pixieset') ? '50% 50%' : b.pos,
                   }}
                 />
               </div>

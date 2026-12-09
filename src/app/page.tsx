@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/metadata';
 import { HomeHero, HomeInside } from '@/components/home/HomeTop';
 import { HomeWorkflow, HomeGuides } from '@/components/home/HomeMiddle';
 import {
@@ -9,14 +10,12 @@ import {
   HomeNewsletter,
 } from '@/components/home/HomeBottom';
 
-export const metadata: Metadata = {
-  title: 'The Photo Testers — Photography Software Field Guide',
+export const metadata: Metadata = buildMetadata({
+  path: '/',
+  title: 'Photography Software Reviews & Guides | The Photo Testers',
   description:
     'Independent reviews, practical comparisons, and useful tools for choosing the software that fits your photography business.',
-  alternates: {
-    canonical: '/',
-  },
-};
+});
 
 export default function HomePage() {
   const jsonLd = {

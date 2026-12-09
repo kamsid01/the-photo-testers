@@ -1,7 +1,10 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { buildArticlePageData, getSiteData, RenderedRun } from '@/lib/site-data';
+import { buildMetadata } from '@/lib/metadata';
+import { getImageDimensions } from '@/lib/image-dimensions';
 import { ArticleDesktopToc, ArticleMobileToc } from '@/components/article/ArticleToc';
 import { ArticleBlocks, InlineRuns } from '@/components/article/ArticleBody';
 import { Breadcrumb } from '@/components/Breadcrumb';
@@ -22,36 +25,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {};
   }
 
-  const canonicalUrl = `https://www.thephototesters.com/${slug}`;
   const metaDesc = a.metaDescription || a.summary;
 
-  return {
+  return buildMetadata({
+    path: `/${slug}`,
     title: a.metaTitle || a.title,
     description: metaDesc,
-    alternates: {
-      canonical: canonicalUrl,
+    article: {
+      published: a.date || '2026-07-01',
+      modified: a.updated || a.date || '2026-12-09',
+      section: a.catName || 'Photography Software',
     },
-    openGraph: {
-      title: a.metaTitle || a.title,
-      description: metaDesc,
-      type: 'article',
-      url: canonicalUrl,
-      images: [
-        {
-          url: a.img ? (a.img.startsWith('/') ? a.img : `/${a.img}`) : `/og/default.jpg`,
-          width: 1200,
-          height: 630,
-          alt: a.title,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: a.title,
-      description: metaDesc,
-      images: [a.img ? (a.img.startsWith('/') ? a.img : `/${a.img}`) : `/og/default.jpg`],
-    },
-  };
+    useGeneratedOgImage: true,
+  });
 }
 
 export async function generateStaticParams() {
@@ -295,15 +281,18 @@ export default async function PostPage({ params }: Props) {
               {hasHero && a.img && (
                 <figure className="m-0 mb-8">
                   <div className="bg-[#1B1C1A] rounded overflow-hidden aspect-[16/9] border border-[#DFE2DB] relative">
-                    <img
-                      src={a.img}
-                      alt={heroAlt}
+                    <Image
+                      src={a.img.startsWith('/') ? a.img : `/${a.img}`}
+                      alt={heroAlt || `${a.title} software workspace screenshot`}
+                      width={getImageDimensions(a.img).width}
+                      height={getImageDimensions(a.img).height}
+                      sizes="(max-width: 768px) 100vw, 440px"
                       loading="lazy"
                       style={{
                         width: '100%',
                         height: '100%',
-                        objectFit: 'cover',
-                        objectPosition: heroPos,
+                        objectFit: a.img.includes('pixieset') ? 'contain' : 'cover',
+                        objectPosition: a.img.includes('pixieset') ? '50% 50%' : heroPos,
                       }}
                     />
                   </div>
