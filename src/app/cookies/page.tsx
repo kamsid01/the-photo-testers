@@ -2,42 +2,34 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { InfoLayout } from '@/components/info/InfoLayout';
 import { CookieSettingsButton } from '@/components/CookieSettingsButton';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 
 const TITLE = 'Cookie Policy and Settings | The Photo Testers';
 const DESCRIPTION =
   'See how The Photo Testers remembers privacy choices, measures optional tool use, and handles cookies when you follow an affiliate link.';
-const CANONICAL = 'https://www.thephototesters.com/cookies';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
+  path: '/cookies',
   title: TITLE,
   description: DESCRIPTION,
-  alternates: {
-    canonical: CANONICAL,
-  },
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: CANONICAL,
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Cookie Policy',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: TITLE,
-    description: DESCRIPTION,
-    images: ['/og/default.jpg'],
-  },
-};
+});
 
 export default function CookiesPage() {
+  const graph = basePageGraph({
+    path: '/cookies',
+    name: TITLE,
+    description: DESCRIPTION,
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Cookie Policy', path: '/cookies' },
+    ],
+  });
+
   return (
+    <>
+      <JsonLd graph={graph} />
     <InfoLayout currentPage="cookies">
       <header className="mb-7">
         <h1 className="m-0 mb-2.5 font-serif font-medium text-[clamp(36px,4.4vw,52px)] leading-[1.05] tracking-[-0.015em] text-[#20221F]">
@@ -124,5 +116,6 @@ export default function CookiesPage() {
         </p>
       </div>
     </InfoLayout>
+    </>
   );
 }

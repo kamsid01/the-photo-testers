@@ -2,68 +2,46 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { CullingToolFinder } from '@/components/CullingToolFinder';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph, webApplication } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
+  path: '/tools/culling-tool-finder',
   title: 'AI Culling Tool Finder: Which Tool Fits Your Workflow?',
   description:
     'Five quick questions about your volume, priorities, and workflow point to a sensible culling tool to trial first, with a runner-up.',
-  alternates: {
-    canonical: 'https://www.thephototesters.com/tools/culling-tool-finder',
-  },
-  openGraph: {
-    title: 'AI Culling Tool Finder: Which Tool Fits Your Workflow?',
-    description:
-      'Five quick questions about your volume, priorities, and workflow point to a sensible culling tool to trial first, with a runner-up.',
-    url: 'https://www.thephototesters.com/tools/culling-tool-finder',
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'AI Culling Tool Finder',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'AI Culling Tool Finder: Which Tool Fits Your Workflow?',
-    description:
-      'Five quick questions about your volume, priorities, and workflow point to a sensible culling tool to trial first, with a runner-up.',
-    images: ['/og/default.jpg'],
-  },
-};
+});
 
 export default function CullingToolFinderPage() {
-  const schemaBreadcrumbs = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.thephototesters.com' },
-      { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://www.thephototesters.com/tools' },
-      { '@type': 'ListItem', position: 3, name: 'AI Culling Tool Finder', item: 'https://www.thephototesters.com/tools/culling-tool-finder' },
+  const graph = basePageGraph({
+    path: '/tools/culling-tool-finder',
+    name: 'AI Culling Tool Finder: Which Tool Fits Your Workflow?',
+    description:
+      'Five quick questions about your volume, priorities, and workflow point to a sensible culling tool to trial first, with a runner-up.',
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Free Tools', path: '/tools' },
+      { name: 'AI Culling Tool Finder', path: '/tools/culling-tool-finder' },
     ],
-  };
-
-  const schemaApp = {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: 'AI Culling Tool Finder',
-    applicationCategory: 'BusinessApplication',
-    operatingSystem: 'All',
-    url: 'https://www.thephototesters.com/tools/culling-tool-finder',
-    description: 'Five quick questions about your volume, priorities, and workflow point to a sensible culling tool to trial first, with a runner-up.',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
-  };
+    extra: [
+      webApplication({
+        path: '/tools/culling-tool-finder',
+        name: 'AI Culling Tool Finder',
+        description:
+          'Five quick questions about your volume, priorities, and workflow point to a sensible culling tool to trial first, with a runner-up.',
+        featureList: [
+          'Five-question culling workflow quiz',
+          'Matches shoot volume, budget, and offline/cloud preferences',
+          'Primary recommendation plus runner-up with links to full guides',
+        ],
+      }),
+    ],
+  });
 
   return (
     <div className="bg-[#FAF9F6] min-h-[calc(100vh-200px)]">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumbs) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaApp) }} />
+      <JsonLd graph={graph} />
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 md:px-10 py-6 md:py-10 pb-16 md:pb-24">
         {/* Breadcrumb */}
         <Breadcrumb

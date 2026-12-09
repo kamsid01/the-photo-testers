@@ -5,6 +5,14 @@ import Image from 'next/image';
 import { buildArticlePageData, getSiteData, RenderedRun } from '@/lib/site-data';
 import { buildMetadata } from '@/lib/metadata';
 import { getImageDimensions } from '@/lib/image-dimensions';
+import {
+  article as articleNode,
+  basePageGraph,
+  faqPage as faqPageNode,
+  itemList as itemListNode,
+  softwareApplication as softwareAppNode,
+} from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 import { ArticleDesktopToc, ArticleMobileToc } from '@/components/article/ArticleToc';
 import { ArticleBlocks, InlineRuns } from '@/components/article/ArticleBody';
 import { Breadcrumb } from '@/components/Breadcrumb';
@@ -105,91 +113,102 @@ export default async function PostPage({ params }: Props) {
 
   const showSidebar = !editorial && toc.length > 2;
 
-  // Schemas
-  const articleJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': editorial ? 'Article' : 'TechArticle',
-    headline: a.title,
-    description: a.summary,
-    image: a.img ? `https://www.thephototesters.com${a.img.startsWith('/') ? a.img : '/' + a.img}` : 'https://www.thephototesters.com/og/default.jpg',
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': `https://www.thephototesters.com/${a.slug}`,
-    },
-    author: {
-      '@type': 'Organization',
-      name: 'The Photo Testers team',
-      url: 'https://www.thephototesters.com/about',
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'The Photo Testers',
-      url: 'https://www.thephototesters.com/',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.thephototesters.com/logo.svg',
-      },
-    },
-    datePublished: a.date,
-    dateModified: a.updated || a.date,
-  };
-
-  const breadcrumbJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Home',
-        item: 'https://www.thephototesters.com/',
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: a.catName,
-        item: `https://www.thephototesters.com${a.catHref}`,
-      },
-      {
-        '@type': 'ListItem',
-        position: 3,
-        name: a.title,
-        item: `https://www.thephototesters.com/${a.slug}`,
-      },
-    ],
-  };
-
-  const faqJsonLd = hasFaq
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: faq.map((item) => ({
-          '@type': 'Question',
-          name: item.q,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: item.runs.map((r) => r.t).join(''),
-          },
-        })),
+  // Compute approximate wordCount from rendered article blocks + FAQ
+  const blockTextParts: string[] = [a.title, standfirst || ''];
+  for (const b of blocks) {
+    if (b.text) blockTextParts.push(b.text);
+    if (b.runs) blockTextParts.push(b.runs.map((r: RenderedRun) => r.t).join(''));
+    if (b.items) {
+      for (const it of b.items) {
+        if (it.runs) blockTextParts.push(it.runs.map((r: RenderedRun) => r.t).join(''));
       }
-    : null;
+    }
+  }
+  if (hasFaq) {
+    for (const item of faq) {
+      blockTextParts.push(item.q, item.runs.map((r) => r.t).join(''));
+    }
+  }
+  const wordCount = blockTextParts
+    .join(' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
+  // About / Mentions software nodes for product reviews
+  const REVIEW_SUBJECTS: Record<string, { name: string; url: string; os: string; cat: string }> = {
+    'aftershoot-review': {
+      name: 'Aftershoot',
+      url: 'https://aftershoot.com',
+      os: 'macOS, Windows',
+      cat: 'MultimediaApplication',
+    },
+    'imagen-ai-review': {
+      name: 'Imagen AI',
+      url: 'https://imagen-ai.com',
+      os: 'macOS, Windows',
+      cat: 'MultimediaApplication',
+    },
+  };
+  const reviewSubj = REVIEW_SUBJECTS[a.slug];
+  const aboutNode = reviewSubj
+    ? softwareAppNode({
+        name: reviewSubj.name,
+        url: reviewSubj.url,
+        applicationCategory: reviewSubj.cat,
+        operatingSystem: reviewSubj.os,
+      })
+    : undefined;
+
+  // ItemList for buying guides and alternatives (numbered H2/H3 product picks in page order)
+  const numberedItems =
+    a.type === 'guide' || a.type === 'alternatives'
+      ? toc
+          .filter((t) => /^\d+\.\s+/.test(t.label))
+          .map((t) => ({
+            name: t.label.replace(/^\d+\.\s+/, '').split(':')[0].trim(),
+            url: `/${a.slug}#${t.id}`,
+          }))
+      : [];
+
+  const graph = basePageGraph({
+    path: `/${a.slug}`,
+    name: a.metaTitle || a.title,
+    description: a.metaDescription || a.summary,
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: a.catName, path: a.catHref },
+      { name: a.title, path: `/${a.slug}` },
+    ],
+    extra: [
+      articleNode({
+        path: `/${a.slug}`,
+        headline: a.title,
+        description: a.metaDescription || a.summary,
+        section: a.catName || 'Photography Software',
+        wordCount,
+        datePublished: a.date,
+        dateModified: a.updated || a.date,
+        about: aboutNode,
+      }),
+      numberedItems.length > 0
+        ? itemListNode(`/${a.slug}`, a.title, numberedItems)
+        : null,
+      hasFaq
+        ? faqPageNode(
+            `/${a.slug}`,
+            faq.map((item) => ({
+              question: item.q,
+              answer: item.runs.map((r) => r.t).join(''),
+            }))
+          )
+        : null,
+    ],
+  });
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-      />
-      {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
+      <JsonLd graph={graph} />
 
       <article className="bg-[#FAF9F6]">
         <div className="max-w-[1160px] mx-auto px-4 sm:px-6 md:px-10 pt-6 pb-16 md:pb-24">

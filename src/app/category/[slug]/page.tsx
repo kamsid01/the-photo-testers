@@ -6,6 +6,8 @@ import Image from 'next/image';
 import { getSiteData } from '@/lib/site-data';
 import { getImageDimensions } from '@/lib/image-dimensions';
 import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph, itemList as itemListNode } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { SERIF } from '@/components/ui';
 
@@ -108,28 +110,27 @@ export default async function CategoryPage({ params }: Props) {
   const relatedCats = (c.related || []).map((s) => site.catBy[s]).filter(Boolean);
   const elsewhere = (c.elsewhere || []).map((s) => site.bySlug[s]).filter(Boolean);
 
-  const schemaBreadcrumbs = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.thephototesters.com' },
-      { '@type': 'ListItem', position: 2, name: 'Reviews & Guides', item: 'https://www.thephototesters.com/blog' },
-      { '@type': 'ListItem', position: 3, name: c.name, item: `https://www.thephototesters.com/category/${slug}` },
-    ],
-  };
-
-  const schemaCollection = {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: `${c.name} — Reviews, Comparisons & Guides | The Photo Testers`,
+  const graph = basePageGraph({
+    path: `/category/${slug}`,
+    type: 'CollectionPage',
+    name: c.metaTitle || `${c.name} — Reviews, Comparisons & Guides | The Photo Testers`,
     description: lede,
-    url: `https://www.thephototesters.com/category/${slug}`,
-    isPartOf: {
-      '@type': 'WebSite',
-      name: 'The Photo Testers',
-      url: 'https://www.thephototesters.com',
-    },
-  };
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Reviews & Guides', path: '/blog' },
+      { name: c.name, path: `/category/${slug}` },
+    ],
+    extra:
+      c.articles.length > 0
+        ? [
+            itemListNode(
+              `/category/${slug}`,
+              `${c.name} Articles`,
+              c.articles.map((a) => ({ name: a.title, url: `/${a.slug}` }))
+            ),
+          ]
+        : [],
+  });
 
   return (
     <div
@@ -139,14 +140,7 @@ export default async function CategoryPage({ params }: Props) {
         padding: '24px clamp(16px,4vw,40px) clamp(56px,7vw,96px)',
       }}
     >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumbs) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaCollection) }}
-      />
+      <JsonLd graph={graph} />
       <Breadcrumb
         items={[
           { label: 'Home', href: '/' },

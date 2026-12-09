@@ -1,42 +1,34 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { InfoLayout } from '@/components/info/InfoLayout';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 
 const TITLE = 'Terms of Use | The Photo Testers';
 const DESCRIPTION =
   'Read the terms for using The Photo Testers’ software guides, comparison articles, free photography calculators, and links to third-party vendors.';
-const CANONICAL = 'https://www.thephototesters.com/terms';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
+  path: '/terms',
   title: TITLE,
   description: DESCRIPTION,
-  alternates: {
-    canonical: CANONICAL,
-  },
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: CANONICAL,
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Terms of Use',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: TITLE,
-    description: DESCRIPTION,
-    images: ['/og/default.jpg'],
-  },
-};
+});
 
 export default function TermsPage() {
+  const graph = basePageGraph({
+    path: '/terms',
+    name: TITLE,
+    description: DESCRIPTION,
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Terms of Use', path: '/terms' },
+    ],
+  });
+
   return (
+    <>
+      <JsonLd graph={graph} />
     <InfoLayout currentPage="terms">
       <header className="mb-7">
         <h1 className="m-0 mb-2.5 font-serif font-medium text-[clamp(36px,4.4vw,52px)] leading-[1.05] tracking-[-0.015em] text-[#20221F]">
@@ -123,5 +115,6 @@ export default function TermsPage() {
         </p>
       </div>
     </InfoLayout>
+    </>
   );
 }

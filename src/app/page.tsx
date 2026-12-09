@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 import { HomeHero, HomeInside } from '@/components/home/HomeTop';
 import { HomeWorkflow, HomeGuides } from '@/components/home/HomeMiddle';
 import {
@@ -18,21 +20,17 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function HomePage() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: 'The Photo Testers',
-    url: 'https://www.thephototesters.com/',
+  const graph = basePageGraph({
+    path: '/',
+    name: 'Photography Software Reviews & Guides | The Photo Testers',
     description:
       'Independent reviews, practical comparisons, and useful tools for choosing photography software.',
-  };
+    crumbs: [{ name: 'Home', path: '/' }],
+  });
 
   return (
     <div style={{ background: '#FAF9F6' }}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd graph={graph} />
       <HomeHero />
       <HomeInside />
       <HomeWorkflow />

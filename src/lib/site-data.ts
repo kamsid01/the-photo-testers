@@ -358,7 +358,9 @@ export function buildArticlePageData(slug: string) {
 
   const faq: { q: string; runs: RenderedRun[] }[] = [];
   let disclaimerNote: { runs: RenderedRun[] } | null = null;
-  const fi = blocks.findIndex((b) => b.type === 'h2' && /^FAQ/i.test(b.text || ''));
+  const fi = blocks.findIndex(
+    (b) => b.type === 'h2' && /^(FAQ|Frequently asked questions)/i.test(b.text || '')
+  );
   if (fi > -1) {
     const postFaqBlocks: RawBlock[] = [];
     const faqBlocks = blocks.slice(fi + 1);

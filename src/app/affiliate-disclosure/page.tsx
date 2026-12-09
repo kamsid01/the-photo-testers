@@ -1,40 +1,32 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { InfoLayout } from '@/components/info/InfoLayout';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
+  path: '/affiliate-disclosure',
   title: 'Affiliate Disclosure | The Photo Testers',
   description:
     'The Photo Testers is supported by its readers. Here is exactly how affiliate relationships and commissions work on this publication.',
-  alternates: {
-    canonical: 'https://www.thephototesters.com/affiliate-disclosure',
-  },
-  openGraph: {
-    title: 'Affiliate Disclosure | The Photo Testers',
-    description:
-      'The Photo Testers is supported by its readers. Here is exactly how affiliate relationships and commissions work on this publication.',
-    url: 'https://www.thephototesters.com/affiliate-disclosure',
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Affiliate Disclosure',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Affiliate Disclosure | The Photo Testers',
-    description:
-      'The Photo Testers is supported by its readers. Here is exactly how affiliate relationships and commissions work on this publication.',
-    images: ['/og/default.jpg'],
-  },
-};
+});
 
 export default function AffiliateDisclosurePage() {
+  const graph = basePageGraph({
+    path: '/affiliate-disclosure',
+    name: 'Affiliate Disclosure | The Photo Testers',
+    description:
+      'The Photo Testers is supported by its readers. Here is exactly how affiliate relationships and commissions work on this publication.',
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Affiliate Disclosure', path: '/affiliate-disclosure' },
+    ],
+  });
+
   return (
+    <>
+      <JsonLd graph={graph} />
     <InfoLayout currentPage="affiliate-disclosure">
       <header className="mb-7">
         <h1 className="m-0 mb-2.5 font-serif font-medium text-[clamp(36px,4.4vw,52px)] leading-[1.05] tracking-[-0.015em] text-[#20221F]">
@@ -91,5 +83,6 @@ export default function AffiliateDisclosurePage() {
         </p>
       </div>
     </InfoLayout>
+    </>
   );
 }

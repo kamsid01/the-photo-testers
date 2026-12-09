@@ -2,40 +2,34 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { InfoLayout } from '@/components/info/InfoLayout';
 import { CookieSettingsButton } from '@/components/CookieSettingsButton';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
-  title: 'Privacy Policy | The Photo Testers',
-  description:
-    'See how The Photo Testers handles contact forms, newsletters, calculator inputs and affiliate links, and how to request access to or deletion of your data.',
-  alternates: {
-    canonical: 'https://www.thephototesters.com/privacy',
-  },
-  openGraph: {
-    title: 'Privacy Policy | The Photo Testers',
-    description:
-      'See how The Photo Testers handles contact forms, newsletters, calculator inputs and affiliate links, and how to request access to or deletion of your data.',
-    url: 'https://www.thephototesters.com/privacy',
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Privacy Policy',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Privacy Policy | The Photo Testers',
-    description:
-      'See how The Photo Testers handles contact forms, newsletters, calculator inputs and affiliate links, and how to request access to or deletion of your data.',
-    images: ['/og/default.jpg'],
-  },
-};
+const TITLE = 'Privacy Policy | The Photo Testers';
+const DESCRIPTION =
+  'See how The Photo Testers handles contact forms, newsletters, calculator inputs and affiliate links, and how to request access to or deletion of your data.';
+
+export const metadata: Metadata = buildMetadata({
+  path: '/privacy',
+  title: TITLE,
+  description: DESCRIPTION,
+});
 
 export default function PrivacyPage() {
+  const graph = basePageGraph({
+    path: '/privacy',
+    name: TITLE,
+    description: DESCRIPTION,
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Privacy Policy', path: '/privacy' },
+    ],
+  });
+
   return (
+    <>
+      <JsonLd graph={graph} />
     <InfoLayout currentPage="privacy">
       <header className="mb-7">
         <h1 className="m-0 mb-2.5 font-serif font-medium text-[clamp(36px,4.4vw,52px)] leading-[1.05] tracking-[-0.015em] text-[#20221F]">
@@ -124,5 +118,6 @@ export default function PrivacyPage() {
         </p>
       </div>
     </InfoLayout>
+    </>
   );
 }

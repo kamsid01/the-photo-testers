@@ -2,68 +2,47 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { PricingCalculator } from '@/components/PricingCalculator';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph, webApplication } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 
-export const metadata: Metadata = {
-  title: 'Photography Pricing Calculator for Per-Shoot and Hourly Rates',
+export const metadata: Metadata = buildMetadata({
+  path: '/tools/pricing-calculator',
+  title: 'Photography Pricing Calculator (Free): Per-Shoot & Hourly',
   description:
     'Calculate your per-shoot price, gross hourly rate, and take-home hourly rate from your target salary, shoots, costs, tax rate, and hidden hours.',
-  alternates: {
-    canonical: 'https://www.thephototesters.com/tools/pricing-calculator',
-  },
-  openGraph: {
-    title: 'Photography Pricing Calculator for Per-Shoot and Hourly Rates',
-    description:
-      'Calculate your per-shoot price, gross hourly rate, and take-home hourly rate from your target salary, shoots, costs, tax rate, and hidden hours.',
-    url: 'https://www.thephototesters.com/tools/pricing-calculator',
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Photography Pricing Calculator',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Photography Pricing Calculator for Per-Shoot and Hourly Rates',
-    description:
-      'Calculate your per-shoot price, gross hourly rate, and take-home hourly rate from your target salary, shoots, costs, tax rate, and hidden hours.',
-    images: ['/og/default.jpg'],
-  },
-};
+});
 
 export default function PricingCalculatorPage() {
-  const schemaBreadcrumbs = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.thephototesters.com' },
-      { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://www.thephototesters.com/tools' },
-      { '@type': 'ListItem', position: 3, name: 'Photography Pricing Calculator', item: 'https://www.thephototesters.com/tools/pricing-calculator' },
+  const graph = basePageGraph({
+    path: '/tools/pricing-calculator',
+    name: 'Photography Pricing Calculator (Free): Per-Shoot & Hourly',
+    description:
+      'Work backwards from your desired salary to find what you actually need to charge per shoot, with tax and hidden business hours included.',
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Free Tools', path: '/tools' },
+      { name: 'Photography Pricing Calculator', path: '/tools/pricing-calculator' },
     ],
-  };
-
-  const schemaApp = {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: 'Photography Pricing Calculator',
-    applicationCategory: 'BusinessApplication',
-    operatingSystem: 'All',
-    url: 'https://www.thephototesters.com/tools/pricing-calculator',
-    description: 'Work backwards from your desired salary to find what you actually need to charge per shoot, with tax and hidden business hours included.',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
-  };
+    extra: [
+      webApplication({
+        path: '/tools/pricing-calculator',
+        name: 'Photography Pricing Calculator',
+        description:
+          'Work backwards from your desired salary to find what you actually need to charge per shoot, with tax and hidden business hours included.',
+        featureList: [
+          'Per-shoot fee estimation from target annual take-home',
+          'Gross and take-home hourly rate calculation including hidden editing and admin hours',
+          'Multi-currency support (USD, GBP, EUR, CAD, AUD)',
+          'Shareable preset and custom URL links',
+        ],
+      }),
+    ],
+  });
 
   return (
     <div className="bg-[#FAF9F6] min-h-[calc(100vh-200px)]">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumbs) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaApp) }} />
+      <JsonLd graph={graph} />
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 md:px-10 py-6 md:py-10 pb-16 md:pb-24">
         {/* Breadcrumb */}
         <Breadcrumb
