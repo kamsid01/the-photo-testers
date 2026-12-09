@@ -60,7 +60,7 @@ const TOOLS: Record<string, ToolDetail> = {
     reason:
       'Photo Mechanic is a fast, offline manual culling and ingest tool sold as a one-time purchase with no subscription.',
     trialAndCost:
-      'Free trial available; $299 perpetual license (no recurring subscription).',
+      '$14.99/mo, $149/yr, or $299 perpetual with 1 year of updates (subscriptions start with no trial).',
     limit: 'There is no AI selection or blink scoring—every keeper call is manual.',
     link: '/best-photo-culling-software#photo-mechanic',
     linkText: 'Photo Mechanic in our culling guide',

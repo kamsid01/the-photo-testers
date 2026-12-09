@@ -1619,7 +1619,7 @@
       },
       {
         "type": "cta",
-        "text": "Try Imagen AI AI",
+        "text": "Try Imagen AI",
         "href": "https://imagen-ai.com",
         "ext": 1
       },
@@ -2143,7 +2143,7 @@
             ],
             [
               {
-                "t": "Free (3 GB) / Basic $8/mo ($96/yr)"
+                "t": "Free (10 GB) / Basic $8/mo ($96/yr)"
               }
             ],
             [
@@ -2171,7 +2171,7 @@
             ],
             [
               {
-                "t": "Free (up to 100 photos) / Starter $8.33/mo ($99.99/yr) / 0/mo monthly"
+                "t": "Free (up to 100 photos) / Starter $8.33/mo ($99.99/yr)  (Free $0 for up to 100 photos; Starter $8.33/mo annual or $9.99/mo monthly)"
               }
             ],
             [
@@ -2227,7 +2227,7 @@
             ],
             [
               {
-                "t": "Free (3 GB ongoing) / Beginner $7/mo ($84/yr)"
+                "t": "Free (10 GB) / Beginner $7/mo ($84/yr)"
               }
             ],
             [
@@ -2670,7 +2670,7 @@
             "b": true
           },
           {
-            "t": "Free (3 GB ongoing, 15% commission), Beginner ($7/mo annual [$84/yr], 20 GB, 15% commission), Professional ($21/mo annual [$252/yr], 100 GB), and Advanced ($42/mo annual [$504/yr], unlimited storage). On Professional and Advanced, store sales are 0% commission when the photographer collects payment, or 8% of order profit (Professional) and 6% of order profit (Advanced) when Pic-Time collects payment ("
+            "t": "Free (10 GB), Beginner ($7/mo annual [$84/yr], 20 GB, 15% commission), Professional ($21/mo annual [$252/yr], 100 GB), and Advanced ($42/mo annual [$504/yr], unlimited storage). On Professional and Advanced, store sales are 0% commission when the photographer collects payment, or 8% of order profit (Professional) and 6% of order profit (Advanced) when Pic-Time collects payment ("
           },
           {
             "t": "Pic-Time commission rates",
@@ -2707,7 +2707,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Current plans include Direct ($20/mo billed annually [$240/yr] or $29/mo monthly) for unlimited storage and password-protected sharing without e-commerce markup; Portfolio ($23.50/mo billed annually [$282/yr] or $35.50/mo monthly) for portfolio websites with commerce; and Pro ($37/mo billed annually [$444/yr] or $52/mo monthly) for turnkey client sales with custom price lists, packages, and watermarking. A 14-day free trial is available, but there is no permanent free tier."
+            "t": "Current plans include Direct ($20/mo billed annually [$240/yr] or $30/mo monthly) for unlimited storage and password-protected sharing without e-commerce markup; Portfolio ($23.50/mo billed annually [$282/yr] or $35.50/mo monthly) for portfolio websites with commerce; and Pro ($37/mo billed annually [$444/yr] or $52/mo monthly) for turnkey client sales with custom price lists, packages, and watermarking. A 14-day free trial is available, but there is no permanent free tier."
           }
         ],
         "cls": ""
@@ -2754,7 +2754,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: 14-day trial; Direct ($20/mo annual [$240/yr] or $29/mo monthly); Portfolio ($23.50/mo annual [$282/yr] or $35.50/mo monthly); Pro ($37/mo annual [$444/yr] or $52/mo monthly)."
+            "t": "Pricing: 14-day trial; Direct ($20/mo annual [$240/yr] or $30/mo monthly); Portfolio ($23.50/mo annual [$282/yr] or $35.50/mo monthly); Pro ($37/mo annual [$444/yr] or $52/mo monthly)."
           }
         ],
         "cls": ""
@@ -3775,7 +3775,7 @@
               "b": 1
             },
             {
-              "t": " $8.33/mo annual ($99.99/yr) / 0/mo monthly (0% commission, contracts & invoicing included)"
+              "t": " $8.33/mo annual ($99.99/yr)  (Free $0 for up to 100 photos; Starter $8.33/mo annual or $9.99/mo monthly) (0% commission, contracts & invoicing included)"
             }
           ],
           [
@@ -4630,7 +4630,7 @@
             ],
             [
               {
-                "t": "Excire $249 one-time; Photo Mechanic see store"
+                "t": "Excire $249 one-time; Photo Mechanic ($14.99/mo, $149/yr, or $299 perpetual)"
               }
             ],
             [
@@ -6301,7 +6301,7 @@
       },
       {
         "type": "cta",
-        "text": "Visit Imagen AI AI",
+        "text": "Visit Imagen AI",
         "href": "https://imagen-ai.com",
         "ext": 1
       },
@@ -7406,7 +7406,7 @@
       },
       {
         "type": "cta",
-        "text": "Visit Imagen AI AI",
+        "text": "Visit Imagen AI",
         "href": "https://imagen-ai.com",
         "ext": 1
       },
@@ -8578,7 +8578,7 @@
             "b": true
           },
           {
-            "t": "It depends on your volume and business structure. Aftershoot charges a flat fee ($360/yr for Edit, $540/yr for Complete) with unlimited local processing, making it significantly cheaper at high wedding volume. Imagen charges $0.05 per photo on pay-as-you-go (winning at low portrait volume under 7,200 edited photos/year (or about 5,143 with crop and straighten)), but also offers a flat Limitless subscription ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo photographers."
+            "t": "It depends on your volume and business structure. Aftershoot charges a flat fee ($360/yr for Edit, $540/yr for Complete) with unlimited local processing, making it significantly cheaper at high wedding volume. Imagen charges $0.05 per photo on pay-as-you-go (winning at low portrait volume under 7,200 edited photos/year (or about 5,143 with crop and straighten), but also offers a flat Limitless subscription ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo photographers."
           }
         ]
       },
@@ -8883,7 +8883,7 @@
             ],
             [
               {
-                "t": "Credit packs ($89/yr (Starter Plan-800))"
+                "t": "Credits from $89/yr (Starter, 800 credits)"
               }
             ],
             [
@@ -9326,7 +9326,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Aftershoot does the whole post-shoot workflow in one offline app: culling, editing, and retouching. It runs on your own machine (routine files stay on your machine; uploads only occur when training a custom editing profile or if album-level AI learning is turned on during culling)), and the pricing is flat and unlimited rather than per-image, which is the key reason high-volume photographers pick it."
+            "t": "Aftershoot does the whole post-shoot workflow in one offline app: culling, editing, and retouching. It runs on your own machine (routine files stay on your machine; uploads only occur when training a custom editing profile or if album-level AI learning is turned on during culling), and the pricing is flat and unlimited rather than per-image, which is the key reason high-volume photographers pick it."
           }
         ],
         "cls": ""
@@ -9531,7 +9531,7 @@
       },
       {
         "type": "cta",
-        "text": "Visit Imagen AI AI",
+        "text": "Visit Imagen AI",
         "href": "https://imagen-ai.com",
         "ext": 1
       },
@@ -10147,7 +10147,7 @@
             "type": "p",
             "runs": [
               {
-                "t": "If you need strict EU GDPR compliance and compliant VAT invoicing, European-built tools like Fotostudio (France, OVH EU hosting) or Octoa (Netherlands, EU hosting) are the cleanest native solutions."
+                "t": "If you need strict EU GDPR compliance and compliant VAT invoicing, European-built tools like Fotostudio (Belgium, Fotosoft SA; EU hosting on Heroku Europe & AWS S3 Europe) or Octoa (Netherlands, EU hosting) are the cleanest native solutions."
               }
             ],
             "cls": ""
@@ -10383,7 +10383,7 @@
             ],
             [
               {
-                "t": "€18/mo (Lancement) / €28/mo (Pro) (€240/yr) / €18/mo (Lancement) / €28/mo (Pro)"
+                "t": "€18/mo (Lancement), €28/mo (Pro), €41/mo (Business)"
               }
             ],
             [
@@ -10411,7 +10411,7 @@
             ],
             [
               {
-                "t": "£20/mo monthly or £200/yr annual (~$260/yr)"
+                "t": "Starter $16/mo ($160/yr) / £13/mo (£130/yr); Pro $27/mo ($270/yr) / Starter $16/mo ($160/yr; £13/mo or £130/yr) / Pro $27/mo ($270/yr; £20/mo or £200/yr)"
               }
             ],
             [
@@ -10495,7 +10495,7 @@
             ],
             [
               {
-                "t": "$29/mo ($348/yr) / $36/mo"
+                "t": "$30/mo ($360/yr) / $36/mo"
               }
             ],
             [
@@ -10628,7 +10628,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "On VAT, it markets EU-compliant electronic invoicing on all plans, with multiple VAT rates and proper invoice numbering and archiving. Plans run from €18/mo (Lancement) / €28/mo (Pro) (€18/mo (Lancement) / €28/mo (Pro)) up to €66/mo for the unlimited tier."
+            "t": "On VAT, it markets EU-compliant electronic invoicing on all plans, with multiple VAT rates and proper invoice numbering and archiving. Plans run from €18/mo (Lancement) / €28/mo (Pro) (€18/mo on Lancement, €28/mo on Pro, and €41/mo on Business tier."
           }
         ],
         "cls": ""
@@ -10778,7 +10778,7 @@
             "b": 1
           },
           {
-            "t": " Pro is £20/mo monthly or £200/yr annual (~$260/yr); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial. Customer data is stored on Google Cloud Platform servers in the United States; review Studio Ninja's "
+            "t": " Pro is Starter $16/mo ($160/yr) / £13/mo (£130/yr); Pro $27/mo ($270/yr) / Starter $16/mo ($160/yr; £13/mo or £130/yr) / Pro $27/mo ($270/yr; £20/mo or £200/yr); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial. Customer data is stored on Google Cloud Platform servers in the United States; review Studio Ninja's "
           },
           {
             "t": "Privacy Policy",
@@ -11003,7 +11003,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $29/mo annual ($348/yr) or $36/mo monthly; Essentials $49/mo annual ($588/yr) or $59/mo monthly; Premium $109/mo annual ($1,308/yr) or $129/mo monthly. Offers DPA with Standard Contractual Clauses for UK/EU photographers."
+            "t": "Pricing: Starter $30/mo annual ($360/yr) or $36/mo monthly; Essentials $38/mo annual ($456/yr) or $59/mo monthly; Premium $109/mo annual ($1,308/yr) or $129/mo monthly. Offers DPA with Standard Contractual Clauses for UK/EU photographers."
           }
         ],
         "cls": ""
@@ -11342,7 +11342,7 @@
                 "b": 1
               },
               {
-                "t": " The smoothest all-in-one inquiry-to-booking client experience, starting at $29/mo annual ($348/yr) or $49/mo annual for automations."
+                "t": " The smoothest all-in-one inquiry-to-booking client experience, starting at $30/mo annual ($360/yr) or $38/mo annual for automations."
               }
             ],
             "cls": ""
@@ -11355,7 +11355,7 @@
                 "b": 1
               },
               {
-                "t": " Photographer-built, clean, and includes a native Pic-Time gallery integration from £20/mo monthly or £200/yr annual (~$260/yr)."
+                "t": " Photographer-built, clean, and includes a native Pic-Time gallery integration from Starter $16/mo ($160/yr); Pro $27/mo ($270/yr)."
               }
             ],
             "cls": ""
@@ -11442,7 +11442,7 @@
             ],
             [
               {
-                "t": "$29/mo annual (Starter) / $49/mo (Essentials)"
+                "t": "$30/mo annual (Starter) / $38/mo (Essentials)"
               }
             ],
             [
@@ -11562,7 +11562,7 @@
             ],
             [
               {
-                "t": "$24.99/mo annual"
+                "t": "$41.67/mo billed annually ($499.99/yr via VSCO One)"
               }
             ],
             [
@@ -11713,7 +11713,7 @@
             ],
             [
               {
-                "t": "$29/mo ($348/yr) / $36/mo"
+                "t": "$30/mo ($360/yr) / $36/mo"
               }
             ],
             [
@@ -11741,7 +11741,7 @@
             ],
             [
               {
-                "t": "£20/mo monthly or £200/yr annual (~$260/yr)"
+                "t": "Starter $16/mo ($160/yr); Pro $27/mo ($270/yr)"
               }
             ],
             [
@@ -11825,7 +11825,7 @@
             ],
             [
               {
-                "t": "$21.99/mo ($263.88/yr)"
+                "t": "$41.67/mo ($499.99/yr via VSCO One)"
               }
             ],
             [
@@ -11917,7 +11917,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $29/mo billed annually ($348/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $49/mo billed annually ($588/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. 30-day free trial; payments support US and Canada bank accounts."
+            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $38/mo billed annually ($456/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. 30-day free trial; payments support US and Canada bank accounts."
           }
         ],
         "cls": ""
@@ -12003,7 +12003,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Features a native Pic-Time integration to link jobs and sync print orders."
+            "t": "Pricing: Pro is $27/mo (Pro) monthly or $270/yr (Pro) billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Features a native Pic-Time integration to link jobs and sync print orders."
           }
         ],
         "cls": ""
@@ -12213,7 +12213,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Solo $21.99/mo billed annually ($263.88/yr) or $24.99/mo monthly for 2 users; Prime $31.99/mo billed annually; 30-day free trial."
+            "t": "Pricing: Solo $41.67/mo ($499.99/yr via VSCO One) billed annually ($499.99/yr) or $41.67/mo billed annually ($499.99/yr via VSCO One) monthly for 2 users; Prime $31.99/mo billed annually; 30-day free trial."
           }
         ],
         "cls": ""
@@ -12414,7 +12414,7 @@
           [
             [
               {
-                "t": "VSCO Workspace (VSCO Workspace)",
+                "t": "VSCO Workspace",
                 "b": 1
               }
             ],
@@ -12889,7 +12889,7 @@
                 "b": 1
               },
               {
-                "t": " To get automated workflows and a public client scheduler, you must compare HoneyBook Essentials ($49/mo annual / $588/yr) against Dubsado Premier ($55/mo monthly / $525/yr annual). On annual billing, Dubsado Premier is $63/year cheaper than HoneyBook Essentials; on monthly billing, Dubsado Premier is $4/month cheaper. Dubsado Starter lacks automations and public scheduling."
+                "t": " To get automated workflows and a public client scheduler, you must compare HoneyBook Essentials ($38/mo annual / $456/yr) against Dubsado Premier ($55/mo monthly / $525/yr annual). On annual billing, Dubsado Premier is $63/year cheaper than HoneyBook Essentials; on monthly billing, Dubsado Premier is $4/month cheaper. Dubsado Starter lacks automations and public scheduling."
               }
             ],
             "cls": ""
@@ -12962,7 +12962,7 @@
             ],
             [
               {
-                "t": "Essentials ($49/mo annual [$588/yr])"
+                "t": "Essentials ($38/mo annual [$456/yr])"
               }
             ],
             [
@@ -12980,7 +12980,7 @@
             ],
             [
               {
-                "t": "Starter ($29/mo) & Essentials"
+                "t": "Starter ($30/mo) & Essentials"
               }
             ],
             [
@@ -13016,7 +13016,7 @@
             ],
             [
               {
-                "t": "30-day free trial"
+                "t": "Free trial (60-day money-back guarantee)"
               }
             ],
             [
@@ -13034,7 +13034,7 @@
             ],
             [
               {
-                "t": "$29/mo ($348/yr) Starter / $49/mo Essentials"
+                "t": "$30/mo ($360/yr) Starter / $38/mo Essentials"
               }
             ],
             [
@@ -13165,7 +13165,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "A frequent mistake in CRM comparisons is matching entry prices without checking what features they unlock. HoneyBook Starter is $29/month billed annually ($348/year) or $36/month billed monthly, but it excludes automated workflows. HoneyBook Essentials costs $49/month billed annually ($588/year) or $59/month monthly and includes full workflow automations, public scheduling, standard reports, and QuickBooks sync."
+            "t": "A frequent mistake in CRM comparisons is matching entry prices without checking what features they unlock. HoneyBook Starter is $29/month billed annually ($360/year) or $36/month billed monthly, but it excludes automated workflows. HoneyBook Essentials costs $49/month billed annually ($456/year) or $59/month monthly and includes full workflow automations, public scheduling, standard reports, and QuickBooks sync."
           }
         ],
         "cls": ""
@@ -13174,7 +13174,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "By contrast, Dubsado Starter is $35/month billed monthly or $335/year billed annually, but it excludes public scheduling and automated workflow recipes entirely. To unlock automations and built-in client scheduling in Dubsado, photographers must subscribe to the Premier tier at $55/month billed monthly or $525/year billed annually. Comparing the actual automated tiers: Dubsado Premier ($525/year) is $63/year more affordable than HoneyBook Essentials ($588/year) on annual billing. On monthly billing, Dubsado Premier is $55/month compared to HoneyBook Essentials at $59/month ($4/month cheaper). For evaluation, Dubsado provides a 21-day free trial with unlimited clients and projects (no credit card required; replacing its legacy 3-client trial), while HoneyBook provides a 30-day free trial."
+            "t": "By contrast, Dubsado Starter is $35/month billed monthly or $335/year billed annually, but it excludes public scheduling and automated workflow recipes entirely. To unlock automations and built-in client scheduling in Dubsado, photographers must subscribe to the Premier tier at $55/month billed monthly or $525/year billed annually. Comparing the actual automated tiers: Dubsado Premier ($525/year) is $63/year more affordable than HoneyBook Essentials ($456/year) on annual billing. On monthly billing, Dubsado Premier is $55/month compared to HoneyBook Essentials at $59/month ($4/month cheaper). For evaluation, Dubsado provides a 21-day free trial with unlimited clients and projects (no credit card required; replacing its legacy 3-client trial), while HoneyBook provides a free trial."
           }
         ],
         "cls": ""
@@ -13392,7 +13392,7 @@
             ],
             [
               {
-                "t": "7-day free trial"
+                "t": "Free trial (60-day money-back guarantee)"
               }
             ]
           ],
@@ -13429,7 +13429,7 @@
             ],
             [
               {
-                "t": "7-day free trial"
+                "t": "Free trial (60-day money-back guarantee)"
               }
             ]
           ]
@@ -13583,7 +13583,7 @@
             "b": 1
           },
           {
-            "t": "\nWhen comparing fully automated tiers on annual billing, Dubsado Premier ($525/year) is $63/year cheaper than HoneyBook Essentials ($588/year). At the entry tier without automations, HoneyBook Starter ($348/year) is slightly more expensive than Dubsado Starter ($335/year). On monthly billing, Dubsado Premier is $55/month versus $59/month for HoneyBook Essentials."
+            "t": "\nWhen comparing fully automated tiers on annual billing, Dubsado Premier ($525/year) is $63/year cheaper than HoneyBook Essentials ($456/year). At the entry tier without automations, HoneyBook Starter ($360/year) is slightly more expensive than Dubsado Starter ($335/year). On monthly billing, Dubsado Premier is $55/month versus $59/month for HoneyBook Essentials."
           }
         ],
         "cls": ""
@@ -13609,7 +13609,7 @@
             "b": 1
           },
           {
-            "t": "\nYes. HoneyBook offers a 30-day free trial, and Dubsado offers a 21-day free trial with unlimited clients and projects without requiring a credit card, allowing you to thoroughly test client workflows before paying."
+            "t": "\nYes. HoneyBook offers a free trial (with a 60-day money-back guarantee), and Dubsado offers a 21-day free trial with unlimited clients and projects without requiring a credit card, allowing you to thoroughly test client workflows before paying."
           }
         ],
         "cls": ""
@@ -13695,7 +13695,7 @@
                 "b": 1
               },
               {
-                "t": " Built specifically for photographers, clean and affordable (£20/mo monthly or £200/yr annual), with native Pic-Time integration."
+                "t": " Built specifically for photographers, clean and affordable ($27/mo (Pro) monthly or $270/yr (Pro) annual), with native Pic-Time integration."
               }
             ],
             "cls": ""
@@ -13868,7 +13868,7 @@
             ],
             [
               {
-                "t": "£20/mo monthly or £200/yr annual (~$260/yr)"
+                "t": "Starter $16/mo ($160/yr); Pro $27/mo ($270/yr)"
               }
             ],
             [
@@ -13924,7 +13924,7 @@
             ],
             [
               {
-                "t": "$21.99/mo ($263.88/yr)"
+                "t": "$41.67/mo ($499.99/yr via VSCO One)"
               }
             ],
             [
@@ -13952,7 +13952,7 @@
             ],
             [
               {
-                "t": "$15/mo ($180/yr) Essentials"
+                "t": "$60/mo ($600/yr or $800 for two years, single All-Inclusive plan)"
               }
             ],
             [
@@ -14120,7 +14120,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Includes native Pic-Time integration to link jobs and sync print orders."
+            "t": "Pricing: Pro is $27/mo (Pro) monthly or $270/yr (Pro) billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Includes native Pic-Time integration to link jobs and sync print orders."
           }
         ],
         "cls": ""
@@ -14274,7 +14274,7 @@
             "b": 1
           },
           {
-            "t": " From $22/mo."
+            "t": " From $30/mo billed annually ($360/yr)."
           }
         ],
         "cls": ""
@@ -14758,7 +14758,7 @@
             ],
             [
               {
-                "t": "$29/mo billed annually ($348/yr) or $36/mo monthly"
+                "t": "$30/mo billed annually ($360/yr) or $36/mo monthly"
               }
             ]
           ],
@@ -14795,7 +14795,7 @@
             ],
             [
               {
-                "t": "£20/mo monthly or £200/yr annual (~$260/yr)"
+                "t": "Starter $16/mo ($160/yr); Pro $27/mo ($270/yr)"
               }
             ]
           ],
@@ -14941,7 +14941,7 @@
             "ext": true
           },
           {
-            "t": ". Pricing: HoneyBook Starter starts at $29/month billed annually ($348/year) or $36/month monthly; Essentials is $49/month billed annually ($588/year) or $59/month monthly. Pic-Time plans start from Free (15% commission) to $21/month Professional (0% commission with own processor)."
+            "t": ". Pricing: HoneyBook Starter starts at $29/month billed annually ($360/year) or $36/month monthly; Essentials is $49/month billed annually ($456/year) or $59/month monthly. Pic-Time plans start from Free (15% commission) to $21/month Professional (0% commission with own processor)."
           }
         ]
       },
@@ -15042,7 +15042,7 @@
             "ext": true
           },
           {
-            "t": ". Pricing: Studio Ninja Pro is £20/month monthly or £200/year billed annually (~$260/year, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual; Pic-Time subscription is separate. 7-day free trial."
+            "t": ". Pricing: Studio Ninja Pro is $27/mo (Pro)nth monthly or £200/year billed annually (~$260/year, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual; Pic-Time subscription is separate. 7-day free trial."
           }
         ]
       },
@@ -15314,7 +15314,7 @@
                 "b": 1
               },
               {
-                "t": " The scheduler is tightly woven into booking proposals, contracts, and payments, available on Starter ($29/mo annual) and automated on Essentials ($49/mo annual / $588/yr)."
+                "t": " The scheduler is tightly woven into booking proposals, contracts, and payments, available on Starter ($30/mo annual) and automated on Essentials ($38/mo annual / $456/yr)."
               }
             ],
             "cls": ""
@@ -15401,7 +15401,7 @@
             ],
             [
               {
-                "t": "$29/mo ($348/yr) / $36/mo"
+                "t": "$30/mo ($360/yr) / $36/mo"
               }
             ],
             [
@@ -15485,7 +15485,7 @@
             ],
             [
               {
-                "t": "£20/mo monthly or £200/yr annual (~$260/yr)"
+                "t": "Starter $16/mo ($160/yr); Pro $27/mo ($270/yr)"
               }
             ],
             [
@@ -15654,7 +15654,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $29/mo billed annually ($348/yr) or $36/mo monthly; Essentials $49/mo billed annually ($588/yr) or $59/mo monthly for automated workflow scheduling; 30-day free trial."
+            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials $38/mo billed annually ($456/yr) or $59/mo monthly for automated workflow scheduling; 30-day free trial."
           }
         ],
         "cls": ""
@@ -15982,7 +15982,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. Includes native Online Booking, unlimited jobs, and two-way calendar sync with a 7-day free trial."
+            "t": "Pricing: Pro is $27/mo (Pro) monthly or $270/yr (Pro) billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. Includes native Online Booking, unlimited jobs, and two-way calendar sync with a 7-day free trial."
           }
         ],
         "cls": ""
@@ -16593,7 +16593,7 @@
             ],
             [
               {
-                "t": "$49/mo, $399/yr, or $799 perpetual"
+                "t": "$38/mo, $399/yr, or $799 perpetual"
               }
             ]
           ],
@@ -17405,7 +17405,7 @@
               "ext": 1
             },
             {
-              "t": " ($49/mo, $399/yr, or $799 perpetual; Apple silicon required)."
+              "t": " ($38/mo, $399/yr, or $799 perpetual; Apple silicon required)."
             }
           ],
           [
@@ -17729,7 +17729,7 @@
                   "ext": 1
                 },
                 {
-                  "t": " (editing from $0.05/photo with a $7/mo minimum spend commitment credited toward editing, AI culling at $12/mo billed annually ($144/yr) or $18/mo monthly which covers the minimum spend, or Limitless at $129/mo billed annually ($1,548/yr))."
+                  "t": " (editing from $0.05/photo with a $7/mo minimum spend commitment credited toward editing, AI culling at $12/mo billed annually ($144/yr) or $18/mo monthly which covers the minimum spend, or Limitless at $129/mo billed annually ($1,548/yr)."
                 }
               ]
             ]
@@ -17917,7 +17917,7 @@
             ],
             [
               {
-                "t": "$29/mo"
+                "t": "$30/mo"
               }
             ],
             [
@@ -18221,7 +18221,7 @@
             ],
             [
               {
-                "t": "30-day trial advertised"
+                "t": "subscriptions start with no trial"
               }
             ],
             [
@@ -18689,7 +18689,7 @@
               "b": true
             },
             {
-              "t": "$399 perpetual one-time license, or a subscription at $24.99/month or $249/year."
+              "t": "$299 perpetual (standard edition; Plus is withdrawn) one-time license, or a subscription at $41.67/mo billed annually ($499.99/yr via VSCO One)nth or $249/year."
             }
           ]
         ]

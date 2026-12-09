@@ -5,6 +5,13 @@ import { Breadcrumb } from '@/components/Breadcrumb';
 import { buildMetadata } from '@/lib/metadata';
 import { basePageGraph, faqPage as faqPageNode, webApplication } from '@/lib/schema';
 import { JsonLd } from '@/components/JsonLd';
+import { vendors } from '@/data/vendors';
+
+const NS_LITE = vendors['narrative-select'].plans[0];
+const AF_SELECT = vendors.aftershoot.plans[0];
+const FP_STD = vendors.filterpixel.plans[0];
+const PM_STD = vendors['photo-mechanic'].plans[0];
+const EX_LIFE = vendors['excire-foto'].plans[0];
 
 const CULLING_FAQS = [
   {
@@ -19,13 +26,11 @@ const CULLING_FAQS = [
   },
   {
     question: 'Which culling tool keeps me in full manual control?',
-    answer:
-      'Narrative Select ($18/month billed annually) assists with face and eye sharpness panels while leaving final picks to you; Photo Mechanic ($14.99/month or $299 perpetual) is 100% manual with zero AI.',
+    answer: `Narrative Select (Lite $${NS_LITE.annualPerMonth}/month billed yearly) assists with face and eye sharpness panels while leaving final picks to you; Photo Mechanic ($${PM_STD.monthly}/month, $${PM_STD.annualTotal}/year, or $${PM_STD.perpetual} perpetual) is 100% manual with zero AI.`,
   },
   {
     question: 'Is there a one-time purchase culling tool with no subscription?',
-    answer:
-      'Yes. Photo Mechanic offers a $299 perpetual licence (manual browsing, no AI) and Excire Foto offers a $249 / €229 one-time lifetime licence with local AI culling.',
+    answer: `Yes. Photo Mechanic offers a $${PM_STD.perpetual} perpetual licence (manual browsing, no AI) and Excire Foto offers a $${EX_LIFE.perpetual} one-time purchase with local AI culling.`,
   },
   {
     question: 'Which culling tools export directly to Lightroom Classic?',
@@ -196,31 +201,31 @@ export default function CullingToolFinderPage() {
                   <td className="py-3 px-3.5 font-medium text-[#20221F]">Aftershoot Select</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">High-volume weddings &amp; flat pricing</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Local, with optional uploads</td>
-                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$10/mo annual</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">${AF_SELECT.annualPerMonth}/mo annual</td>
                 </tr>
                 <tr className="border-b border-[#E6E7E1]">
                   <td className="py-3 px-3.5 font-medium text-[#20221F]">FilterPixel</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Older laptops &amp; genre-specific DeepCull</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Cloud</td>
-                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$14.99/mo annual</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">${FP_STD.annualPerMonth}/mo annual</td>
                 </tr>
                 <tr className="border-b border-[#E6E7E1]">
                   <td className="py-3 px-3.5 font-medium text-[#20221F]">Narrative Select</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Assisted culling with face &amp; eye panels</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Local</td>
-                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$18/mo annual</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">Lite ${NS_LITE.annualPerMonth}/mo billed yearly</td>
                 </tr>
                 <tr className="border-b border-[#E6E7E1]">
                   <td className="py-3 px-3.5 font-medium text-[#20221F]">Photo Mechanic</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Manual high-speed browsing &amp; IPTC tagging</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Local (100% offline)</td>
-                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$14.99/mo or $299 perpetual</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">${PM_STD.monthly}/mo, ${PM_STD.annualTotal}/yr, or ${PM_STD.perpetual} perpetual</td>
                 </tr>
                 <tr className="border-b border-[#E6E7E1]">
                   <td className="py-3 px-3.5 font-medium text-[#20221F]">Excire Foto</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">One-time AI purchase with no subscription</td>
                   <td className="py-3 px-3.5 text-[#4A4E49]">Local</td>
-                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$249 / €229 lifetime</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">${EX_LIFE.perpetual} one-time</td>
                 </tr>
               </tbody>
             </table>

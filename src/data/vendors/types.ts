@@ -15,8 +15,12 @@ export interface VendorPlan {
   monthly?: number;
   annualPerMonth?: number;
   annualTotal?: number;
+  annualBilledMonthly?: number;
+  twoYearTotal?: number;
   perpetual?: number;
   perPhoto?: number;
+  baseMonthly?: number;
+  displaySummary?: string;
   currency: CurrencyCode;
   notes?: string;
   sourceUrl: string;
