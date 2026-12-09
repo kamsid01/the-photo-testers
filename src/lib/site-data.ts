@@ -1,5 +1,6 @@
 import siteRaw from '@/data/site.json';
 import articlesRaw from '@/data/articles.json';
+import { autoLinkRuns } from '@/lib/internal-links';
 
 export interface Run {
   t: string;
@@ -404,6 +405,8 @@ export function buildArticlePageData(slug: string) {
   let heroUsed = false;
   const out: any[] = [];
   const toc: { id: string; label: string }[] = [];
+  const usedAutoLinks = new Set<string>();
+  const currentPath = `/${a.slug}`;
 
   blocks.forEach((b) => {
     if (b.type === 'h2') {
@@ -438,13 +441,15 @@ export function buildArticlePageData(slug: string) {
       if (b.runs[0] && b.runs[0].b && /^Pricing:/.test(b.runs[0].t)) {
         out.push({ isPricing: true, runs: formatRuns(b.runs) });
       } else {
-        out.push({ isP: true, runs: formatRuns(b.runs) });
+        out.push({ isP: true, runs: formatRuns(autoLinkRuns(b.runs, currentPath, usedAutoLinks, 10) as Run[]) });
       }
     } else if ((b.type === 'ul' || b.type === 'ol') && b.items) {
       out.push({
         isUl: b.type === 'ul',
         isOl: b.type === 'ol',
-        items: b.items.map((it) => ({ runs: formatRuns(it) })),
+        items: b.items.map((it) => ({
+          runs: formatRuns(autoLinkRuns(it, currentPath, usedAutoLinks, 10) as Run[]),
+        })),
       });
     } else if (b.type === 'table' && b.head && b.rows) {
       const cols = b.head.length || (b.rows[0] || []).length;
