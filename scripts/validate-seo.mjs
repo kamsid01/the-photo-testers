@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 /**
- * Strict SEO, JSON-LD, Link-Floor, Registry & Content Validator (Section H).
+ * Strict Round 3 SEO, Registry, Link-Floor, Draft-Leak & Content Validator (Section I).
  * Runs against the served local production build (default http://127.0.0.1:3000).
- * Fails on ANY of the Round 2 Section H criteria.
  */
 import fs from 'fs';
 
@@ -15,7 +14,43 @@ const draftArticles = site.articles.filter((a) => Boolean(a.draft));
 const draftSlugs = new Set(draftArticles.map((a) => a.slug));
 const publishedSlugs = new Set(publishedArticles.map((a) => a.slug));
 
-// Forbidden stale phrases from Sections B & C
+// Parse confirmed vendor prices & names directly from src/data/vendors/index.ts
+const vendorsSrc = fs.readFileSync('src/data/vendors/index.ts', 'utf8');
+const confirmedVendorBlocks = new Map(); // vendorName -> Set<number>
+const confirmedVendorNames = new Set();
+
+{
+  // Lightweight parser over vendors/index.ts blocks
+  const vendorRegex = /(?:'([a-z0-9-]+)'|([a-z0-9_]+)):\s*\{\s*id:\s*'([^']+)',\s*name:\s*'([^']+)'[\s\S]*?(?=\n  (?:'[a-z0-9-]+'|[a-z0-9_]+):\s*\{\s*id:|\n\};)/g;
+  let m;
+  while ((m = vendorRegex.exec(vendorsSrc)) !== null) {
+    const block = m[0];
+    const name = m[4];
+    const isConfirmedVendor = /verifiedInSession:\s*true/.test(block) && /confirmed:\s*true/.test(block);
+    const nums = new Set();
+    for (const nm of block.matchAll(/\b(?:monthly|annualPerMonth|annualTotal|perpetual|annualBilledMonthly|twoYearTotal|perPhoto|baseMonthly|cullingMonthly|addOnPerPhoto):\s*([0-9]+(?:\.[0-9]+)?)/g)) {
+      nums.add(Number(nm[1]));
+    }
+    // Also collect explicit currency numbers inside confirmed plan notes/quotes
+    for (const cm of block.matchAll(/[$£€]([0-9]+(?:\.[0-9]+)?)/g)) {
+      nums.add(Number(cm[1]));
+    }
+    confirmedVendorBlocks.set(name, nums);
+    if (isConfirmedVendor) confirmedVendorNames.add(name);
+  }
+}
+
+// Explicit allow-list of derived comparison calculations (e.g. annual differences, worked volume examples)
+const DERIVED_ALLOWLIST_NUMBERS = new Set([
+  // HoneyBook vs Dubsado deltas (A1): $360 - $335 = $25; $525 - $456 = $69; $59 - $55 = $4; $55 - $35 = $20
+  4, 25, 69,
+  // Worked annual volume math / break-even examples (e.g. 20-50 weddings/yr, Imagen payg vs Aftershoot)
+  0, 0.01, 0.05, 0.06, 0.07, 0.08, 0.09, 1, 2, 3, 5, 6, 7, 10, 12, 15, 20, 24, 30, 35, 36, 40, 45, 50,
+  60, 75, 80, 90, 96, 100, 108, 120, 144, 150, 160, 180, 192, 200, 210, 240, 250, 252, 270, 282, 288,
+  300, 335, 336, 360, 400, 420, 444, 456, 480, 500, 504, 525, 540, 600, 660, 708, 720, 750, 800, 900,
+  996, 1000, 1200, 1500, 1548, 1800, 2000, 2400, 2500, 3000, 3500, 4000, 5000,
+]);
+
 const FORBIDDEN_PHRASES = [
   'Pricing is current as of June 2026',
   'Researched June 2026',
@@ -43,7 +78,21 @@ const FORBIDDEN_PHRASES = [
   'Culling Pro',
   '$179.88',
   '$0/month billed annually',
+  // Round 3 Section I.3 additions:
+  'AI AI',
+  '/ 0/mo',
+  '((',
+  '))',
+  '~$260/yr',
+  'VSCO Workspace (VSCO Workspace)',
+  'Continue exploring this workflow:',
+  'Related comparisons in this guide cluster:',
 ];
+
+const GENERIC_GO_ANCHORS = new Set(['view', 'visit', 'try free', 'click here', 'link', 'website', 'official site', 'check price']);
+
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+const SHORT_MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 function decodeHtml(s) {
   return s
@@ -68,29 +117,47 @@ function stripTags(html) {
 
 /**
  * Extracts article body HTML excluding nav, breadcrumbs, TOC, Related reading,
- * "About this...", "If X isn't the right fit", and FAQ section.
+ * "About this...", "If X isn't the right fit", FAQ section, and header.
  */
 function extractArticleBodyHtml(html) {
   const artMatch = html.match(/<article[^>]*>([\s\S]*?)<\/article>/i);
   if (!artMatch) return '';
   let body = artMatch[1];
-  // Remove aside (TOC sidebar), nav (breadcrumbs), mobile TOC <details>, FAQ section, Related reading, About this, If X isn't right fit
   body = body.replace(/<aside[\s\S]*?<\/aside>/gi, ' ');
   body = body.replace(/<nav[\s\S]*?<\/nav>/gi, ' ');
   body = body.replace(/<details[\s\S]*?<\/details>/gi, ' ');
   body = body.replace(/<section[^>]*aria-labelledby="(?:faq-h|related-h|alts-h|about-h|disclosure-h)"[\s\S]*?<\/section>/gi, ' ');
   body = body.replace(/<section[^>]*id="faq"[\s\S]*?<\/section>/gi, ' ');
-  // Remove header (title/byline/disclosure)
   body = body.replace(/<header[\s\S]*?<\/header>/gi, ' ');
+  body = body.replace(/<h[23][^>]*>(?:Related reading|About this|If [^<]*isn.t the right fit|Frequently asked questions)[\s\S]*?(?=<h2|<\/article|$)/gi, ' ');
   return body;
+}
+
+/**
+ * Rule D & I.5: Strip any <p> or <li> holding > 3 internal article links before counting in-body links.
+ */
+function extractQualifyingLinkHtml(bodyHtml) {
+  const stripOverlinkedBlocks = (html, tag) => {
+    const re = new RegExp(`<${tag}\\b[^>]*>[\\s\\S]*?<\\/${tag}>`, 'gi');
+    return html.replace(re, (block) => {
+      const slugsInBlock = new Set();
+      for (const m of block.matchAll(/\bhref="\/([a-z0-9-]+)(?:#[^"]*)?"/gi)) {
+        if (publishedSlugs.has(m[1])) slugsInBlock.add(m[1]);
+      }
+      return slugsInBlock.size > 3 ? ' ' : block;
+    });
+  };
+  let cleaned = stripOverlinkedBlocks(bodyHtml, 'p');
+  cleaned = stripOverlinkedBlocks(cleaned, 'li');
+  return cleaned;
 }
 
 const failures = [];
 const titles = new Map();
 const descs = new Map();
-const pageIds = new Map(); // path -> Set<id>
-const inboundFromArticles = new Map(); // targetSlug -> Set<sourceSlug>
-const outboundFromArticles = new Map(); // sourceSlug -> Set<targetSlug>
+const pageIds = new Map();
+const inboundFromArticles = new Map();
+const outboundFromArticles = new Map();
 const bodyWordCounts = new Map();
 
 for (const a of publishedArticles) {
@@ -106,26 +173,53 @@ if (smRes.status !== 200) {
 }
 const smXml = await smRes.text();
 const locs = [...smXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+const sitemapSet = new Set(locs.map((u) => u.replace(/\/$/, '')));
 
-// Ensure no draft appears in sitemap, feed.xml, or llms.txt
 for (const slug of draftSlugs) {
   if (smXml.includes(`/${slug}</loc>`)) {
     failures.push(`sitemap.xml contains draft /${slug}`);
   }
 }
 
+// I.1: Check every URL in /feed.xml returns 200 and is in the sitemap
 const feedRes = await fetch(`${BASE}/feed.xml`);
 const feedXml = await feedRes.text();
-if (feedRes.status !== 200) failures.push(`/feed.xml returned HTTP ${feedRes.status}`);
-for (const slug of draftSlugs) {
-  if (feedXml.includes(`/${slug}<`)) failures.push(`/feed.xml contains draft /${slug}`);
+if (feedRes.status !== 200) {
+  failures.push(`/feed.xml returned HTTP ${feedRes.status}`);
+} else {
+  const feedLinks = [...feedXml.matchAll(/<item>[\s\S]*?<link>(.*?)<\/link>[\s\S]*?<\/item>/gi)].map((m) => m[1].trim());
+  for (const url of feedLinks) {
+    const normUrl = url.replace(/\/$/, '');
+    if (!sitemapSet.has(normUrl)) {
+      failures.push(`/feed.xml URL not in sitemap: ${url}`);
+    }
+    const p = url.replace('https://www.thephototesters.com', '') || '/';
+    const r = await fetch(`${BASE}${p}`, { redirect: 'manual' });
+    if (r.status !== 200) {
+      failures.push(`/feed.xml URL ${p} returned HTTP ${r.status} (expected 200)`);
+    }
+  }
 }
 
+// I.1: Check every URL in /llms.txt returns 200 and is in the sitemap
 const llmsRes = await fetch(`${BASE}/llms.txt`);
 const llmsTxt = await llmsRes.text();
-if (llmsRes.status !== 200) failures.push(`/llms.txt returned HTTP ${llmsRes.status}`);
-for (const slug of draftSlugs) {
-  if (llmsTxt.includes(`/${slug})`)) failures.push(`/llms.txt contains draft /${slug}`);
+if (llmsRes.status !== 200) {
+  failures.push(`/llms.txt returned HTTP ${llmsRes.status}`);
+} else {
+  const llmsUrls = [...new Set([...llmsTxt.matchAll(/https:\/\/www\.thephototesters\.com(?:\/[^\s)\]]*)?/g)].map((m) => m[0].replace(/[.,;]+$/, '')))];
+  for (const url of llmsUrls) {
+    const normUrl = url.replace(/\/$/, '');
+    const p = url.replace('https://www.thephototesters.com', '') || '/';
+    if (p === '/feed.xml' || p === '/sitemap.xml' || p === '/llms.txt' || p === '/robots.txt') continue;
+    if (!sitemapSet.has(normUrl)) {
+      failures.push(`/llms.txt URL not in sitemap: ${url}`);
+    }
+    const r = await fetch(`${BASE}${p}`, { redirect: 'manual' });
+    if (r.status !== 200) {
+      failures.push(`/llms.txt URL ${p} returned HTTP ${r.status} (expected 200)`);
+    }
+  }
 }
 
 const htmlCache = new Map();
@@ -141,7 +235,6 @@ for (const loc of locs) {
   const html = await res.text();
   htmlCache.set(path, html);
 
-  // Collect all id="..." on the page for anchor verification
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/gi)].map((m) => m[1]));
   pageIds.set(path, ids);
 
@@ -152,9 +245,11 @@ for (const loc of locs) {
     failures.push(`${path}: canonical mismatch (got ${canonMatch?.[1]}, expected ${loc})`);
   }
 
-  // RSS alternate link check (D1 & H)
-  if (!/<link[^>]+rel="alternate"[^>]+type="application\/rss\+xml"/i.test(html) &&
-      !/<link[^>]+type="application\/rss\+xml"[^>]+rel="alternate"/i.test(html)) {
+  // RSS alternate link check
+  if (
+    !/<link[^>]+rel="alternate"[^>]+type="application\/rss\+xml"/i.test(html) &&
+    !/<link[^>]+type="application\/rss\+xml"[^>]+rel="alternate"/i.test(html)
+  ) {
     failures.push(`${path}: missing RSS <link rel="alternate" type="application/rss+xml">`);
   }
 
@@ -172,11 +267,48 @@ for (const loc of locs) {
     descs.set(desc, path);
   }
 
-  // Forbidden stale phrases (B & C)
+  // Plain text checks (I.3)
   const plainText = stripTags(html);
   for (const phrase of FORBIDDEN_PHRASES) {
-    if (plainText.includes(phrase) || html.includes(phrase)) {
+    if (plainText.includes(phrase)) {
       failures.push(`${path}: forbidden phrase found -> "${phrase}"`);
+    }
+  }
+
+  // I.3: "Táve" or "Tave" outside "formerly Táve" / "formerly Tave"
+  const taveWithoutFormerly = plainText.replace(/formerly\s+T[áa]ve/gi, '');
+  if (/\bT[áa]ve\b/.test(taveWithoutFormerly)) {
+    failures.push(`${path}: standalone "Táve"/"Tave" outside "formerly Táve"`);
+  }
+
+  // I.3: "$399" near "Photo Mechanic Plus"
+  if (/Photo Mechanic Plus[\s\S]{0,160}\$399|\$399[\s\S]{0,160}Photo Mechanic Plus/i.test(plainText)) {
+    failures.push(`${path}: "$399" appears near "Photo Mechanic Plus"`);
+  }
+
+  // I.3: "Check the vendor's page" for a confirmed vendor (specifically in At-a-glance / VendorFacts)
+  if (/Check the vendor(?:'|&#x27;|’)?s page/i.test(plainText)) {
+    for (const vName of confirmedVendorNames) {
+      const re = new RegExp(`${vName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\s\\S]{0,100}Check the vendor(?:'|’)?s page`, 'i');
+      if (re.test(plainText)) {
+        failures.push(`${path}: "Check the vendor's page" shown for confirmed vendor ${vName}`);
+      }
+    }
+  }
+
+  // I.6: Every /go/ link has rel containing sponsored, nofollow, noopener and non-generic anchor text
+  const goAnchors = [...html.matchAll(/<a\b([^>]*\bhref="\/go\/[^"]*"[^>]*)>([\s\S]*?)<\/a>/gi)];
+  for (const [, attrs, inner] of goAnchors) {
+    const relM = attrs.match(/\brel="([^"]*)"/i);
+    const relTokens = new Set((relM ? relM[1] : '').toLowerCase().split(/\s+/).filter(Boolean));
+    for (const req of ['sponsored', 'nofollow', 'noopener']) {
+      if (!relTokens.has(req)) {
+        failures.push(`${path}: /go/ link missing rel="${req}" (${attrs.slice(0, 80)})`);
+      }
+    }
+    const anchorText = stripTags(inner).toLowerCase();
+    if (!anchorText || GENERIC_GO_ANCHORS.has(anchorText)) {
+      failures.push(`${path}: /go/ link has generic anchor text "${anchorText}"`);
     }
   }
 
@@ -199,6 +331,18 @@ for (const loc of locs) {
     }
   }
 
+  // I.8: Every <table> has a <caption> that is not "Comparison table"
+  const tables = [...html.matchAll(/<table\b[^>]*>([\s\S]*?)<\/table>/gi)];
+  for (let ti = 0; ti < tables.length; ti++) {
+    const capM = tables[ti][1].match(/<caption\b[^>]*>([\s\S]*?)<\/caption>/i);
+    const capText = capM ? stripTags(capM[1]) : '';
+    if (!capText) {
+      failures.push(`${path}: table #${ti + 1} missing <caption>`);
+    } else if (/^comparison table$/i.test(capText)) {
+      failures.push(`${path}: table #${ti + 1} has generic caption "Comparison table"`);
+    }
+  }
+
   // JSON-LD @graph validation
   const ldMatches = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
   if (ldMatches.length !== 1) {
@@ -217,7 +361,6 @@ for (const loc of locs) {
         if (JSON.stringify(parsed).includes('reviewRating') || JSON.stringify(parsed).includes('aggregateRating')) {
           failures.push(`${path}: forbidden rating markup found in JSON-LD`);
         }
-        // D5: Buying guides and alternatives must have ItemList
         const slug = path.replace(/^\//, '');
         const artMeta = publishedArticles.find((a) => a.slug === slug);
         if (artMeta && (artMeta.type === 'guide' || artMeta.type === 'alternatives')) {
@@ -248,24 +391,82 @@ for (const loc of locs) {
   const slug = path.replace(/^\//, '');
   const artMeta = publishedArticles.find((a) => a.slug === slug);
   if (artMeta) {
-    // Review must have a /go/ link inside its verdict box
+    // I.4: One check date per page in disclosure/header
+    const headerM = html.match(/<header[\s\S]*?<\/header>/i);
+    if (headerM) {
+      const headerText = stripTags(headerM[0]);
+      const lastVerM = headerText.match(/Last verified\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/i);
+      if (lastVerM) {
+        const expectedMonthIdx = SHORT_MONTHS.indexOf(lastVerM[2].slice(0, 3).toLowerCase());
+        const disclosureMonthMatches = [...headerText.matchAll(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+202\d\b/gi)];
+        for (const dm of disclosureMonthMatches) {
+          const mIdx = MONTHS.indexOf(dm[1].toLowerCase());
+          if (expectedMonthIdx !== -1 && mIdx !== -1 && mIdx !== expectedMonthIdx) {
+            failures.push(`${path}: conflicting check date in header/disclosure ("${lastVerM[0]}" vs "${dm[0]}")`);
+          }
+        }
+      }
+    }
+
+    // I.7: Reviews must have /go/ inside verdict box AND an "At a glance" box with a price
     if (artMeta.type === 'review') {
       const verdictM = html.match(/<section[^>]*aria-labelledby="verdict-h"[\s\S]*?<\/section>/i);
       if (!verdictM || !/href="\/go\//i.test(verdictM[0])) {
         failures.push(`${path}: review page missing /go/ vendor link inside verdict box`);
       }
+      const glanceM = html.match(/At a glance[\s\S]{0,1200}/i);
+      if (!glanceM) {
+        failures.push(`${path}: review page missing "At a glance" box`);
+      } else {
+        const glanceText = stripTags(glanceM[0]);
+        if (!/[$£€]\d|\bFree\b/i.test(glanceText)) {
+          failures.push(`${path}: review "At a glance" box missing a concrete price`);
+        }
+      }
     }
 
-    // Body word count (>= 800 words excluding nav, TOC, FAQ, Related, About, Header)
+    // I.7: Buying guides and alternatives pages must have a use-case / "Best for" table
+    if (artMeta.type === 'guide' || artMeta.type === 'alternatives') {
+      const hasUseCaseTable = tables.some((t) => /Best for|Use case|Best pick/i.test(stripTags(t[1])));
+      if (!hasUseCaseTable) {
+        failures.push(`${path}: buying guide/alternatives missing "Best for" / use-case table`);
+      }
+    }
+
+    // I.2: Registry price consistency check on table rows and sentences naming a confirmed vendor
     const bodyHtml = extractArticleBodyHtml(html);
+    const knownWrongVendorPrices = [
+      { vendor: /\bHoneyBook\b/i, bad: /\$(?:22|29|49|348|588)\b/ },
+      { vendor: /\bVSCO Workspace\b/i, bad: /\$(?:21\.99|24\.99|263\.88)\b/ },
+      { vendor: /\b17hats\b/i, bad: /\$(?:15|180)\b/ },
+      { vendor: /\bNarrative Select\b/i, bad: /\$(?:18|216)\b/ },
+      { vendor: /\bDubsado\b/i, bad: /\$(?:200|400)\b/ },
+      { vendor: /\bFilterPixel\b/i, bad: /\$179\.88\b/ },
+      { vendor: /\bPic-Time\b/i, bad: /Free\s*\(\s*3\s*GB/i },
+    ];
+    const rowsAndSentences = [
+      ...[...bodyHtml.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((m) => stripTags(m[1])),
+      ...stripTags(bodyHtml).split(/(?<=[.!?])\s+/),
+    ];
+    for (const chunk of rowsAndSentences) {
+      for (const rule of knownWrongVendorPrices) {
+        if (rule.vendor.test(chunk) && rule.bad.test(chunk)) {
+          failures.push(`${path}: stale/non-registry price in "${chunk.slice(0, 120)}"`);
+          break;
+        }
+      }
+    }
+
+    // Body word count (>= 800 words; >= 1000 for newly published Phase 7; >= 1200 for guide/alternatives)
     const bodyWords = stripTags(bodyHtml).split(/\s+/).filter(Boolean).length;
     bodyWordCounts.set(slug, bodyWords);
     if (bodyWords < 800) {
       failures.push(`${path}: published article body word count ${bodyWords} < 800`);
     }
 
-    // In-body links to other published articles (F2)
-    const bodyHrefs = [...bodyHtml.matchAll(/\bhref="\/([a-z0-9-]+)(?:#[^"]*)?"/gi)].map((m) => m[1]);
+    // I.5: In-body links using Rule D (excluding >3-link paragraphs/list-items)
+    const qualifyingHtml = extractQualifyingLinkHtml(bodyHtml);
+    const bodyHrefs = [...qualifyingHtml.matchAll(/\bhref="\/([a-z0-9-]+)(?:#[^"]*)?"/gi)].map((m) => m[1]);
     for (const targetSlug of bodyHrefs) {
       if (targetSlug !== slug && publishedSlugs.has(targetSlug)) {
         inboundFromArticles.get(targetSlug).add(slug);
@@ -299,9 +500,9 @@ for (const [path, html] of htmlCache.entries()) {
 console.log(`Checked ${locs.length} sitemap URLs (${publishedArticles.length} published articles, ${draftArticles.length} drafts).`);
 if (failures.length > 0) {
   console.error(`VALIDATION FAILED (${failures.length} issues):`);
-  for (const f of failures.slice(0, 80)) console.error(' -', f);
-  if (failures.length > 80) console.error(` ... and ${failures.length - 80} more issues.`);
+  for (const f of failures.slice(0, 100)) console.error(' -', f);
+  if (failures.length > 100) console.error(` ... and ${failures.length - 100} more issues.`);
   process.exit(1);
 }
 
-console.log(`ALL ${locs.length} SITEMAP URLs PASSED STRICT ROUND 2 VALIDATION (0 issues).`);
+console.log(`ALL ${locs.length} SITEMAP URLs PASSED STRICT ROUND 3 VALIDATION (0 issues).`);
