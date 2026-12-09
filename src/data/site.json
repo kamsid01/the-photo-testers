@@ -18,7 +18,9 @@
       "intro": [
         "A photography CRM handles the business side of your studio: inquiries, bookings, contracts, invoices, questionnaires, and client communication, so you spend less time on admin and more behind the camera. The best one for you depends on what you need most. Some are built for deep automation, some for simple booking, some specifically for European VAT and GDPR compliance.",
         "When choosing, look at: automated workflows (emails, contracts, payment reminders), a branded client portal, contracts with e-signatures, invoicing and online payments, scheduling, and, if you shoot in the UK or EU, correct VAT handling and a signable data-processing agreement. Pricing matters too, some tools charge a flat monthly fee while others scale with use."
-      ]
+      ],
+      "metaTitle": "Photography CRM Software: Reviews & Guides | Photo Testers",
+      "metaDescription": "Reviews, comparisons and buying guides for photography CRMs: HoneyBook, Dubsado, Studio Ninja, Pixieset Studio and VSCO Workspace, each with dated pricing."
     },
     {
       "slug": "gallery-delivery",
@@ -39,7 +41,8 @@
         "Client gallery software is where your finished photos go to be delivered, viewed, downloaded, and often bought. A good platform makes your galleries feel like an extension of your brand: it loads fast, downloads cleanly, and sells prints without you chasing anyone.",
         "When choosing, look at: a branded, password-protected gallery, favoriting and proofing tools, full-resolution and watermarked download options, a built-in print store (and whether it takes a commission on sales), storage that fits your shooting volume, and a clean mobile experience, since most clients open their gallery on a phone. Pricing almost always scales with storage, so compare platforms at your real volume, not the headline entry price."
       ],
-      "metaDescription": "Compare Pic-Time, Pixieset and ShootProof for client galleries. See how storage, proofing and print sales differ, then estimate costs for your shoot volume."
+      "metaDescription": "Compare Pic-Time, Pixieset and ShootProof for client galleries. See how storage, proofing and print sales differ, then estimate costs for your shoot volume.",
+      "metaTitle": "Client Gallery Software: Reviews & Guides | Photo Testers"
     },
     {
       "slug": "ai-culling-editing",
@@ -150,7 +153,7 @@
     {
       "slug": "aftershoot-vs-evoto",
       "short": "Aftershoot vs Evoto",
-      "metaTitle": "Aftershoot vs Evoto (2026): Pricing, Retouching, Culling Compared",
+      "metaTitle": "Aftershoot vs Evoto (2026): Pricing, Culling, Retouching",
       "cat": "ai-culling-editing",
       "type": "comparison",
       "date": "2026-11-12",
@@ -178,7 +181,8 @@
           "name": "Evoto",
           "text": "you shoot portraits, headshots, or studio work where retouching is the primary task, you want face-shaping and background replacement as core tools, or your volume makes per-export credits cheaper than a flat fee."
         }
-      ]
+      ],
+      "metaDescription": "Aftershoot vs Evoto on verified 2026 US prices: flat fee against credits, culling, retouching controls, cloud or local processing, and two cost examples."
     },
     {
       "slug": "fylm-ai-alternatives",
@@ -191,7 +195,8 @@
       "evidence": "research",
       "pull": null,
       "updated": "2026-12-09",
-      "checked": "December 2026"
+      "checked": "December 2026",
+      "metaDescription": "Fylm.ai alternatives for color grading and LUTs: Dehancer, Colourlab Ai 4, 3D LUT Creator and Pixieset Photo Editor compared on workflow and price."
     },
     {
       "slug": "the-admin-work-thats-quietly-costing-you-bookings",
@@ -217,7 +222,8 @@
       "pull": "What used to be hours of manual sorting becomes a review rather than a search.",
       "updated": "2026-12-09",
       "checked": "December 2026",
-      "metaTitle": "How AI Culling Changed Wedding Post-Production & Its Limits"
+      "metaTitle": "How AI Culling Changed Wedding Post-Production & Its Limits",
+      "metaDescription": "What AI culling changed in wedding post-production, the three shot types it still misjudges, and why a human review pass stays in the workflow."
     },
     {
       "slug": "aftershoot-review",
@@ -283,7 +289,8 @@
         "bestFor": "Wedding, event, and portrait photographers drowning in RAW files who want predictable costs and offline processing.",
         "elsewhere": "If editing quality matters more than culling, Imagen edits better; if you want to keep full manual control of selections, Narrative suits you more.",
         "bottom": "For culling at volume, it's a top pick. The editing is good and improving, but the culling is the reason to buy."
-      }
+      },
+      "metaDescription": "Aftershoot review for 2026: pricing from $10 a month, how the culling, editing and retouching work, what runs offline, and who should skip it."
     },
     {
       "slug": "imagen-ai-review",
@@ -340,7 +347,8 @@
       "imgPos": "80% 50%",
       "evidence": "research",
       "checked": "December 2026",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "metaDescription": "Pixieset, ShootProof, Pic-Time, SmugMug, Zenfolio and CloudSpot compared for client galleries and online proofing: 2026 prices, storage and store fees."
     },
     {
       "slug": "pic-time-vs-pixieset-vs-shootproof",
@@ -456,7 +464,7 @@
       "alts": [
         "aftershoot-vs-evoto"
       ],
-      "metaTitle": "Aftershoot vs Imagen for Wedding Photographers: Pricing and Offline Editing",
+      "metaTitle": "Aftershoot vs Imagen AI (2026): Pricing, Culling and Editing",
       "metaDescription": "At 6,000 edits a year, Imagen costs $300 for base edits or $420 with crop and straighten. Aftershoot Edit costs $360 on annual billing. Compare offline use."
     },
     {
@@ -469,7 +477,9 @@
       "img": "/assets/evoto.webp",
       "evidence": "research",
       "checked": "December 2026",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "metaTitle": "Best AI Culling & Editing Software for Photographers (2026)",
+      "metaDescription": "Aftershoot, Imagen AI, Narrative Select, FilterPixel and Evoto compared for AI photo culling, editing and retouching in 2026, with prices and trade-offs."
     },
     {
       "slug": "photography-crm-vat-gdpr-europe",
@@ -480,7 +490,8 @@
       "summary": "Which CRMs handle VAT and GDPR properly, and where each tool hosts your data.",
       "evidence": "research",
       "checked": "December 2026",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "metaDescription": "Which photography CRMs handle UK and EU VAT invoices and GDPR: Octoa, Fotostudio, Studio Ninja, Dubsado, Pixieset and HoneyBook, with hosting locations."
     },
     {
       "slug": "best-crm-wedding-photographers",
@@ -492,7 +503,8 @@
       "img": "/assets/honeybook-scheduler.webp",
       "evidence": "research",
       "checked": "December 2026",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "metaDescription": "HoneyBook, Studio Ninja, Dubsado, Pixieset Studio and VSCO Workspace compared for wedding photographers: 2026 pricing, automations, scheduling and texting."
     },
     {
       "slug": "dubsado-vs-honeybook",
@@ -536,7 +548,8 @@
       "evidence": "research",
       "checked": "December 2026",
       "from": "HoneyBook",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "metaDescription": "Five HoneyBook alternatives for photographers: Dubsado, Studio Ninja, Pixieset Studio, VSCO Workspace and 17hats, with 2026 prices, free tiers and trade-offs."
     },
     {
       "slug": "photography-crm-pic-time-integration",
@@ -575,7 +588,8 @@
       "evidence": "research",
       "pull": null,
       "updated": "2026-12-09",
-      "checked": "December 2026"
+      "checked": "December 2026",
+      "metaDescription": "Narrative Select alternatives on verified 2026 prices, processing location and trials: Aftershoot, FilterPixel, Photo Mechanic, Excire Foto and Imagen AI."
     }
   ],
   "types": {

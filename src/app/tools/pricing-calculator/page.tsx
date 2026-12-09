@@ -3,8 +3,52 @@ import Link from 'next/link';
 import { PricingCalculator } from '@/components/PricingCalculator';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { buildMetadata } from '@/lib/metadata';
-import { basePageGraph, webApplication } from '@/lib/schema';
+import { basePageGraph, faqPage as faqPageNode, webApplication } from '@/lib/schema';
 import { JsonLd } from '@/components/JsonLd';
+import { calculatePricingEstimate, PricingNumericInputs } from '@/lib/pricing-math';
+
+const WORKED_SCENARIOS: Array<{ label: string; inputs: PricingNumericInputs }> = [
+  {
+    label: 'UK Wedding Photographer (£40,000 take-home, 30 shoots)',
+    inputs: { cur: 'GBP', take: 40000, shoots: 30, costs: 8000, tax: 25, shootH: 8, hiddenH: 14 },
+  },
+  {
+    label: 'US Full-Time Wedding Photographer ($60,000 take-home, 25 shoots)',
+    inputs: { cur: 'USD', take: 60000, shoots: 25, costs: 12000, tax: 28, shootH: 9, hiddenH: 16 },
+  },
+  {
+    label: 'US Portrait & Family Photographer ($45,000 take-home, 60 shoots)',
+    inputs: { cur: 'USD', take: 45000, shoots: 60, costs: 7500, tax: 25, shootH: 2, hiddenH: 5 },
+  },
+];
+
+const PRICING_FAQS = [
+  {
+    question: 'Why is my take-home hourly rate so much lower than my per-shoot fee?',
+    answer:
+      'A shoot fee must cover annual software, gear, insurance, taxes, and every hidden hour spent culling, editing, emailing, and traveling. Dividing net take-home by total hours per shoot reveals your true hourly pay.',
+  },
+  {
+    question: 'How many hidden hours should a wedding photographer include?',
+    answer:
+      'Most wedding photographers spend 12 to 20 hours outside the wedding day on client calls, timelines, culling, editing, gallery delivery, and admin. Adding those hours shows the real impact on hourly earnings.',
+  },
+  {
+    question: 'How does reducing editing time change my hourly rate?',
+    answer:
+      'Cutting 5 hidden hours per shoot keeps your per-shoot fee identical while raising your effective take-home hourly rate, because you earn the same net income in fewer total working hours.',
+  },
+  {
+    question: 'Does this photography pricing calculator save or send my figures?',
+    answer:
+      'No. All calculations run locally in your browser. Financial inputs are never sent to our servers or included in optional measurement events.',
+  },
+  {
+    question: 'Can I use this calculator for UK, US, or European photography businesses?',
+    answer:
+      'Yes. Switch between GBP, USD, and EUR and adjust your local effective tax rate and annual overhead to match your business.',
+  },
+];
 
 export const metadata: Metadata = buildMetadata({
   path: '/tools/pricing-calculator',
@@ -37,8 +81,15 @@ export default function PricingCalculatorPage() {
           'Shareable preset and custom URL links',
         ],
       }),
+      faqPageNode('/tools/pricing-calculator', PRICING_FAQS),
     ],
   });
+
+  const scenarioRows = WORKED_SCENARIOS.map((s) => ({
+    label: s.label,
+    inputs: s.inputs,
+    est: calculatePricingEstimate(s.inputs),
+  }));
 
   return (
     <div className="bg-[#FAF9F6] min-h-[calc(100vh-200px)]">
@@ -177,6 +228,56 @@ export default function PricingCalculatorPage() {
             </ul>
           </section>
         </div>
+
+        {/* Server-rendered worked examples table (Phase 4 & 5) */}
+        <section aria-labelledby="worked-examples-h" className="mt-12 pt-8 border-t border-[#DFE2DB]">
+          <h2 id="worked-examples-h" className="m-0 mb-2 font-serif font-medium text-[26px] leading-[1.2] text-[#20221F]">
+            Worked photography pricing examples
+          </h2>
+          <p className="m-0 mb-5 text-[15.5px] leading-[1.6] text-[#4A4E49] max-w-[68ch]">
+            Computed directly with the calculator&apos;s formula so the reference figures below always match the interactive tool above.
+          </p>
+          <div className="overflow-x-auto border border-[#DFE2DB] rounded bg-white">
+            <table className="w-full border-collapse text-[14.5px] leading-[1.45]">
+              <caption className="sr-only">Worked photography pricing scenarios for wedding and portrait businesses</caption>
+              <thead>
+                <tr className="bg-[#F6F5F1] border-b border-[#20221F] text-left">
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Scenario</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Total hours/shoot</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Required fee/shoot</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Gross hourly</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Take-home hourly</th>
+                </tr>
+              </thead>
+              <tbody>
+                {scenarioRows.map((row) => (
+                  <tr key={row.label} className="border-b border-[#E6E7E1]">
+                    <td className="py-3 px-3.5 font-medium text-[#20221F]">{row.label}</td>
+                    <td className="py-3 px-3.5 text-[#4A4E49]">{row.est.hours} hrs</td>
+                    <td className="py-3 px-3.5 font-semibold text-[#20221F]">{row.est.price}</td>
+                    <td className="py-3 px-3.5 text-[#4A4E49]">{row.est.grossHourly}/hr</td>
+                    <td className="py-3 px-3.5 font-semibold text-[#1F6B3A]">{row.est.takeHourly}/hr</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* Hourly-rate FAQ (synced with FAQPage JSON-LD) */}
+        <section aria-labelledby="pricing-faq-h" className="mt-10 pt-8 border-t border-[#DFE2DB] max-w-[780px]">
+          <h2 id="pricing-faq-h" className="m-0 mb-5 font-serif font-medium text-[26px] leading-[1.2] text-[#20221F]">
+            Frequently asked questions on photography hourly rates
+          </h2>
+          <dl className="m-0 divide-y divide-[#DFE2DB]">
+            {PRICING_FAQS.map((item) => (
+              <div key={item.question} className="py-4">
+                <dt className="font-semibold text-[16px] text-[#20221F] mb-1.5">{item.question}</dt>
+                <dd className="m-0 text-[15.5px] leading-[1.6] text-[#4A4E49]">{item.answer}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
       </div>
     </div>
   );

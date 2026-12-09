@@ -545,7 +545,7 @@
       },
       {
         "type": "h2",
-        "text": "What Aftershoot is",
+        "text": "What is Aftershoot?",
         "id": "what-aftershoot-is"
       },
       {
@@ -575,8 +575,30 @@
       },
       {
         "type": "h2",
-        "text": "Pricing",
+        "text": "How much does Aftershoot cost?",
         "id": "pricing"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Aftershoot costs $10 a month for culling (Select), $30 a month for editing (Edit), $20 a month for retouching (Retouch), or $45 a month for all three modules (Complete) on annual billing, with no per-image fees and a 30-day free trial. If you want a free manual RAW editor instead of batch automation, see our "
+          },
+          {
+            "t": "Photon by Aftershoot review",
+            "href": "/photon-by-aftershoot-review"
+          },
+          {
+            "t": " or our "
+          },
+          {
+            "t": "Aftershoot pricing breakdown",
+            "href": "/aftershoot-pricing"
+          },
+          {
+            "t": "."
+          }
+        ]
       },
       {
         "type": "p",
@@ -872,7 +894,7 @@
       },
       {
         "type": "h2",
-        "text": "So, is Aftershoot worth it?",
+        "text": "Is Aftershoot worth it?",
         "id": "so-is-aftershoot-worth-it"
       },
       {
@@ -2565,6 +2587,32 @@
       },
       {
         "type": "h2",
+        "text": "Which client gallery is best for online proofing?",
+        "id": "online-proofing"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Pixieset and ShootProof are the strongest choices for online proofing because both let clients build favorite lists, leave comments on individual frames, and select album picks from mobile or desktop without creating an account. Choose Pixieset for modern gallery design or ShootProof if you also want built-in contracts and invoicing on paid plans from $8.33/month billed annually."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is the simplest way to deliver photos to clients?",
+        "id": "delivering-photos-to-clients"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "For straightforward client photo delivery, Pixieset offers the cleanest workflow: upload finished JPEGs directly from Lightroom Classic, set a download PIN and resolution limit (web-size or full-resolution), and send a branded gallery link. CloudSpot is the lowest-cost alternative for light volume, starting with a free 5 GB tier and paid plans from $6/month billed annually."
+          }
+        ]
+      },
+      {
+        "type": "h2",
         "text": "FAQ",
         "id": "faq"
       },
@@ -3340,6 +3388,279 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "h2",
+        "text": "Pic-Time vs Pixieset vs ShootProof comparison table",
+        "id": "comparison-table"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "Feature"
+            }
+          ],
+          [
+            {
+              "t": "Pic-Time"
+            }
+          ],
+          [
+            {
+              "t": "Pixieset"
+            }
+          ],
+          [
+            {
+              "t": "ShootProof"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Free plan"
+              }
+            ],
+            [
+              {
+                "t": "3 GB (15% store fee)"
+              }
+            ],
+            [
+              {
+                "t": "3 GB (15% store fee)"
+              }
+            ],
+            [
+              {
+                "t": "3 GB"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Cheapest paid plan"
+              }
+            ],
+            [
+              {
+                "t": "$7/mo annual (20 GB)"
+              }
+            ],
+            [
+              {
+                "t": "$8/mo annual (10 GB)"
+              }
+            ],
+            [
+              {
+                "t": "$8.33/mo annual (20 GB)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Price at 100 GB"
+              }
+            ],
+            [
+              {
+                "t": "$21/mo annual (Pro)"
+              }
+            ],
+            [
+              {
+                "t": "$16/mo annual (Plus)"
+              }
+            ],
+            [
+              {
+                "t": "Check tiered storage plans"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Unlimited plan"
+              }
+            ],
+            [
+              {
+                "t": "Available on Advanced"
+              }
+            ],
+            [
+              {
+                "t": "Available on Pro/Suite"
+              }
+            ],
+            [
+              {
+                "t": "Premium Unlimited"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Store commission"
+              }
+            ],
+            [
+              {
+                "t": "0% on Pro+ (15% Free/Beginner)"
+              }
+            ],
+            [
+              {
+                "t": "0% on paid plans (15% Free)"
+              }
+            ],
+            [
+              {
+                "t": "0% on direct orders"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Contracts & invoicing"
+              }
+            ],
+            [
+              {
+                "t": "No (integrates with HoneyBook/Studio Ninja)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (via Pixieset Studio)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (built-in)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Website builder"
+              }
+            ],
+            [
+              {
+                "t": "No (blogging/portfolios only)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (Pixieset Website)"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Marketing automation"
+              }
+            ],
+            [
+              {
+                "t": "Built-in campaigns & abandoned cart"
+              }
+            ],
+            [
+              {
+                "t": "Basic coupons & reminders"
+              }
+            ],
+            [
+              {
+                "t": "Email campaigns & discounts"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "FAQ",
+        "id": "faq"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which platform is best for print sales? ",
+            "b": true
+          },
+          {
+            "t": "Pic-Time is strongest for automated print sales thanks to built-in seasonal campaigns and abandoned-cart reminders, with 0% commission on Professional plans and above."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Pixieset charge commission on print orders? ",
+            "b": true
+          },
+          {
+            "t": "Pixieset charges a 15% commission on its free 3 GB plan and 0% commission on all paid Client Gallery and Suite plans."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does ShootProof include contracts and invoicing? ",
+            "b": true
+          },
+          {
+            "t": "Yes. ShootProof includes client contracts, digital signatures, and invoicing on paid plans starting at $8.33/month billed annually ($99.99/year)."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which gallery platform is cheapest at 100 GB? ",
+            "b": true
+          },
+          {
+            "t": "Pixieset Plus (100 GB) costs $16/month billed annually ($192/year), compared with Pic-Time Professional (100 GB) at $21/month billed annually ($252/year)."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Can I use Pic-Time with my photography CRM? ",
+            "b": true
+          },
+          {
+            "t": "Yes. Pic-Time has native integrations with HoneyBook and Studio Ninja, and connects to Dubsado through Zapier."
+          }
+        ]
       }
     ],
     "images": []
@@ -3349,6 +3670,21 @@
     "meta": "By The Photo Testers team · Published July 2026 · Updated October 2026 · 10 min read",
     "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified December 2026 against official vendor documentation.",
     "blocks": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "This guide focuses strictly on photo culling software, including both automated AI cullers and fast manual browsers like Photo Mechanic. If you also want AI batch editing and portrait retouching in the same workflow, compare the full suites in our "
+          },
+          {
+            "t": "best AI culling and editing software guide",
+            "href": "/best-ai-culling-editing-software"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
       {
         "type": "box",
         "blocks": [
@@ -7159,6 +7495,21 @@
     "meta": "By The Photo Testers team · Published July 2026 · Updated October 2026 · 11 min read",
     "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified December 2026 against official vendor documentation.",
     "blocks": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "AI culling software automatically scans large RAW shoots to group duplicates, flag blinks and soft focus, and pick top frames before editing. This guide covers tools that cull, edit, and retouch together; if you want dedicated culling tools including manual browsers like Photo Mechanic, read our "
+          },
+          {
+            "t": "best photo culling software guide",
+            "href": "/best-photo-culling-software"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
       {
         "type": "box",
         "blocks": [
@@ -11043,6 +11394,227 @@
       },
       {
         "type": "h2",
+        "text": "Dubsado vs HoneyBook plan-by-plan comparison",
+        "id": "plan-comparison"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "Monthly"
+            }
+          ],
+          [
+            {
+              "t": "Annual"
+            }
+          ],
+          [
+            {
+              "t": "Automations"
+            }
+          ],
+          [
+            {
+              "t": "Public scheduler"
+            }
+          ],
+          [
+            {
+              "t": "Payments"
+            }
+          ],
+          [
+            {
+              "t": "Trial"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Dubsado Starter"
+              }
+            ],
+            [
+              {
+                "t": "$20/mo"
+              }
+            ],
+            [
+              {
+                "t": "$200/yr ($16.67/mo)"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "Stripe, Square, PayPal"
+              }
+            ],
+            [
+              {
+                "t": "21-day free trial"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Dubsado Premier"
+              }
+            ],
+            [
+              {
+                "t": "$40/mo"
+              }
+            ],
+            [
+              {
+                "t": "$400/yr ($33.33/mo)"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Stripe, Square, PayPal"
+              }
+            ],
+            [
+              {
+                "t": "21-day free trial"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "HoneyBook Starter"
+              }
+            ],
+            [
+              {
+                "t": "$36/mo"
+              }
+            ],
+            [
+              {
+                "t": "$348/yr ($29/mo)"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "HoneyBook Payments (US/CA/UK/AU)"
+              }
+            ],
+            [
+              {
+                "t": "7-day free trial"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "HoneyBook Essentials"
+              }
+            ],
+            [
+              {
+                "t": "$59/mo"
+              }
+            ],
+            [
+              {
+                "t": "$588/yr ($49/mo)"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "HoneyBook Payments (US/CA/UK/AU)"
+              }
+            ],
+            [
+              {
+                "t": "7-day free trial"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Worked annual cost example (cheapest plan with automations)",
+        "id": "worked-annual-cost"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "For a photographer who needs automated email workflows and a public booking scheduler, Dubsado Premier costs $400/year billed annually ($480/year monthly) while HoneyBook Essentials costs $588/year billed annually ($708/year monthly)—a $188/year savings with Dubsado before payment processing fees."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Migrating between Dubsado and HoneyBook",
+        "id": "migration-notes"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If you switch platforms mid-season, client contacts export cleanly as CSV files, but email templates, questionnaires, and multi-step workflows must be rebuilt by hand on the new system. Clients on active payment plans will also need to re-enter their payment cards on the new processor."
+          }
+        ]
+      },
+      {
+        "type": "h2",
         "text": "FAQ",
         "id": "faq"
       },
@@ -13484,6 +14056,14 @@
     "meta": "By The Photo Testers team · Published October 2026 · Updated November 2026 · 8 min read",
     "disclosure": "We track each tool's current features, documentation, and pricing model, and weigh what users and independent reviewers report. Where a figure or claim comes from a vendor, we say so. Some links may be affiliate links, which means we may earn a commission if you sign up. It does not change what we write. These tools change often, so always confirm current pricing on the vendor's own page.",
     "blocks": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Dehancer Photo ($199 one-time) is the closest alternative to Fylm.ai for still photographers who want film emulation and halation directly inside Lightroom Classic, Photoshop, or Capture One without a recurring cloud grading subscription."
+          }
+        ]
+      },
       {
         "type": "box",
         "blocks": [
