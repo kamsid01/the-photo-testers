@@ -324,15 +324,19 @@ export default async function PostPage({ params }: Props) {
                 {hasDisclosure && (
                   <div className="mt-4 text-[15px] leading-[1.55] text-[#4A4E49]">
                     <p className="m-0">
-                      <strong className="text-[#20221F]">How this was assessed.</strong> {disclosure?.replace(/^How we assess tools:\s*/i, '')}
+                      <strong className="text-[#20221F]">How this was assessed.</strong>{' '}
+                      {(disclosure || '')
+                        .replace(/^How we assess tools:\s*/i, '')
+                        .replace(/\s*\(?(?:verified|checked|as of)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+202\d\)?\.?/gi, '')
+                        .trim()}
                     </p>
                   </div>
                 )}
                 {!editorial && (
                   <p className="mt-2.5 mb-0 text-[14px] text-[#60645F]">
                     Last verified{' '}
-                    <time dateTime={a.updated || a.date || '2026-12-09'}>
-                      {new Date(`${a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                    <time dateTime={a.checked || a.updated || a.date || '2026-12-09'}>
+                      {new Date(`${a.checked || a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
                         day: 'numeric',
                         month: 'short',
                         year: 'numeric',
@@ -432,6 +436,9 @@ export default async function PostPage({ params }: Props) {
                     Checked {a.checked} · USD
                   </p>
                   <table className="w-full border-collapse text-[15px] tabular-nums">
+                    <caption className="sr-only">
+                      {a.product || a.short} pricing plans and billing tiers, checked {a.checked || a.updated || '2026-12-09'}
+                    </caption>
                     <thead>
                       <tr>
                         <th
@@ -503,24 +510,50 @@ export default async function PostPage({ params }: Props) {
                     </div>
                   )}
                   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-px bg-[#DFE2DB] border border-[#DFE2DB]">
-                    {chooseIf.map((c, ci) => (
-                      <div key={ci} className="bg-white p-4 sm:p-5">
-                        <h3 className="m-0 mb-2 text-[17px] font-semibold text-[#20221F]">
-                          Choose {c.name} if
-                        </h3>
-                        <p className="m-0 text-[15px] leading-[1.55] text-[#4A4E49]">
-                          {c.text}
-                        </p>
-                        {c.href && (
-                          <Link
-                            href={c.href}
-                            className="inline-block mt-2.5 text-[14px] font-semibold text-[#3159D7] hover:underline"
-                          >
-                            {c.linkLabel}
-                          </Link>
-                        )}
-                      </div>
-                    ))}
+                    {chooseIf.map((c, ci) => {
+                      const vendorLookup: Record<string, string> = {
+                        'pic-time': 'pic-time',
+                        pixieset: 'pixieset',
+                        shootproof: 'shootproof',
+                        aftershoot: 'aftershoot',
+                        'imagen ai': 'imagen',
+                        imagen: 'imagen',
+                        dubsado: 'dubsado',
+                        honeybook: 'honeybook',
+                        evoto: 'evoto',
+                        'narrative select': 'narrative-select',
+                        'photo mechanic': 'photo-mechanic',
+                        filterpixel: 'filterpixel',
+                      };
+                      const cardVendorId = vendorLookup[c.name.trim().toLowerCase()];
+                      return (
+                        <div key={ci} className="bg-white p-4 sm:p-5 flex flex-col justify-between gap-3">
+                          <div>
+                            <h3 className="m-0 mb-2 text-[17px] font-semibold text-[#20221F]">
+                              Choose {c.name} if
+                            </h3>
+                            <p className="m-0 text-[15px] leading-[1.55] text-[#4A4E49]">
+                              {c.text}
+                            </p>
+                            {c.href && (
+                              <Link
+                                href={c.href}
+                                className="inline-block mt-2.5 text-[14px] font-semibold text-[#3159D7] hover:underline"
+                              >
+                                {c.linkLabel}
+                              </Link>
+                            )}
+                          </div>
+                          {cardVendorId && (
+                            <div className="pt-2">
+                              <VendorLink vendor={cardVendorId} to="trial" position="verdict">
+                                Visit {c.name} ↗
+                              </VendorLink>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
                   </div>
                   {hasAssumption && (
                     <p className="mt-3 text-[14px] leading-[1.55] text-[#60645F]">

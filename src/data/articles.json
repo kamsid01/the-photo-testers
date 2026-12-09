@@ -10174,6 +10174,127 @@
       },
       {
         "type": "h2",
+        "id": "best-for-use-case",
+        "text": "Best European photography CRM by use case"
+      },
+      {
+        "type": "table",
+        "caption": "European photography CRM picks by VAT, GDPR, and hosting use case, checked 9 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "EU-native VAT & Belgian/French compliance"
+              }
+            ],
+            [
+              {
+                "t": "Fotostudio"
+              }
+            ],
+            [
+              {
+                "t": "Belgian company (Fotosoft SA) with EU-only hosting (Heroku Europe & AWS S3 Europe) and 2-month free trial"
+              }
+            ],
+            [
+              {
+                "t": "€18/mo (Lancement)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Simple single-tier European CRM"
+              }
+            ],
+            [
+              {
+                "t": "Octoa"
+              }
+            ],
+            [
+              {
+                "t": "Built for European studios with one all-inclusive plan and 14-day free trial"
+              }
+            ],
+            [
+              {
+                "t": "€17.50/mo (€210/yr) or €21/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "UK wedding studios needing native Pic-Time sync"
+              }
+            ],
+            [
+              {
+                "t": "Studio Ninja"
+              }
+            ],
+            [
+              {
+                "t": "Direct GBP billing, UK VAT support, and Pro Online Booking Forms"
+              }
+            ],
+            [
+              {
+                "t": "$16/mo ($160/yr) / £13/mo (£130/yr) Starter; $27/mo ($270/yr) / £20/mo (£200/yr) Pro"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Custom international workflows"
+              }
+            ],
+            [
+              {
+                "t": "Dubsado"
+              }
+            ],
+            [
+              {
+                "t": "Available globally with multi-currency invoicing and 21-day free trial"
+              }
+            ],
+            [
+              {
+                "t": "$335/yr Starter; $525/yr Premier"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
         "text": "Why this is a real problem for UK and EU photographers",
         "id": "why-this-is-a-real-problem-for-uk-and-eu-photographers"
       },
@@ -15349,6 +15470,127 @@
       },
       {
         "type": "h2",
+        "id": "best-for-scheduler",
+        "text": "Best photography CRM scheduler by use case"
+      },
+      {
+        "type": "table",
+        "caption": "Photography CRM built-in scheduler comparison by use case, checked 9 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Fastest call-to-contract booking flow (US/CA)"
+              }
+            ],
+            [
+              {
+                "t": "HoneyBook (Essentials)"
+              }
+            ],
+            [
+              {
+                "t": "Documents a direct path from a booked discovery call to a contract and invoice"
+              }
+            ],
+            [
+              {
+                "t": "$38/mo annual ($456/yr) or $59/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Complex multi-step automations & global studios"
+              }
+            ],
+            [
+              {
+                "t": "Dubsado (Premier)"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited custom schedulers attached directly to workflow triggers"
+              }
+            ],
+            [
+              {
+                "t": "$525/yr or $55/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Shoot package & mini-session booking forms"
+              }
+            ],
+            [
+              {
+                "t": "Studio Ninja (Pro)"
+              }
+            ],
+            [
+              {
+                "t": "Native Online Booking Forms for shoot packages (no general discovery-call scheduler)"
+              }
+            ],
+            [
+              {
+                "t": "$27/mo ($270/yr) Pro"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All-in-one galleries plus session booking"
+              }
+            ],
+            [
+              {
+                "t": "Pixieset Studio Manager"
+              }
+            ],
+            [
+              {
+                "t": "Pairs booking and contracts directly inside the Pixieset gallery suite"
+              }
+            ],
+            [
+              {
+                "t": "Free tier available; paid galleries from $8/mo annual"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
         "text": "The comparison",
         "id": "the-comparison"
       },
@@ -17734,6 +17976,127 @@
               ]
             ]
           }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "best-for-narrative-alternatives",
+        "text": "Best Narrative Select alternatives by use case"
+      },
+      {
+        "type": "table",
+        "caption": "Best Narrative Select alternatives by photography workflow, checked 9 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Flat-rate local AI culling & editing"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited images locally with Select, Edit, Retouch, or Complete modules and a 30-day free trial"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo annual ($120/yr) Select"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Cloud DeepCull on older laptops"
+              }
+            ],
+            [
+              {
+                "t": "FilterPixel"
+              }
+            ],
+            [
+              {
+                "t": "Offloads heavy culling to cloud models; 20 DeepCull shoots on Standard"
+              }
+            ],
+            [
+              {
+                "t": "$14.99/mo annual ($180/yr)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "100% manual offline ingest & IPTC speed"
+              }
+            ],
+            [
+              {
+                "t": "Photo Mechanic (Standard)"
+              }
+            ],
+            [
+              {
+                "t": "Instant RAW previewing with zero AI; Plus is withdrawn"
+              }
+            ],
+            [
+              {
+                "t": "$14.99/mo, $149/yr, or $299 perpetual"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "One-time purchase local AI culling"
+              }
+            ],
+            [
+              {
+                "t": "Excire Foto 2027"
+              }
+            ],
+            [
+              {
+                "t": "Runs completely on your computer with no recurring subscription"
+              }
+            ],
+            [
+              {
+                "t": "$249 one-time"
+              }
+            ]
+          ]
         ]
       },
       {

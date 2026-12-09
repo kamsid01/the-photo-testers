@@ -164,18 +164,39 @@ export function runsText(rs?: Run[]): string {
 export function formatRuns(rs?: Run[]): RenderedRun[] {
   return (rs || []).map((r) => {
     const link = !!r.href;
-    const isExternal = !!(r.ext || (r.href && r.href.startsWith('http')));
+    const isGo = !!(r.href && r.href.startsWith('/go/'));
+    const isExternal = !!(r.ext || isGo || (r.href && r.href.startsWith('http')));
     const isCommercial =
+      isGo ||
       r.sponsored === true ||
       (link && /^(view|try free|try aftershoot free|try filterpixel free|get started)$/i.test(r.t.trim()));
 
     let rel: string | undefined = undefined;
-    if (isExternal) {
+    if (isGo) {
+      rel = 'sponsored nofollow noopener';
+    } else if (isExternal) {
       rel = isCommercial ? 'sponsored nofollow noopener' : 'noopener noreferrer';
     }
 
+    let text = r.t;
+    if (isGo && /^(view|visit|try free)$/i.test(text.trim())) {
+      const slug = r.href!.replace(/^\/go\//, '').split(/[/?#]/)[0];
+      const labelMap: Record<string, string> = {
+        'vsco-workspace': 'Visit VSCO Workspace',
+        honeybook: 'Try HoneyBook free',
+        dubsado: 'Visit Dubsado',
+        aftershoot: 'Try Aftershoot free',
+        imagen: 'Visit Imagen AI',
+        'pic-time': 'Visit Pic-Time',
+        pixieset: 'Visit Pixieset',
+        shootproof: 'Visit ShootProof',
+        'studio-ninja': 'Visit Studio Ninja',
+      };
+      text = labelMap[slug] || `Visit ${slug}`;
+    }
+
     return {
-      t: r.t,
+      t: text,
       href: r.href,
       target: isExternal ? '_blank' : undefined,
       rel,
@@ -301,6 +322,10 @@ export function getSiteData(): SiteData {
   return cachedSite;
 }
 
+export function getPublishedArticles(): ArticleSummary[] {
+  return getSiteData().articles;
+}
+
 export function getRawArticlesMap() {
   return articlesRaw as unknown as Record<
     string,
@@ -408,9 +433,19 @@ export function buildArticlePageData(slug: string) {
   const toc: { id: string; label: string }[] = [];
   const usedAutoLinks = new Set<string>();
   const currentPath = `/${a.slug}`;
+  let lastHeading = '';
+  let tableIdx = 0;
+  const checkedIso = a.checked || a.updated || a.date || '2026-12-09';
+  const checkedFmt = new Date(`${checkedIso}T00:00:00Z`).toLocaleDateString('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
 
   blocks.forEach((b) => {
     if (b.type === 'h2') {
+      if (b.text) lastHeading = b.text;
       if (b.productId && b.text) {
         const m = b.text.match(/^(\d+)\.\s+(.+?)(?:\s[-–]\s|:\s)(.+)$/);
         const best = m ? m[3].trim() : '';
@@ -453,10 +488,14 @@ export function buildArticlePageData(slug: string) {
         })),
       });
     } else if (b.type === 'table' && b.head && b.rows) {
+      tableIdx += 1;
       const cols = b.head.length || (b.rows[0] || []).length;
+      const explicitCap = (b as { caption?: string }).caption;
+      const headingPart = lastHeading ? `${lastHeading} — ` : '';
+      const autoCap = `${headingPart}${a.short} (table ${tableIdx}, checked ${checkedFmt})`;
       out.push({
         isTable: true,
-        label: 'Comparison table',
+        label: explicitCap || autoCap,
         minW: `${Math.max(520, cols * 140)}px`,
         cols,
         head: b.head.map((h) => ({ text: runsText(h).trim() || ' ' })),

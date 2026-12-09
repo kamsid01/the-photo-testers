@@ -1,4 +1,4 @@
-import { getSiteData } from '@/lib/site-data';
+import { getPublishedArticles } from '@/lib/site-data';
 import { SITE_NAME, SITE_URL } from '@/lib/metadata';
 
 function escapeXml(str: string): string {
@@ -11,8 +11,7 @@ function escapeXml(str: string): string {
 }
 
 export async function GET() {
-  const site = getSiteData();
-  const articles = [...site.articles].sort((a, b) => {
+  const articles = [...getPublishedArticles()].sort((a, b) => {
     const da = Date.parse(a.date || '2026-01-01');
     const db = Date.parse(b.date || '2026-01-01');
     return db - da;

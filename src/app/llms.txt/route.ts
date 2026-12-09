@@ -1,19 +1,19 @@
-import { getSiteData } from '@/lib/site-data';
+import { getPublishedArticles } from '@/lib/site-data';
 import { SITE_URL } from '@/lib/metadata';
 
 export async function GET() {
-  const site = getSiteData();
+  const published = getPublishedArticles();
 
-  const fmt = (items: typeof site.articles) =>
+  const fmt = (items: typeof published) =>
     items
       .map((a) => `- [${a.metaTitle || a.title}](${SITE_URL}/${a.slug}): ${a.metaDescription || a.summary}`)
       .join('\n');
 
-  const reviews = site.articles.filter((a) => a.type === 'review');
-  const comparisons = site.articles.filter((a) => a.type === 'comparison');
-  const guides = site.articles.filter((a) => a.type === 'guide');
-  const alternatives = site.articles.filter((a) => a.type === 'alternatives');
-  const editorials = site.articles.filter((a) => a.type === 'editorial');
+  const reviews = published.filter((a) => a.type === 'review');
+  const comparisons = published.filter((a) => a.type === 'comparison');
+  const guides = published.filter((a) => a.type === 'guide');
+  const alternatives = published.filter((a) => a.type === 'alternatives');
+  const editorials = published.filter((a) => a.type === 'editorial');
 
   const md = `# The Photo Testers
 
