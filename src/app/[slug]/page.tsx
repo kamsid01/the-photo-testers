@@ -14,6 +14,7 @@ import {
 } from '@/lib/schema';
 import { JsonLd } from '@/components/JsonLd';
 import { AtAGlance } from '@/components/VendorFacts';
+import { VendorLink } from '@/components/VendorLink';
 import { ArticleDesktopToc, ArticleMobileToc } from '@/components/article/ArticleToc';
 import { ArticleBlocks, InlineRuns } from '@/components/article/ArticleBody';
 import { Breadcrumb } from '@/components/Breadcrumb';
@@ -374,6 +375,13 @@ export default async function PostPage({ params }: Props) {
                   <p className="mt-4 pt-4 border-t border-[#DFE2DB] text-[16px] leading-[1.55] text-[#20221F]">
                     <strong>Bottom line:</strong> {verdict.bottom}
                   </p>
+                  {reviewVendorId && reviewVendor && (
+                    <div className="mt-5 pt-4 border-t border-[#DFE2DB]">
+                      <VendorLink vendor={reviewVendorId} to="trial" position="verdict">
+                        Visit {reviewVendor.name} ↗
+                      </VendorLink>
+                    </div>
+                  )}
                 </section>
               )}
 

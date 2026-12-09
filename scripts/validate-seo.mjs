@@ -42,9 +42,10 @@ for (const loc of locs) {
   }
   const html = await res.text();
 
-  // Canonical check
+  // Canonical check (normalize root trailing slash)
   const canonMatch = html.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i);
-  if (!canonMatch || canonMatch[1] !== loc) {
+  const norm = (u) => (u ? u.replace(/\/$/, '') : '');
+  if (!canonMatch || norm(canonMatch[1]) !== norm(loc)) {
     failures.push(`${path}: canonical mismatch (got ${canonMatch?.[1]}, expected ${loc})`);
   }
 

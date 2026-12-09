@@ -130,7 +130,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/pixieset-review.webp"
+      "img": "/assets/thumbs/pixieset-review.webp",
+      "evidence": "research",
+      "short": "Pixieset Review (2026): Client Galleries, Studio & Pricing"
     },
     {
       "slug": "filterpixel-review",
@@ -144,7 +146,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/filterpixel-review.webp"
+      "img": "/assets/thumbs/filterpixel-review.webp",
+      "evidence": "research",
+      "short": "FilterPixel Review & Pricing (2026): Cloud AI Culling"
     },
     {
       "slug": "imagen-ai-alternatives",
@@ -158,7 +162,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/imagen-ai-alternatives.webp"
+      "img": "/assets/thumbs/imagen-ai-alternatives.webp",
+      "evidence": "research",
+      "short": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing"
     },
     {
       "slug": "narrative-select-vs-photo-mechanic",
@@ -172,7 +178,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 5,
-      "img": "/assets/thumbs/narrative-select-vs-photo-mechanic.webp"
+      "img": "/assets/thumbs/narrative-select-vs-photo-mechanic.webp",
+      "evidence": "research",
+      "short": "Narrative Select vs Photo Mechanic (2026): Culling Compared"
     },
     {
       "slug": "narrative-select-review",
@@ -186,7 +194,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/narrative-select-review.webp"
+      "img": "/assets/thumbs/narrative-select-review.webp",
+      "evidence": "research",
+      "short": "Narrative Select Review (2026): Pricing, Speed & Pros/Cons"
     },
     {
       "slug": "shootproof-alternatives",
@@ -200,7 +210,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/shootproof-alternatives.webp"
+      "img": "/assets/thumbs/shootproof-alternatives.webp",
+      "evidence": "research",
+      "short": "ShootProof Alternatives (2026): Galleries, Pricing & Fees"
     },
     {
       "slug": "online-proofing-software-photographers",
@@ -214,7 +226,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/online-proofing-software-photographers.webp"
+      "img": "/assets/thumbs/online-proofing-software-photographers.webp",
+      "evidence": "research",
+      "short": "Online Proofing Software for Photographers (2026)"
     },
     {
       "slug": "photo-mechanic-alternatives",
@@ -228,7 +242,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/photo-mechanic-alternatives.webp"
+      "img": "/assets/thumbs/photo-mechanic-alternatives.webp",
+      "evidence": "research",
+      "short": "Photo Mechanic Alternatives (2026): Fast Culling & Pricing"
     },
     {
       "slug": "narrative-select-vs-aftershoot",
@@ -242,7 +258,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/narrative-select-vs-aftershoot.webp"
+      "img": "/assets/thumbs/narrative-select-vs-aftershoot.webp",
+      "evidence": "research",
+      "short": "Narrative Select vs Aftershoot (2026): Speed, AI & Pricing"
     },
     {
       "slug": "best-crm-for-photographers",
@@ -256,13 +274,15 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 7,
-      "img": "/assets/thumbs/best-crm-for-photographers.webp"
+      "img": "/assets/thumbs/best-crm-for-photographers.webp",
+      "evidence": "research",
+      "short": "Best CRM for Photographers (2026): Top Picks by Studio Type"
     },
     {
       "slug": "aftershoot-pricing",
       "title": "Aftershoot Pricing Explained (2026): Plans, Billing & Costs",
       "metaTitle": "Aftershoot Pricing Explained (2026): Plans & Yearly Costs",
-      "metaDescription": "Aftershoot pricing for 2026: Select ($10/mo), Edit ($30/mo), Retouch ($20/mo), and Complete ($45/mo) billed annually, plus monthly rates and worked yearly costs.",
+      "metaDescription": "Aftershoot pricing for 2026: Select ($10/mo), Edit ($30/mo), Retouch ($20/mo), and Complete ($45/mo) billed annually, plus monthly rates and yearly costs.",
       "summary": "Every Aftershoot plan, monthly vs annual billing, refund and profile-retention terms, and worked yearly costs for culling-only and all-modules photographers.",
       "type": "guide",
       "cat": "ai-culling-editing",
@@ -270,7 +290,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/aftershoot-pricing.webp"
+      "img": "/assets/thumbs/aftershoot-pricing.webp",
+      "evidence": "research",
+      "short": "Aftershoot Pricing Explained (2026): Plans, Billing & Costs"
     },
     {
       "slug": "photon-by-aftershoot-review",
@@ -284,7 +306,9 @@
       "updated": "2026-12-09",
       "checked": "December 2026",
       "read": 6,
-      "img": "/assets/thumbs/photon-by-aftershoot-review.webp"
+      "img": "/assets/thumbs/photon-by-aftershoot-review.webp",
+      "evidence": "research",
+      "short": "Photon by Aftershoot Review (2026): What It Is & Who It Suits"
     },
     {
       "slug": "lightroom-vs-lightroom-classic",

@@ -4,6 +4,27 @@ import Image from 'next/image';
 import { RenderedRun } from '@/lib/site-data';
 import { getImageDimensions } from '@/lib/image-dimensions';
 import { ScrollableTable } from './ScrollableTable';
+import { vendors } from '@/data/vendors';
+import { VendorLink } from '@/components/VendorLink';
+
+function resolveVendorId(href?: string): string | null {
+  if (!href) return null;
+  const lower = href.toLowerCase();
+  if (lower.startsWith('/go/')) {
+    const seg = lower.slice(4).split(/[?#]/)[0];
+    return vendors[seg] ? seg : null;
+  }
+  for (const v of Object.values(vendors)) {
+    try {
+      const vHost = new URL(v.url).hostname.replace(/^www\./, '');
+      const hHost = new URL(href).hostname.replace(/^www\./, '');
+      if (hHost === vHost || hHost.endsWith(`.${vHost}`)) {
+        return v.id;
+      }
+    } catch {}
+  }
+  return null;
+}
 
 export function InlineRuns({ runs }: { runs: RenderedRun[] }) {
   if (!runs || !runs.length) return null;
@@ -13,7 +34,18 @@ export function InlineRuns({ runs }: { runs: RenderedRun[] }) {
         if (r.isLink && r.href) {
           const isExternal = r.target === '_blank' || r.href.startsWith('http');
           if (isExternal) {
-            const computedRel = r.rel || (r.isSponsored ? 'sponsored nofollow noopener' : 'noopener noreferrer');
+            const vendorId = resolveVendorId(r.href);
+            const isCommercial = Boolean(r.isSponsored) || r.t.trim().toLowerCase() === 'view';
+            if (vendorId && isCommercial) {
+              const v = vendors[vendorId];
+              const label = r.t.trim().toLowerCase() === 'view' ? `Visit ${v.name}` : r.t;
+              return (
+                <VendorLink key={i} vendor={vendorId} variant="inline" position="table" showCaption={false}>
+                  {label}
+                </VendorLink>
+              );
+            }
+            const computedRel = r.isSponsored ? 'sponsored nofollow noopener' : 'noopener noreferrer';
             return (
               <a
                 key={i}
@@ -289,6 +321,23 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
         }
 
         if (b.isCta) {
+          const vendorId = resolveVendorId(b.href);
+          if (vendorId) {
+            const to = /try|free|trial/i.test(b.text || '')
+              ? 'trial'
+              : /pricing|price/i.test(b.text || '')
+              ? 'pricing'
+              : undefined;
+            const v = vendors[vendorId];
+            const label = (b.text || '').trim().toLowerCase() === 'view' ? `Visit ${v.name}` : b.text;
+            return (
+              <div key={idx} className="my-4 font-sans">
+                <VendorLink vendor={vendorId} to={to} position="body">
+                  {label} ↗
+                </VendorLink>
+              </div>
+            );
+          }
           return (
             <p
               key={idx}
@@ -297,7 +346,7 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
               <a
                 href={b.href}
                 target={b.target}
-                rel={b.rel || 'sponsored nofollow noopener'}
+                rel="noopener noreferrer"
                 className="inline-flex items-center whitespace-nowrap h-11 px-4 border border-[#20221F] rounded text-[#20221F] no-underline font-semibold text-[15px] bg-white hover:bg-[#20221F] hover:text-white transition-colors"
               >
                 <span>{b.text}</span>
@@ -306,9 +355,7 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
                 </span>
               </a>
               {b.ext && (
-                <span className="text-[13px] text-[#60645F]">
-                  Vendor site. May be an affiliate link.
-                </span>
+                <span className="text-[13px] text-[#60645F]">Vendor site</span>
               )}
             </p>
           );

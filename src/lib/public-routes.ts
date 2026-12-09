@@ -43,7 +43,7 @@ export function normalizePublicPagePath(raw?: string | null): string {
 }
 
 const HOSTNAME_RE = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+$/;
-const INTERNAL_REF_TOKENS = new Set(['embed', 'custom_hash', 'named_example']);
+const INTERNAL_REF_TOKENS = new Set(['embed', 'custom_hash', 'named_example', 'verdict', 'table', 'body', 'footer']);
 
 /**
  * Extracts only a valid lowercase hostname from a referrer URL (or accepts a small
