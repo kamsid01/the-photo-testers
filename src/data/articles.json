@@ -1031,6 +1031,54 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "What is Aftershoot? ",
+            "b": true
+          },
+          {
+            "t": "Aftershoot is a desktop AI photo culling, editing, and retouching application for macOS and Windows that uses flat-fee modular subscriptions (Select $10/month, Edit $30/month, Retouch $20/month, Complete $45/month billed yearly) with no per-image charges."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Aftershoot free? ",
+            "b": true
+          },
+          {
+            "t": "No. Aftershoot is paid software with a 30-day free trial and no free ongoing tier. Paid plans start at $10/month billed yearly ($15/month monthly) for Select culling."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Can Aftershoot run on an older computer? ",
+            "b": true
+          },
+          {
+            "t": "Aftershoot documents a minimum of 8 GB RAM and a relatively recent CPU on macOS or Windows, though 16 GB RAM is much more comfortable for large wedding RAW sets because routine processing runs locally."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Aftershoot retouch on local hardware only? ",
+            "b": true
+          },
+          {
+            "t": "Routine culling, editing, and retouching run locally on your computer. Two things upload: low-resolution copies while the default ‘Help improve Aftershoot’s AI’ toggle is on, and images selected to train a custom profile."
+          }
+        ]
       }
     ],
     "images": [
@@ -2797,6 +2845,62 @@
         ]
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Official pricing sources: "
+          },
+          {
+            "t": "Pixieset",
+            "href": "https://pixieset.com/pricing/",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "Pic-Time",
+            "href": "https://www.pic-time.com/pricing/client-delivery-suite",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "CloudSpot",
+            "href": "https://cloudspot.io/pricing",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "SmugMug",
+            "href": "https://www.smugmug.com/plans",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "Zenfolio",
+            "href": "https://zenfolio.com/plans-pricing/",
+            "ext": 1
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "ShootProof",
+            "href": "https://www.shootproof.com/plans/",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -2901,6 +3005,54 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "What is the best photo delivery software? ",
+            "b": true
+          },
+          {
+            "t": "Pixieset is the strongest all-around photo delivery platform, offering a permanent free 3 GB plan, paid tiers from $8/month billed annually (10 GB) or $16/month (100 GB), and 0% print store commission on paid plans."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which client galleries work well on phones? ",
+            "b": true
+          },
+          {
+            "t": "Pixieset, Pic-Time, CloudSpot, and SmugMug all provide responsive mobile galleries and mobile gallery apps so clients can view, favorite, and download images directly on iOS and Android."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which client galleries deliver video? ",
+            "b": true
+          },
+          {
+            "t": "Pixieset (30 minutes on Free, higher limits on paid plans), Pic-Time (1 GB to 60 GB up to 4K), and Zenfolio (HD and 4K video hosting) all support client video delivery alongside photo galleries."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is there a white-label gallery for photographers? ",
+            "b": true
+          },
+          {
+            "t": "Yes. Paid plans on Pixieset, Pic-Time, CloudSpot, SmugMug, and Zenfolio let you connect a custom domain and remove platform branding from client-facing galleries."
+          }
+        ]
       }
     ],
     "images": [
@@ -3783,6 +3935,38 @@
         ]
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Official pricing sources: "
+          },
+          {
+            "t": "Pic-Time Pricing",
+            "href": "https://www.pic-time.com/pricing/client-delivery-suite",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "Pixieset Pricing",
+            "href": "https://pixieset.com/pricing/",
+            "ext": 1
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "ShootProof Plans",
+            "href": "https://www.shootproof.com/plans/",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -4045,6 +4229,126 @@
             [
               {
                 "t": "$249 / €229 lifetime"
+              }
+            ],
+            [
+              {
+                "t": "Excire Foto",
+                "href": "https://excire.com/en/excire-foto/",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Large shoots & high-resolution files"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Select",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Flat unlimited pricing handles 5,000+ RAW shoots without per-image fees"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo yearly ($120/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Pricing",
+                "href": "https://account.aftershoot.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Mac & Windows local browsing"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Select",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Native macOS & Windows app with fast local RAW rendering and Lightroom/Photoshop/Capture One export"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo Lite / $20/mo Standard yearly"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Pricing",
+                "href": "https://narrative.so/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Small budget"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Select or Narrative Lite",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Both start at $10/month billed yearly for unlimited culling"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo yearly ($120/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Pricing",
+                "href": "https://account.aftershoot.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Fully offline (zero cloud)"
+              }
+            ],
+            [
+              {
+                "t": "Photo Mechanic or Excire Foto 2027",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "100% local processing with no cloud uploads required"
+              }
+            ],
+            [
+              {
+                "t": "Excire $249 one-time; Photo Mechanic see store"
               }
             ],
             [
@@ -5062,6 +5366,66 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "What is the best AI culling software for wedding photos? ",
+            "b": true
+          },
+          {
+            "t": "Aftershoot Select ($10/month billed yearly, $120/year) is the top pick for high-volume wedding culling because pricing stays flat regardless of image count and routine culling runs locally."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "What is the best budget AI culling software? ",
+            "b": true
+          },
+          {
+            "t": "Aftershoot Select ($10/month billed yearly) and Narrative Select Lite ($10/month billed yearly, $15/month monthly) are the lowest-cost recurring culling plans."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which AI culling software works with Lightroom Classic? ",
+            "b": true
+          },
+          {
+            "t": "Aftershoot, FilterPixel, Narrative Select, and Photo Mechanic all export star ratings and color labels directly into Adobe Lightroom Classic catalogs."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "What is the best culling software for sports photography? ",
+            "b": true
+          },
+          {
+            "t": "Photo Mechanic remains the benchmark for sports and press photographers who need instant manual contact-sheet browsing, IPTC metadata templates, and FTP delivery; FilterPixel offers genre-specific sports DeepCull models."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is there free photo culling software? ",
+            "b": true
+          },
+          {
+            "t": "Most dedicated AI cullers offer free trials rather than permanent free plans: Aftershoot gives a 30-day free trial, FilterPixel offers a free trial with 3 DeepCull shoots, and Narrative Select offers a free trial."
+          }
+        ]
       }
     ],
     "images": [
@@ -8043,6 +8407,96 @@
               {
                 "t": "Evoto Pricing",
                 "href": "https://www.evoto.ai/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Small budget (culling only)"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Select or Narrative Lite",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Lowest-cost unlimited culling plans on yearly billing"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo yearly ($120/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Pricing",
+                "href": "https://narrative.so/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Mac & Windows all-in-one"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Complete",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Culling, editing, and retouching in one desktop app"
+              }
+            ],
+            [
+              {
+                "t": "$45/mo yearly ($540/yr) or $55 monthly"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Pricing",
+                "href": "https://account.aftershoot.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Fully offline AI culling"
+              }
+            ],
+            [
+              {
+                "t": "Excire Foto 2027",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "One-time purchase with all AI analysis running locally on your computer"
+              }
+            ],
+            [
+              {
+                "t": "$249 one-time"
+              }
+            ],
+            [
+              {
+                "t": "Excire Foto",
+                "href": "https://excire.com/en/excire-foto/",
                 "ext": 1
               }
             ]
@@ -11719,6 +12173,42 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which photography CRM has two-way texting? ",
+            "b": true
+          },
+          {
+            "t": "Confirm current SMS and two-way texting availability directly on each CRM’s feature page; Studio Ninja and HoneyBook/Dubsado workflows rely primarily on email automation unless paired with add-ons or third-party SMS tools."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which photography CRMs include built-in questionnaires? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook, Dubsado, Studio Ninja, Pixieset Studio, and VSCO Workspace (formerly Táve) all include customizable client questionnaires that feed answers directly into job records."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which CRM can send a reminder email before a session? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook (Essentials and above), Dubsado (Premier, $525/year), Studio Ninja (Pro, $27/month), and VSCO Workspace all automate pre-session reminder emails triggered relative to the shoot date."
+          }
+        ]
       }
     ],
     "images": [
@@ -12320,6 +12810,30 @@
         "runs": [
           {
             "t": "If you switch platforms mid-season, client contacts export cleanly as CSV files, but email templates, questionnaires, and multi-step workflows must be rebuilt by hand on the new system. Clients on active payment plans will also need to re-enter their payment cards on the new processor."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Official pricing sources: "
+          },
+          {
+            "t": "Dubsado Pricing",
+            "href": "https://www.dubsado.com/pricing",
+            "ext": 1
+          },
+          {
+            "t": " and "
+          },
+          {
+            "t": "HoneyBook Pricing",
+            "href": "https://www.honeybook.com/pricing",
+            "ext": 1
+          },
+          {
+            "t": "."
           }
         ]
       },
@@ -13177,6 +13691,54 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Official pricing sources: "
+          },
+          {
+            "t": "Dubsado",
+            "href": "https://www.dubsado.com/pricing",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "Studio Ninja",
+            "href": "https://www.studioninja.co/pricing/",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "Pixieset",
+            "href": "https://pixieset.com/pricing/",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "VSCO Workspace",
+            "href": "https://www.vsco.co/workspace",
+            "ext": 1
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "17hats",
+            "href": "https://www.17hats.com/pricing",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
       },
       {
         "type": "h2",
