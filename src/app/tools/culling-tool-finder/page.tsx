@@ -3,8 +3,36 @@ import Link from 'next/link';
 import { CullingToolFinder } from '@/components/CullingToolFinder';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { buildMetadata } from '@/lib/metadata';
-import { basePageGraph, webApplication } from '@/lib/schema';
+import { basePageGraph, faqPage as faqPageNode, webApplication } from '@/lib/schema';
 import { JsonLd } from '@/components/JsonLd';
+
+const CULLING_FAQS = [
+  {
+    question: 'Which AI culling tool is best for high-volume wedding photographers?',
+    answer:
+      'Aftershoot Select ($10/month billed annually) is usually the best fit for high-volume weddings because pricing is flat regardless of image count and routine culling runs locally.',
+  },
+  {
+    question: 'Which culling tool works best on an older laptop?',
+    answer:
+      'FilterPixel ($14.99/month billed annually) offloads DeepCull analysis to cloud servers, making it easier on older laptops as long as you have reliable upload bandwidth.',
+  },
+  {
+    question: 'Which culling tool keeps me in full manual control?',
+    answer:
+      'Narrative Select ($18/month billed annually) assists with face and eye sharpness panels while leaving final picks to you; Photo Mechanic ($14.99/month or $299 perpetual) is 100% manual with zero AI.',
+  },
+  {
+    question: 'Is there a one-time purchase culling tool with no subscription?',
+    answer:
+      'Yes. Photo Mechanic offers a $299 perpetual licence (manual browsing, no AI) and Excire Foto offers a $249 / €229 one-time lifetime licence with local AI culling.',
+  },
+  {
+    question: 'Which culling tools export directly to Lightroom Classic?',
+    answer:
+      'Aftershoot, FilterPixel, Narrative Select, and Photo Mechanic all export star ratings and color labels cleanly into Lightroom Classic catalogs.',
+  },
+];
 
 export const metadata: Metadata = buildMetadata({
   path: '/tools/culling-tool-finder',
@@ -36,6 +64,7 @@ export default function CullingToolFinderPage() {
           'Primary recommendation plus runner-up with links to full guides',
         ],
       }),
+      faqPageNode('/tools/culling-tool-finder', CULLING_FAQS),
     ],
   });
 
@@ -144,6 +173,73 @@ export default function CullingToolFinderPage() {
               </li>
             </ul>
           </div>
+        </section>
+
+        {/* Server-rendered culling summary table (Phase 5 step 11) */}
+        <section aria-labelledby="culling-ref-h" className="mt-10 pt-8 border-t border-[#DFE2DB]">
+          <h2 id="culling-ref-h" className="m-0 mb-2 font-serif font-medium text-[26px] leading-[1.2] text-[#20221F]">
+            Culling tools compared at a glance
+          </h2>
+          <div className="overflow-x-auto border border-[#DFE2DB] rounded bg-white mt-4">
+            <table className="w-full border-collapse text-[14.5px] leading-[1.45]">
+              <caption className="sr-only">Summary comparison of five photo culling tools</caption>
+              <thead>
+                <tr className="bg-[#F6F5F1] border-b border-[#20221F] text-left">
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Tool</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Best for</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Processing</th>
+                  <th scope="col" className="py-3 px-3.5 font-semibold text-[#20221F]">Price from</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-[#E6E7E1]">
+                  <td className="py-3 px-3.5 font-medium text-[#20221F]">Aftershoot Select</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">High-volume weddings &amp; flat pricing</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Local, with optional uploads</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$10/mo annual</td>
+                </tr>
+                <tr className="border-b border-[#E6E7E1]">
+                  <td className="py-3 px-3.5 font-medium text-[#20221F]">FilterPixel</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Older laptops &amp; genre-specific DeepCull</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Cloud</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$14.99/mo annual</td>
+                </tr>
+                <tr className="border-b border-[#E6E7E1]">
+                  <td className="py-3 px-3.5 font-medium text-[#20221F]">Narrative Select</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Assisted culling with face &amp; eye panels</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Local</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$18/mo annual</td>
+                </tr>
+                <tr className="border-b border-[#E6E7E1]">
+                  <td className="py-3 px-3.5 font-medium text-[#20221F]">Photo Mechanic</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Manual high-speed browsing &amp; IPTC tagging</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Local (100% offline)</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$14.99/mo or $299 perpetual</td>
+                </tr>
+                <tr className="border-b border-[#E6E7E1]">
+                  <td className="py-3 px-3.5 font-medium text-[#20221F]">Excire Foto</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">One-time AI purchase with no subscription</td>
+                  <td className="py-3 px-3.5 text-[#4A4E49]">Local</td>
+                  <td className="py-3 px-3.5 font-semibold text-[#20221F]">$249 / €229 lifetime</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* Culling FAQ (synced with FAQPage JSON-LD) */}
+        <section aria-labelledby="culling-faq-h" className="mt-10 pt-8 border-t border-[#DFE2DB] max-w-[780px]">
+          <h2 id="culling-faq-h" className="m-0 mb-5 font-serif font-medium text-[26px] leading-[1.2] text-[#20221F]">
+            Frequently asked questions on photo culling tools
+          </h2>
+          <dl className="m-0 divide-y divide-[#DFE2DB]">
+            {CULLING_FAQS.map((item) => (
+              <div key={item.question} className="py-4">
+                <dt className="font-semibold text-[16px] text-[#20221F] mb-1.5">{item.question}</dt>
+                <dd className="m-0 text-[15.5px] leading-[1.6] text-[#4A4E49]">{item.answer}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
       </div>
     </div>

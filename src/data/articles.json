@@ -1641,6 +1641,193 @@
       },
       {
         "type": "h2",
+        "text": "Best client gallery software by use case",
+        "id": "best-for-table"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ],
+          [
+            {
+              "t": "Source"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "All-in-one gallery + website + CRM"
+              }
+            ],
+            [
+              {
+                "t": "Pixieset",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Clean client galleries, website builder, and Studio Manager with 0% store commission on paid plans"
+              }
+            ],
+            [
+              {
+                "t": "$8/mo annual (10 GB)"
+              }
+            ],
+            [
+              {
+                "t": "Pixieset Pricing",
+                "href": "https://pixieset.com/pricing/",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Automated print sales"
+              }
+            ],
+            [
+              {
+                "t": "Pic-Time",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Editorial layouts with automated seasonal campaigns and abandoned-cart emails"
+              }
+            ],
+            [
+              {
+                "t": "$7/mo annual (Beginner) / $21/mo (Pro)"
+              }
+            ],
+            [
+              {
+                "t": "Pic-Time Pricing",
+                "href": "https://www.pic-time.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Built-in contracts & invoicing"
+              }
+            ],
+            [
+              {
+                "t": "ShootProof",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "0% commission on direct print orders with client contracts and invoicing included"
+              }
+            ],
+            [
+              {
+                "t": "$8.33/mo annual (20 GB)"
+              }
+            ],
+            [
+              {
+                "t": "ShootProof Pricing",
+                "href": "https://www.shootproof.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Small budget & free starter tier"
+              }
+            ],
+            [
+              {
+                "t": "CloudSpot",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Free 5 GB plan (3 galleries) and lowest paid entry tier"
+              }
+            ],
+            [
+              {
+                "t": "$6/mo annual ($72/yr)"
+              }
+            ],
+            [
+              {
+                "t": "CloudSpot Pricing",
+                "href": "https://cloudspot.io/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Unlimited archive storage"
+              }
+            ],
+            [
+              {
+                "t": "SmugMug",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Unlimited full-resolution photo storage on every tier"
+              }
+            ],
+            [
+              {
+                "t": "$20/mo annual ($240/yr)"
+              }
+            ],
+            [
+              {
+                "t": "SmugMug Plans",
+                "href": "https://www.smugmug.com/plans",
+                "ext": 1
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
         "text": "What client gallery software actually needs to do in 2026",
         "id": "what-client-gallery-software-actually-needs-to-do-in-2026"
       },
@@ -3683,6 +3870,193 @@
           {
             "t": "."
           }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Best photo culling software by use case",
+        "id": "best-for-table"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ],
+          [
+            {
+              "t": "Source"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "High-volume weddings"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Select",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Flat unlimited culling with routine processing on your own Mac or Windows machine"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo annual ($120/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Pricing",
+                "href": "https://aftershoot.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Older laptops / cloud culling"
+              }
+            ],
+            [
+              {
+                "t": "FilterPixel",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Cloud DeepCull models trained by genre without taxing local CPU/GPU"
+              }
+            ],
+            [
+              {
+                "t": "$14.99/mo annual"
+              }
+            ],
+            [
+              {
+                "t": "FilterPixel Pricing",
+                "href": "https://filterpixel.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Portraits & expression checks"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Select",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Fast local RAW previews with face and eye sharpness panels so you make every final pick"
+              }
+            ],
+            [
+              {
+                "t": "$18/mo annual"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Pricing",
+                "href": "https://narrative.so/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Sports, events & manual speed"
+              }
+            ],
+            [
+              {
+                "t": "Photo Mechanic",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "100% offline contact sheet ingestion and IPTC tagging with zero AI automation"
+              }
+            ],
+            [
+              {
+                "t": "$14.99/mo or $299 perpetual"
+              }
+            ],
+            [
+              {
+                "t": "Camera Bits",
+                "href": "https://home.camerabits.com",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "One-time purchase with AI"
+              }
+            ],
+            [
+              {
+                "t": "Excire Foto",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Local AI keywording and culling bought outright with no recurring subscription"
+              }
+            ],
+            [
+              {
+                "t": "$249 / €229 lifetime"
+              }
+            ],
+            [
+              {
+                "t": "Excire Foto",
+                "href": "https://excire.com/en/excire-foto/",
+                "ext": 1
+              }
+            ]
+          ]
         ]
       },
       {
@@ -7511,6 +7885,193 @@
         ]
       },
       {
+        "type": "h2",
+        "text": "Best AI culling and editing software by use case",
+        "id": "best-for-table"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ],
+          [
+            {
+              "t": "Source"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "High-volume weddings"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Flat price that does not rise with image count, and routine processing runs locally"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo annual (Select) / $30/mo (Edit)"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Pricing",
+                "href": "https://aftershoot.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Lightroom Classic editing quality"
+              }
+            ],
+            [
+              {
+                "t": "Imagen AI",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Deep Lightroom Classic catalog integration with Personal AI Profiles trained on 2,000+ edits"
+              }
+            ],
+            [
+              {
+                "t": "$0.05/photo ($7/mo min)"
+              }
+            ],
+            [
+              {
+                "t": "Imagen AI Pricing",
+                "href": "https://imagen-ai.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Assisted culling & manual control"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Select",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Local RAW previews with close-up eye and expression panels; exports to Lightroom, Photoshop, and Capture One"
+              }
+            ],
+            [
+              {
+                "t": "$18/mo annual"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Pricing",
+                "href": "https://narrative.so/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Cloud culling on older laptops"
+              }
+            ],
+            [
+              {
+                "t": "FilterPixel",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Offloads DeepCull genre-specific analysis to cloud servers"
+              }
+            ],
+            [
+              {
+                "t": "$14.99/mo annual"
+              }
+            ],
+            [
+              {
+                "t": "FilterPixel Pricing",
+                "href": "https://filterpixel.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Portrait & skin retouching"
+              }
+            ],
+            [
+              {
+                "t": "Evoto",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Granular skin, stray-hair, and glasses-glare controls paid only on exported frames"
+              }
+            ],
+            [
+              {
+                "t": "Credit packs (~$83.99/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Evoto Pricing",
+                "href": "https://www.evoto.ai/pricing",
+                "ext": 1
+              }
+            ]
+          ]
+        ]
+      },
+      {
         "type": "box",
         "blocks": [
           {
@@ -9797,6 +10358,193 @@
             ],
             "cls": ""
           }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Best wedding photography CRM by use case",
+        "id": "best-for-table"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "t": "Use case"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Price from"
+            }
+          ],
+          [
+            {
+              "t": "Source"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Fast setup & client experience"
+              }
+            ],
+            [
+              {
+                "t": "HoneyBook",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Polished interactive Smart Files, native Pic-Time sync, and online scheduler on Essentials+"
+              }
+            ],
+            [
+              {
+                "t": "$29/mo annual (Starter) / $49/mo (Essentials)"
+              }
+            ],
+            [
+              {
+                "t": "HoneyBook Pricing",
+                "href": "https://www.honeybook.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Deep workflow customization"
+              }
+            ],
+            [
+              {
+                "t": "Dubsado",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Flexible custom forms, automated workflows, and public scheduler on Premier at lower annual cost"
+              }
+            ],
+            [
+              {
+                "t": "$200/yr Starter / $400/yr Premier"
+              }
+            ],
+            [
+              {
+                "t": "Dubsado Pricing",
+                "href": "https://www.dubsado.com/pricing",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Global / UK & Australia studios"
+              }
+            ],
+            [
+              {
+                "t": "Studio Ninja",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Photographer-specific workflows, Online Booking for shoot packages, and native Pic-Time order tracking"
+              }
+            ],
+            [
+              {
+                "t": "$160/yr Starter / $270/yr Pro"
+              }
+            ],
+            [
+              {
+                "t": "Studio Ninja Pricing",
+                "href": "https://www.studioninja.co/pricing/",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Bundled with client galleries"
+              }
+            ],
+            [
+              {
+                "t": "Pixieset Studio",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Contracts, invoices, and booking inside the same dashboard as Pixieset galleries"
+              }
+            ],
+            [
+              {
+                "t": "Included in Pixieset Suite plans"
+              }
+            ],
+            [
+              {
+                "t": "Pixieset Pricing",
+                "href": "https://pixieset.com/pricing/",
+                "ext": 1
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Complex multi-brand reporting"
+              }
+            ],
+            [
+              {
+                "t": "VSCO Workspace (formerly Táve)",
+                "b": true
+              }
+            ],
+            [
+              {
+                "t": "Granular job pipelines, tax reporting, and multi-brand studio automation"
+              }
+            ],
+            [
+              {
+                "t": "$24.99/mo annual"
+              }
+            ],
+            [
+              {
+                "t": "VSCO Workspace",
+                "href": "https://www.vsco.co/workspace",
+                "ext": 1
+              }
+            ]
+          ]
         ]
       },
       {
@@ -18942,6 +19690,71 @@
           {
             "t": "Affiliate disclosure",
             "href": "/affiliate-disclosure"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "FAQ",
+        "id": "faq"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Which Lightroom is better for wedding photographers? ",
+            "b": true
+          },
+          {
+            "t": "Lightroom Classic is better for most wedding photographers because it stores RAW catalogs on local drives, integrates natively with Aftershoot and Imagen AI, and avoids paying for multi-terabyte cloud storage."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Adobe’s Photography Plan include both Lightroom and Lightroom Classic? ",
+            "b": true
+          },
+          {
+            "t": "Yes. Adobe’s Photography Plan (1 TB, $19.99/month billed annually) includes Lightroom Classic, cloud-based Lightroom, and Photoshop."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Can I use Aftershoot or Imagen AI with cloud Lightroom? ",
+            "b": true
+          },
+          {
+            "t": "Both Aftershoot and Imagen AI integrate most smoothly with Lightroom Classic catalogs. Cloud-based Lightroom requires exporting or managing local folders with XMP sidecars."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Lightroom Classic require an internet connection? ",
+            "b": true
+          },
+          {
+            "t": "No. Lightroom Classic works locally with files stored on your internal or external SSDs, requiring only periodic Adobe Creative Cloud licence checks."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "When should a photographer choose cloud Lightroom over Classic? ",
+            "b": true
+          },
+          {
+            "t": "Choose cloud Lightroom if you shoot lower volume and want seamless full-resolution editing across desktop, iPad, and phone without managing local catalog backups."
           }
         ]
       }

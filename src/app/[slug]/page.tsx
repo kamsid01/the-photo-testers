@@ -13,6 +13,7 @@ import {
   softwareApplication as softwareAppNode,
 } from '@/lib/schema';
 import { JsonLd } from '@/components/JsonLd';
+import { AtAGlance } from '@/components/VendorFacts';
 import { ArticleDesktopToc, ArticleMobileToc } from '@/components/article/ArticleToc';
 import { ArticleBlocks, InlineRuns } from '@/components/article/ArticleBody';
 import { Breadcrumb } from '@/components/Breadcrumb';
@@ -140,8 +141,13 @@ export default async function PostPage({ params }: Props) {
   const REVIEW_VENDOR_MAP: Record<string, string> = {
     'aftershoot-review': 'aftershoot',
     'imagen-ai-review': 'imagen',
+    'photon-by-aftershoot-review': 'photon',
+    'narrative-select-review': 'narrative-select',
+    'filterpixel-review': 'filterpixel',
+    'pixieset-review': 'pixieset',
   };
-  const reviewVendor = REVIEW_VENDOR_MAP[a.slug] ? vendors[REVIEW_VENDOR_MAP[a.slug]] : undefined;
+  const reviewVendorId = REVIEW_VENDOR_MAP[a.slug];
+  const reviewVendor = reviewVendorId ? vendors[reviewVendorId] : undefined;
   const aboutNode = reviewVendor
     ? softwareAppNode({
         name: reviewVendor.name,
@@ -284,7 +290,23 @@ export default async function PostPage({ params }: Props) {
                     </p>
                   </div>
                 )}
+                {!editorial && (
+                  <p className="mt-2.5 mb-0 text-[14px] text-[#60645F]">
+                    Last verified{' '}
+                    <time dateTime={a.updated || a.date || '2026-12-09'}>
+                      {new Date(`${a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                        day: 'numeric',
+                        month: 'short',
+                        year: 'numeric',
+                        timeZone: 'UTC',
+                      })}
+                    </time>
+                  </p>
+                )}
               </header>
+
+              {/* At-a-glance facts box for single-product reviews (Phase 5 step 3) */}
+              {reviewVendorId && <AtAGlance vendorId={reviewVendorId} />}
 
               {/* Mobile TOC Details */}
               {showSidebar && <ArticleMobileToc toc={toc} />}
