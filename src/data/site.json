@@ -121,206 +121,339 @@
     {
       "slug": "pixieset-review",
       "title": "Pixieset Review (2026): Client Galleries, Studio & Pricing",
-      "metaTitle": "Pixieset Review (2026): Galleries, Studio & Pricing",
-      "metaDescription": "Pixieset review for 2026: Client Gallery plans from free (3 GB) to $8/mo Basic and $16/mo Plus (100 GB), 0% paid store fee, Studio Manager, and calendar sync.",
+      "metaTitle": "Pixieset Review (2026): Galleries, Storage & Pricing",
+      "metaDescription": "Research-based Pixieset review: Free 3 GB tier, Basic ($8/mo), Plus ($16/mo, 100 GB), Pro ($24/mo, 1,000 GB), Studio Manager, and Pic-Time/ShootProof math.",
       "summary": "Research-based review of Pixieset covering client gallery delivery, print store commissions, Pixieset Studio Manager CRM, calendar sync, and 2026 pricing.",
       "type": "review",
       "cat": "gallery-delivery",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/pixieset-review.webp",
       "evidence": "research",
       "short": "Pixieset Review (2026): Client Galleries, Studio & Pricing",
-      "draft": true
+      "draft": false,
+      "verdict": {
+        "headline": "The cleanest all-in-one gallery, proofing, and studio-website suite for portrait and wedding photographers who want predictable storage tiers.",
+        "bestFor": "Portrait, family, and wedding photographers who want polished mobile galleries, simple favorite-list proofing, and optional Website + Studio Manager tools under one login.",
+        "elsewhere": "Studios whose top priority is automated print-store marketing campaigns (Pic-Time) or unlimited photo archiving on a single mid-tier plan (SmugMug Direct).",
+        "bottom": "Pixieset’s permanent Free tier (3 GB) lets you test real client delivery at $0, and Plus ($16/mo annual for 100 GB) or Pro ($24/mo annual for 1,000 GB) scales cleanly for busy wedding seasons."
+      },
+      "pricing": [
+        [
+          "Free",
+          "$0 (Billed never)",
+          "3 GB photo storage (~1,000+ photos), 30 min video"
+        ],
+        [
+          "Basic",
+          "$8/mo annual ($96/yr) or $10/mo",
+          "10 GB storage (~3,000+ photos)"
+        ],
+        [
+          "Plus",
+          "$16/mo annual ($192/yr) or $20/mo",
+          "100 GB storage (~30,000+ photos)"
+        ],
+        [
+          "Pro",
+          "$24/mo annual ($288/yr) or $30/mo",
+          "1,000 GB storage (~300,000+ photos)"
+        ]
+      ],
+      "pricingNote": "Client Gallery USD pricing verified on pixieset.com/pricing/ on 9 Dec 2026."
     },
     {
       "slug": "filterpixel-review",
       "title": "FilterPixel Review & Pricing (2026): Cloud AI Culling",
-      "metaTitle": "FilterPixel Review & Pricing (2026): Cloud AI Culling",
-      "metaDescription": "FilterPixel review for 2026: cloud DeepCull genre models from $14.99/month billed annually ($180/yr), 3-shoot free trial, upload trade-offs, and who it fits.",
+      "metaTitle": "FilterPixel Review (2026): DeepCull, Pricing & Limits",
+      "metaDescription": "Research-based FilterPixel review: Standard plan ($14.99/mo billed annually at $180/yr), 20 DeepCull shoots, 3-shoot free trial, and how it compares locally.",
       "summary": "Research-based review of FilterPixel covering cloud DeepCull models, verified 2026 pricing, upload bandwidth trade-offs, and how it compares to Aftershoot.",
       "type": "review",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/filterpixel-review.webp",
       "evidence": "research",
       "short": "FilterPixel Review & Pricing (2026): Cloud AI Culling",
-      "draft": true
+      "draft": false,
+      "verdict": {
+        "headline": "A practical hybrid culling and editing tool for photographers on lighter laptops who want cloud DeepCull without per-photo editing fees.",
+        "bestFor": "Portrait and wedding photographers running older or lower-RAM laptops who shoot up to 20 major events per year and want cloud-assisted DeepCull.",
+        "elsewhere": "High-volume studios shooting 30+ weddings per year or working offline on flights and rural venues where local-only Aftershoot Select ($120/yr) is cheaper and uncapped.",
+        "bottom": "FilterPixel Standard costs $14.99/mo billed annually ($180/yr) with unlimited basic culling/editing and 20 DeepCull cloud shoots. Test the free trial (3 DeepCull shoots, 3,000 photos, no card) against Aftershoot Select before deciding."
+      },
+      "pricing": [
+        [
+          "Free Trial",
+          "$0",
+          "3 DeepCull shoots, 3,000 photos, no credit card required"
+        ],
+        [
+          "Standard",
+          "$14.99/mo billed annually ($180/yr)",
+          "Unlimited basic culling & editing, 20 DeepCull shoots, no per-photo fees"
+        ]
+      ],
+      "pricingNote": "Verified on accounts.filterpixel.com/pricing on 9 Dec 2026. Note: FilterPixel no longer uses the old \"Culling Pro\" name; Standard is billed annually at $180/yr."
     },
     {
       "slug": "imagen-ai-alternatives",
       "title": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing",
-      "metaTitle": "Imagen AI Alternatives (2026): Flat-Fee & Local Editing",
-      "metaDescription": "Best Imagen AI alternatives in 2026: Aftershoot Edit ($30/mo flat fee), Evoto (credit retouching), FilterPixel ($14.99/mo), and Narrative Select ($10/mo annual).",
+      "metaTitle": "Imagen AI Alternatives (2026): 5 Flat-Rate & Local Tools",
+      "metaDescription": "Compare the 5 best Imagen AI alternatives in 2026: Aftershoot, Narrative Select Premium, FilterPixel, Evoto, and Photon—with verified flat-rate pricing math.",
       "summary": "Why high-volume photographers look beyond Imagen AI’s per-photo pricing and how Aftershoot, Evoto, FilterPixel, and Narrative Select compare.",
       "type": "alternatives",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/imagen-ai-alternatives.webp",
       "evidence": "research",
       "short": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing",
-      "draft": true
+      "draft": false,
+      "pricingAssumption": "All prices verified 9 Dec 2026 on official vendor pricing pages (Imagen AI $0.05/photo + $7/mo base or $129/mo annual Limitless)."
     },
     {
       "slug": "narrative-select-vs-photo-mechanic",
       "title": "Narrative Select vs Photo Mechanic (2026): Culling Compared",
-      "metaTitle": "Narrative Select vs Photo Mechanic (2026): Culling Guide",
-      "metaDescription": "Narrative Select ($10/mo annual) vs Photo Mechanic ($14.99/mo or $299 perpetual): face-panel AI assistance vs pure manual speed and IPTC metadata workflows.",
+      "metaTitle": "Narrative Select vs Photo Mechanic (2026): Speed & Price",
+      "metaDescription": "Compare Narrative Select ($10–$60/mo yearly) vs Photo Mechanic ($14.99/mo, $149/yr, or $299 perpetual): RAW speed, IPTC metadata, AI face panels, and cost.",
       "summary": "How Narrative Select and Photo Mechanic compare on RAW culling speed, face sharpness checks, IPTC tagging, perpetual vs subscription pricing, and exports.",
       "type": "comparison",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 5,
       "img": "/assets/thumbs/narrative-select-vs-photo-mechanic.webp",
       "evidence": "research",
       "short": "Narrative Select vs Photo Mechanic (2026): Culling Compared",
-      "draft": true
+      "draft": false,
+      "chooseIf": [
+        {
+          "name": "Photo Mechanic",
+          "text": "You shoot sports, journalism, or events where 100% offline speed, deep IPTC metadata templates, and a $299 perpetual licence matter most.",
+          "href": "/photo-mechanic-alternatives"
+        },
+        {
+          "name": "Narrative Select",
+          "text": "You shoot weddings or portraits and want automatic face Close-ups Panels, Eye & Focus Assessments, and optional AI editing ($10–$40/mo yearly).",
+          "href": "/narrative-select-review"
+        }
+      ],
+      "pricingAssumption": "USD pricing checked 9 Dec 2026 on narrative.so/pricing and home.camerabits.com/get-photomechanic/. Photo Mechanic Plus was withdrawn 27 Feb 2026."
     },
     {
       "slug": "narrative-select-review",
       "title": "Narrative Select Review (2026): Pricing, Speed & Pros/Cons",
-      "metaTitle": "Narrative Select Review (2026): Pricing & Assisted Culling",
-      "metaDescription": "Narrative Select review for 2026: assisted local RAW culling from $10/mo annualnth billed annually, face and eye sharpness panels, exports, and honest trade-offs.",
+      "metaTitle": "Narrative Select Review (2026): Plans, Speed & AI Culling",
+      "metaDescription": "Research-based Narrative Select review covering Lite, Standard, Premium, and Ultra pricing ($10–$60/mo yearly), eye-focus panels, and Lightroom workflows.",
       "summary": "Research-based review of Narrative Select covering assisted face-panel culling, verified pricing, Lightroom/Capture One exports, and who should choose it.",
       "type": "review",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/narrative-select-review.webp",
       "evidence": "research",
       "short": "Narrative Select Review (2026): Pricing, Speed & Pros/Cons",
-      "draft": true
+      "draft": false,
+      "verdict": {
+        "headline": "A fast, control-first local RAW viewer and assisted culling tool that keeps photographers firmly in charge of every keeper.",
+        "bestFor": "Wedding and portrait photographers on macOS or Windows who want instant RAW rendering, Eye & Focus Assessments, and Close-ups Panels without handing culling completely to autopilot.",
+        "elsewhere": "Budget-conscious high-volume studios that want full AI culling at $10/mo (Aftershoot Select) or older-laptop users who need cloud processing (FilterPixel).",
+        "bottom": "Narrative Select Lite ($10/mo yearly) is a fast manual browser, while Standard ($20/mo yearly) unlocks AI First Pass and Close-ups Panels and Premium ($40/mo yearly) adds AI editing. Trial it before paying to verify which tier fits your workflow."
+      },
+      "pricing": [
+        [
+          "Lite",
+          "$10/mo yearly ($120/yr) or $15/mo",
+          "Unlimited images & projects; ships to Lightroom, Photoshop & Capture One"
+        ],
+        [
+          "Standard",
+          "$20/mo yearly ($240/yr) or $29/mo",
+          "Adds Eye & Focus Assessments, AI First Pass, Close-ups Panel & unlimited AI Presets"
+        ],
+        [
+          "Premium",
+          "$40/mo yearly ($480/yr) or $59/mo",
+          "Adds AI editing trained in your style"
+        ],
+        [
+          "Ultra",
+          "$60/mo yearly ($720/yr) or $79/mo",
+          "Top tier for high-volume culling and editing studios"
+        ]
+      ],
+      "pricingNote": "Verified on narrative.so/pricing on 9 Dec 2026. Note: Narrative no longer sells a \"Pro\" plan; current tiers are Lite, Standard, Premium, and Ultra."
     },
     {
       "slug": "shootproof-alternatives",
       "title": "ShootProof Alternatives (2026): Galleries, Pricing & Fees",
-      "metaTitle": "ShootProof Alternatives (2026): Galleries & Pricing",
-      "metaDescription": "Best ShootProof alternatives in 2026: Pixieset ($8/mo), Pic-Time ($7–$21/mo), CloudSpot ($6/mo), and SmugMug ($20/mo) compared on storage and store fees.",
+      "metaTitle": "ShootProof Alternatives (2026): 5 Client Gallery Tools",
+      "metaDescription": "Compare the 5 best ShootProof alternatives in 2026: Pixieset, Pic-Time, CloudSpot, SmugMug, and Zenfolio—with verified storage tiers and migration steps.",
       "summary": "Why photographers move away from ShootProof and how Pixieset, Pic-Time, CloudSpot, and SmugMug compare on gallery design, print sales, and storage cost.",
       "type": "alternatives",
       "cat": "gallery-delivery",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/shootproof-alternatives.webp",
       "evidence": "research",
       "short": "ShootProof Alternatives (2026): Galleries, Pricing & Fees",
-      "draft": true
+      "draft": false,
+      "pricingAssumption": "All gallery storage and pricing tiers verified 9 Dec 2026 on official vendor pricing pages."
     },
     {
       "slug": "online-proofing-software-photographers",
       "title": "Online Proofing Software for Photographers (2026)",
       "metaTitle": "Online Proofing Software for Photographers (2026)",
-      "metaDescription": "Compare the best online photo proofing software in 2026: Pixieset, ShootProof, Pic-Time, and CloudSpot on client favorites, comments, pricing and fees.",
+      "metaDescription": "Compare the best online proofing software for photographers: Pixieset, Pic-Time, ShootProof, CloudSpot, and SmugMug—proofing lists, watermarks, and pricing.",
       "summary": "How Pixieset, ShootProof, Pic-Time, and CloudSpot compare for client photo proofing, favorite lists, album selection, and mobile review.",
       "type": "guide",
       "cat": "gallery-delivery",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/online-proofing-software-photographers.webp",
       "evidence": "research",
       "short": "Online Proofing Software for Photographers (2026)",
-      "draft": true
+      "draft": false,
+      "pricingAssumption": "All storage tiers and annual/monthly USD rates verified 9 Dec 2026 on official vendor pricing pages."
     },
     {
       "slug": "photo-mechanic-alternatives",
       "title": "Photo Mechanic Alternatives (2026): Fast Culling & Pricing",
-      "metaTitle": "Photo Mechanic Alternatives (2026): Fast Culling Tools",
-      "metaDescription": "Best Photo Mechanic alternatives in 2026: Aftershoot ($10/mo), Narrative Select ($10/mo annual), FilterPixel ($14.99/mo), and Excire Foto ($249 lifetime).",
+      "metaTitle": "Photo Mechanic Alternatives (2026): 5 Fast Culling Tools",
+      "metaDescription": "Compare the 5 best Photo Mechanic alternatives in 2026: Aftershoot, Narrative Select, FilterPixel, Excire Foto 2027, and Lightroom Classic—with live pricing.",
       "summary": "The best alternatives to Photo Mechanic for photographers looking to add AI culling, lower subscription costs, or switch away from manual browsing.",
       "type": "alternatives",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/photo-mechanic-alternatives.webp",
       "evidence": "research",
       "short": "Photo Mechanic Alternatives (2026): Fast Culling & Pricing",
-      "draft": true
+      "draft": false,
+      "pricingAssumption": "All prices checked 9 Dec 2026 on official vendor pricing pages. Photo Mechanic Plus was withdrawn 27 Feb 2026."
     },
     {
       "slug": "narrative-select-vs-aftershoot",
       "title": "Narrative Select vs Aftershoot (2026): Speed, AI & Pricing",
-      "metaTitle": "Narrative Select vs Aftershoot (2026): AI Culling Compared",
-      "metaDescription": "Narrative Select vs Aftershoot on verified 2026 prices: assisted face-panel culling ($10/mo annual) against automated local AI culling and editing ($10–$45/mo).",
+      "metaTitle": "Narrative Select vs Aftershoot (2026): Culling & Price",
+      "metaDescription": "Side-by-side comparison of Narrative Select ($10–$60/mo yearly) vs Aftershoot ($10–$45/mo yearly): culling control, AI editing, retouching, and total cost.",
       "summary": "Side-by-side comparison of Narrative Select and Aftershoot on culling control, pricing, Lightroom/Capture One exports, and workflow speed.",
       "type": "comparison",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/narrative-select-vs-aftershoot.webp",
       "evidence": "research",
       "short": "Narrative Select vs Aftershoot (2026): Speed, AI & Pricing",
-      "draft": true
+      "draft": false,
+      "chooseIf": [
+        {
+          "name": "Aftershoot",
+          "text": "You want flat-rate automated local culling ($10/mo yearly) or an all-in-one culling, editing, and retouching suite ($45/mo yearly) with a 30-day free trial.",
+          "href": "/aftershoot-review"
+        },
+        {
+          "name": "Narrative Select",
+          "text": "You prefer manual-first culling speed with the Close-ups Panel and Eye & Focus Assessments ($20/mo yearly Standard) or style-trained AI editing ($40/mo yearly Premium).",
+          "href": "/narrative-select-review"
+        }
+      ],
+      "pricingAssumption": "Annual and monthly USD rates verified 9 Dec 2026 on narrative.so/pricing and account.aftershoot.com/pricing."
     },
     {
       "slug": "best-crm-for-photographers",
       "title": "Best CRM for Photographers (2026): Top Picks by Studio Type",
-      "metaTitle": "Best CRM for Photographers (2026): Top Picks by Studio",
-      "metaDescription": "Best photography CRMs in 2026 for solo portrait, wedding, multi-shooter, and UK/EU studios: HoneyBook, Dubsado, Studio Ninja, Pixieset Studio and Fotostudio.",
+      "metaTitle": "Best CRM for Photographers (2026): 7 Tools Compared",
+      "metaDescription": "Compare the 7 best photography CRMs in 2026: HoneyBook, Dubsado, Studio Ninja, Pixieset Studio, VSCO Workspace, Fotostudio, and Octoa—with verified prices.",
       "summary": "Independent comparison of photography CRMs for solo portrait shooters, wedding photographers, multi-shooter studios, and UK or EU businesses.",
       "type": "guide",
       "cat": "client-crms",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 7,
       "img": "/assets/thumbs/best-crm-for-photographers.webp",
       "evidence": "research",
       "short": "Best CRM for Photographers (2026): Top Picks by Studio Type",
-      "draft": true
+      "draft": false,
+      "pricingAssumption": "All CRM USD and EUR prices verified 9 Dec 2026 on official vendor pricing pages."
     },
     {
       "slug": "aftershoot-pricing",
       "title": "Aftershoot Pricing Explained (2026): Plans, Billing & Costs",
-      "metaTitle": "Aftershoot Pricing Explained (2026): Plans & Yearly Costs",
-      "metaDescription": "Aftershoot pricing for 2026: Select ($10/mo), Edit ($30/mo), Retouch ($20/mo), and Complete ($45/mo) billed annually, plus monthly rates and yearly costs.",
+      "metaTitle": "Aftershoot Pricing (2026): Every Plan, Billing Mode & Cost",
+      "metaDescription": "Complete 2026 breakdown of Aftershoot pricing: Select, Edit, Retouch, Select+Edit, and Complete across yearly, monthly, and annual-billed-monthly plans.",
       "summary": "Every Aftershoot plan, monthly vs annual billing, refund and profile-retention terms, and worked yearly costs for culling-only and all-modules photographers.",
       "type": "guide",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/aftershoot-pricing.webp",
       "evidence": "research",
       "short": "Aftershoot Pricing Explained (2026): Plans, Billing & Costs",
-      "draft": true
+      "draft": false,
+      "pricingAssumption": "Aftershoot USD pricing checked 9 Dec 2026 on account.aftershoot.com/pricing and aftershoot.com/blog/aftershoot-pricing-tiers/."
     },
     {
       "slug": "photon-by-aftershoot-review",
       "title": "Photon by Aftershoot Review (2026): What It Is & Who It Suits",
-      "metaTitle": "Photon by Aftershoot Review (2026): Free RAW Editor Guide",
-      "metaDescription": "Photon by Aftershoot is a 100% free desktop RAW photo editor with an AI Coach for macOS and Windows. See how it differs from paid Aftershoot culling plans.",
+      "metaTitle": "Photon by Aftershoot Review (2026): Free RAW Editor",
+      "metaDescription": "Research-based review of Photon by Aftershoot: free macOS and Windows RAW/JPEG editor with an AI Coach, workflow fit, limits, and how it compares to paid tools.",
       "summary": "What Photon by Aftershoot is, how its AI Coach teaches RAW editing for free, and how it differs from Aftershoot’s paid Select, Edit, and Retouch automation modules.",
       "type": "review",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
       "updated": "2026-12-09",
-      "checked": "December 2026",
+      "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/photon-by-aftershoot-review.webp",
       "evidence": "research",
       "short": "Photon by Aftershoot Review (2026): What It Is & Who It Suits",
-      "draft": true
+      "draft": false,
+      "verdict": {
+        "headline": "A genuinely free desktop RAW and JPEG editor built to teach editing fundamentals rather than replace high-volume batch tools.",
+        "bestFor": "Newer photographers, hybrid hobbyists, and developing shooters on macOS or Windows who want a zero-subscription RAW editor that explains slider decisions.",
+        "elsewhere": "High-volume wedding or event studios that need automated batch culling, personal AI editing profiles, or Lightroom Classic catalog management.",
+        "bottom": "Photon costs $0 and uses its AI Coach to explain why an exposure, contrast, or tone change helps an image. Working wedding studios should still pair Aftershoot Select/Edit or Lightroom Classic for large deliveries."
+      },
+      "pricing": [
+        [
+          "Photon (Desktop App)",
+          "Free ($0)",
+          "No subscription; macOS & Windows"
+        ],
+        [
+          "Aftershoot Select (Optional upgrade)",
+          "$10/mo annual ($120/yr) or $15/mo",
+          "Unlimited local AI culling"
+        ],
+        [
+          "Aftershoot Complete (Optional upgrade)",
+          "$45/mo annual ($540/yr) or $55/mo",
+          "Unlimited culling, editing & retouching"
+        ]
+      ],
+      "pricingNote": "Photon is free to download and use with no subscription charges, based on launch coverage in ProVideo Coalition (September 2026) and Aftershoot pricing verified 9 Dec 2026."
     },
     {
       "slug": "lightroom-vs-lightroom-classic",
