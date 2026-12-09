@@ -39,6 +39,9 @@ export function buildMetadata(p: BuildMetadataInput): Metadata {
     description: p.description,
     alternates: {
       canonical: url,
+      types: {
+        'application/rss+xml': '/feed.xml',
+      },
     },
     robots:
       p.index === false

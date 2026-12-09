@@ -243,7 +243,8 @@ export function getSiteData(): SiteData {
   }));
   const catBy = Object.fromEntries(cats.map((c) => [c.slug, c]));
 
-  const arts: ArticleSummary[] = (siteRaw.articles as unknown as ArticleSummary[])
+  const arts: ArticleSummary[] = (siteRaw.articles as unknown as Array<ArticleSummary & { draft?: boolean }>)
+    .filter((a) => !a.draft)
     .map((a) => {
       const c = contentMap[a.slug] || { title: a.short, blocks: [] };
       const wc = countWords(c.blocks);

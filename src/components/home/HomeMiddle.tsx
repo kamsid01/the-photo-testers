@@ -68,7 +68,7 @@ export function HomeGuides() {
                   alt=""
                   width={getImageDimensions(g.img).width}
                   height={getImageDimensions(g.img).height}
-                  sizes="(max-width: 768px) 100vw, 440px"
+                  sizes="(max-width: 768px) 100vw, 320px"
                   loading="lazy"
                   style={{ width: '100%', aspectRatio: '16/10', objectFit: (g.img || '').includes('pixieset') ? 'contain' : 'cover', objectPosition: (g.img || '').includes('pixieset') ? '50% 50%' : (g.imgPos || '0 0'), borderRadius: '3px', border: '1px solid #DFE2DB', background: '#F3F2EE', display: 'block' }}
                 />

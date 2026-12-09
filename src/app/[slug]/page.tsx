@@ -155,19 +155,55 @@ export default async function PostPage({ params }: Props) {
         url: reviewVendor.url,
         applicationCategory: reviewVendor.applicationCategory ?? 'MultimediaApplication',
         operatingSystem: (reviewVendor.platforms ?? ['macOS', 'Windows']).join(', '),
-        price: reviewVendor.plans[0]?.annualPerMonth ?? reviewVendor.plans[0]?.monthly,
+        price:
+          reviewVendor.plans[0]?.confirmed
+            ? (reviewVendor.plans[0]?.annualPerMonth ?? reviewVendor.plans[0]?.monthly)
+            : undefined,
         priceCurrency: reviewVendor.plans[0]?.currency ?? 'USD',
       })
     : undefined;
 
-  // ItemList for buying guides and alternatives (numbered H2/H3 product picks in page order)
+  // D5: Build mentions (SoftwareApplication[]) from registry for all products discussed in the article
+  const fullPlainText = blockTextParts.join(' ').toLowerCase();
+  const mentionedVendors = !editorial
+    ? Object.values(vendors).filter((v) => {
+        if (v.id === reviewVendorId) return false;
+        const nameMatch = fullPlainText.includes(v.name.toLowerCase());
+        const altMatch = v.id === 'vsco-workspace' && fullPlainText.includes('táve');
+        return nameMatch || altMatch;
+      })
+    : [];
+  const mentionNodes = mentionedVendors.map((v) =>
+    softwareAppNode({
+      name: v.name,
+      url: v.url,
+      applicationCategory: v.applicationCategory ?? 'MultimediaApplication',
+      operatingSystem: (v.platforms ?? ['macOS', 'Windows']).join(', '),
+      price:
+        v.plans[0]?.confirmed
+          ? (v.plans[0]?.annualPerMonth ?? v.plans[0]?.monthly ?? v.plans[0]?.perpetual)
+          : undefined,
+      priceCurrency: v.plans[0]?.currency ?? 'USD',
+    })
+  );
+
+  // D5: ItemList for buying guides and alternatives (from isProduct blocks, falling back to shortlist or numbered toc)
+  const productBlocks = blocks.filter((b) => b.isProduct && b.name && b.id);
   const numberedItems =
     a.type === 'guide' || a.type === 'alternatives'
-      ? toc
-          .filter((t) => /^\d+\.\s+/.test(t.label))
-          .map((t) => ({
-            name: t.label.replace(/^\d+\.\s+/, '').split(':')[0].trim(),
-            url: `/${a.slug}#${t.id}`,
+      ? productBlocks.length > 0
+        ? productBlocks.map((b) => ({
+            name: b.name,
+            url: `/${a.slug}#${b.id}`,
+          }))
+        : shortlist && shortlist.length > 0
+        ? shortlist.map((s) => ({
+            name: s.tool,
+            url: s.href ? `/${a.slug}${s.href}` : `/${a.slug}`,
+          }))
+        : mentionedVendors.map((v) => ({
+            name: v.name,
+            url: `/${a.slug}`,
           }))
       : [];
 
@@ -190,6 +226,7 @@ export default async function PostPage({ params }: Props) {
         datePublished: a.date,
         dateModified: a.updated || a.date,
         about: aboutNode,
+        mentions: mentionNodes,
       }),
       numberedItems.length > 0
         ? itemListNode(`/${a.slug}`, a.title, numberedItems)
@@ -312,10 +349,10 @@ export default async function PostPage({ params }: Props) {
               {/* Mobile TOC Details */}
               {showSidebar && <ArticleMobileToc toc={toc} />}
 
-              {/* Review Hero Image */}
-              {hasHero && a.img && (
+              {/* Review Hero Image (D3: uncropped contain; D4: never render generated title card inside article body) */}
+              {hasHero && a.img && !a.img.startsWith('/assets/thumbs/') && (
                 <figure className="m-0 mb-8">
-                  <div className="bg-[#1B1C1A] rounded overflow-hidden aspect-[16/9] border border-[#DFE2DB] relative">
+                  <div className="bg-[#F3F2EE] rounded overflow-hidden aspect-[16/9] border border-[#DFE2DB] relative">
                     <Image
                       src={a.img.startsWith('/') ? a.img : `/${a.img}`}
                       alt={heroAlt || `${a.title} software workspace screenshot`}
@@ -326,8 +363,8 @@ export default async function PostPage({ params }: Props) {
                       style={{
                         width: '100%',
                         height: '100%',
-                        objectFit: a.img.includes('pixieset') ? 'contain' : 'cover',
-                        objectPosition: a.img.includes('pixieset') ? '50% 50%' : heroPos,
+                        objectFit: 'contain',
+                        objectPosition: '50% 50%',
                       }}
                     />
                   </div>

@@ -1,7 +1,15 @@
+import siteRaw from '@/data/site.json';
+
 export interface LinkRule {
   phrase: string;
   href: string;
 }
+
+const DRAFT_PATHS = new Set(
+  (siteRaw.articles as Array<{ slug: string; draft?: boolean }>)
+    .filter((a) => a.draft)
+    .map((a) => `/${a.slug}`)
+);
 
 /**
  * Exact internal link map from Phase 6 (pages 37–38), plus Phase 7 new articles.
@@ -45,9 +53,9 @@ const RAW_LINK_RULES: LinkRule[] = [
   { phrase: 'VAT', href: '/photography-crm-vat-gdpr-europe' },
 ];
 
-export const INTERNAL_LINK_RULES: LinkRule[] = [...RAW_LINK_RULES].sort(
-  (a, b) => b.phrase.length - a.phrase.length
-);
+export const INTERNAL_LINK_RULES: LinkRule[] = [...RAW_LINK_RULES]
+  .filter((r) => !DRAFT_PATHS.has(r.href))
+  .sort((a, b) => b.phrase.length - a.phrase.length);
 
 export interface SimpleRun {
   t: string;

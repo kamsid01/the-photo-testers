@@ -585,15 +585,13 @@
             "t": "Aftershoot costs $10 a month for culling (Select), $30 a month for editing (Edit), $20 a month for retouching (Retouch), or $45 a month for all three modules (Complete) on annual billing, with no per-image fees and a 30-day free trial. If you want a free manual RAW editor instead of batch automation, see our "
           },
           {
-            "t": "Photon by Aftershoot review",
-            "href": "/photon-by-aftershoot-review"
+            "t": "Photon by Aftershoot review"
           },
           {
             "t": " or our "
           },
           {
-            "t": "Aftershoot pricing breakdown",
-            "href": "/aftershoot-pricing"
+            "t": "Aftershoot pricing breakdown"
           },
           {
             "t": "."
@@ -10303,21 +10301,6 @@
     "meta": "By The Photo Testers · Updated December 2026 · 8 min read",
     "disclosure": "We evaluate tools through structured research, verified user feedback, and published vendor specifications. Some links below are affiliate links.",
     "blocks": [
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Looking beyond weddings? Compare CRMs for portrait, multi-shooter, and European studios in our broader "
-          },
-          {
-            "t": "best CRM for photographers guide",
-            "href": "/best-crm-for-photographers"
-          },
-          {
-            "t": "."
-          }
-        ]
-      },
       {
         "type": "box",
         "blocks": [

@@ -132,7 +132,8 @@
       "read": 6,
       "img": "/assets/thumbs/pixieset-review.webp",
       "evidence": "research",
-      "short": "Pixieset Review (2026): Client Galleries, Studio & Pricing"
+      "short": "Pixieset Review (2026): Client Galleries, Studio & Pricing",
+      "draft": true
     },
     {
       "slug": "filterpixel-review",
@@ -148,7 +149,8 @@
       "read": 6,
       "img": "/assets/thumbs/filterpixel-review.webp",
       "evidence": "research",
-      "short": "FilterPixel Review & Pricing (2026): Cloud AI Culling"
+      "short": "FilterPixel Review & Pricing (2026): Cloud AI Culling",
+      "draft": true
     },
     {
       "slug": "imagen-ai-alternatives",
@@ -164,7 +166,8 @@
       "read": 6,
       "img": "/assets/thumbs/imagen-ai-alternatives.webp",
       "evidence": "research",
-      "short": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing"
+      "short": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing",
+      "draft": true
     },
     {
       "slug": "narrative-select-vs-photo-mechanic",
@@ -180,7 +183,8 @@
       "read": 5,
       "img": "/assets/thumbs/narrative-select-vs-photo-mechanic.webp",
       "evidence": "research",
-      "short": "Narrative Select vs Photo Mechanic (2026): Culling Compared"
+      "short": "Narrative Select vs Photo Mechanic (2026): Culling Compared",
+      "draft": true
     },
     {
       "slug": "narrative-select-review",
@@ -196,7 +200,8 @@
       "read": 6,
       "img": "/assets/thumbs/narrative-select-review.webp",
       "evidence": "research",
-      "short": "Narrative Select Review (2026): Pricing, Speed & Pros/Cons"
+      "short": "Narrative Select Review (2026): Pricing, Speed & Pros/Cons",
+      "draft": true
     },
     {
       "slug": "shootproof-alternatives",
@@ -212,7 +217,8 @@
       "read": 6,
       "img": "/assets/thumbs/shootproof-alternatives.webp",
       "evidence": "research",
-      "short": "ShootProof Alternatives (2026): Galleries, Pricing & Fees"
+      "short": "ShootProof Alternatives (2026): Galleries, Pricing & Fees",
+      "draft": true
     },
     {
       "slug": "online-proofing-software-photographers",
@@ -228,7 +234,8 @@
       "read": 6,
       "img": "/assets/thumbs/online-proofing-software-photographers.webp",
       "evidence": "research",
-      "short": "Online Proofing Software for Photographers (2026)"
+      "short": "Online Proofing Software for Photographers (2026)",
+      "draft": true
     },
     {
       "slug": "photo-mechanic-alternatives",
@@ -244,7 +251,8 @@
       "read": 6,
       "img": "/assets/thumbs/photo-mechanic-alternatives.webp",
       "evidence": "research",
-      "short": "Photo Mechanic Alternatives (2026): Fast Culling & Pricing"
+      "short": "Photo Mechanic Alternatives (2026): Fast Culling & Pricing",
+      "draft": true
     },
     {
       "slug": "narrative-select-vs-aftershoot",
@@ -260,7 +268,8 @@
       "read": 6,
       "img": "/assets/thumbs/narrative-select-vs-aftershoot.webp",
       "evidence": "research",
-      "short": "Narrative Select vs Aftershoot (2026): Speed, AI & Pricing"
+      "short": "Narrative Select vs Aftershoot (2026): Speed, AI & Pricing",
+      "draft": true
     },
     {
       "slug": "best-crm-for-photographers",
@@ -276,7 +285,8 @@
       "read": 7,
       "img": "/assets/thumbs/best-crm-for-photographers.webp",
       "evidence": "research",
-      "short": "Best CRM for Photographers (2026): Top Picks by Studio Type"
+      "short": "Best CRM for Photographers (2026): Top Picks by Studio Type",
+      "draft": true
     },
     {
       "slug": "aftershoot-pricing",
@@ -292,7 +302,8 @@
       "read": 6,
       "img": "/assets/thumbs/aftershoot-pricing.webp",
       "evidence": "research",
-      "short": "Aftershoot Pricing Explained (2026): Plans, Billing & Costs"
+      "short": "Aftershoot Pricing Explained (2026): Plans, Billing & Costs",
+      "draft": true
     },
     {
       "slug": "photon-by-aftershoot-review",
@@ -308,7 +319,8 @@
       "read": 6,
       "img": "/assets/thumbs/photon-by-aftershoot-review.webp",
       "evidence": "research",
-      "short": "Photon by Aftershoot Review (2026): What It Is & Who It Suits"
+      "short": "Photon by Aftershoot Review (2026): What It Is & Who It Suits",
+      "draft": true
     },
     {
       "slug": "lightroom-vs-lightroom-classic",

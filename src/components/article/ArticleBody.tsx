@@ -14,15 +14,16 @@ function resolveVendorId(href?: string): string | null {
     const seg = lower.slice(4).split(/[?#]/)[0];
     return vendors[seg] ? seg : null;
   }
-  for (const v of Object.values(vendors)) {
-    try {
+  try {
+    const hHost = new URL(href).hostname.replace(/^www\./, '');
+    if (hHost === 'tave.com' || hHost.endsWith('.tave.com')) return 'vsco-workspace';
+    for (const v of Object.values(vendors)) {
       const vHost = new URL(v.url).hostname.replace(/^www\./, '');
-      const hHost = new URL(href).hostname.replace(/^www\./, '');
       if (hHost === vHost || hHost.endsWith(`.${vHost}`)) {
         return v.id;
       }
-    } catch {}
-  }
+    }
+  } catch {}
   return null;
 }
 
@@ -38,7 +39,10 @@ export function InlineRuns({ runs }: { runs: RenderedRun[] }) {
             const isCommercial = Boolean(r.isSponsored) || r.t.trim().toLowerCase() === 'view';
             if (vendorId && isCommercial) {
               const v = vendors[vendorId];
-              const label = r.t.trim().toLowerCase() === 'view' ? `Visit ${v.name}` : r.t;
+              let label = r.t.trim();
+              if (label.toLowerCase() === 'view') label = `Visit ${v.name}`;
+              else if (label.toLowerCase() === 'try free') label = `Try ${v.name} free`;
+              else if (/^(view|try|visit)\s+imagen$/i.test(label)) label = label.replace(/imagen$/i, 'Imagen AI');
               return (
                 <VendorLink key={i} vendor={vendorId} variant="inline" position="table" showCaption={false}>
                   {label}
@@ -249,6 +253,7 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
         }
 
         if (b.isImg) {
+          if (b.src.startsWith('/assets/thumbs/')) return null;
           const imgDims = getImageDimensions(b.src);
           return (
             <figure key={idx} className="my-5">
@@ -266,8 +271,8 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
                   style={{
                     width: '100%',
                     height: '100%',
-                    objectFit: b.src.includes('pixieset') ? 'contain' : 'cover',
-                    objectPosition: b.src.includes('pixieset') ? '50% 50%' : b.pos,
+                    objectFit: 'contain',
+                    objectPosition: '50% 50%',
                   }}
                 />
               </div>
@@ -329,7 +334,11 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
               ? 'pricing'
               : undefined;
             const v = vendors[vendorId];
-            const label = (b.text || '').trim().toLowerCase() === 'view' ? `Visit ${v.name}` : b.text;
+            let label = (b.text || '').trim();
+            if (label.toLowerCase() === 'view') label = `Visit ${v.name}`;
+            else if (label.toLowerCase() === 'try free') label = `Try ${v.name} free`;
+            else if (/^(view|try|visit)\s+imagen$/i.test(label)) label = label.replace(/imagen$/i, 'Imagen AI');
+            else if (/^view\s+/i.test(label)) label = label.replace(/^view\s+/i, 'Visit ');
             return (
               <div key={idx} className="my-4 font-sans">
                 <VendorLink vendor={vendorId} to={to} position="body">
