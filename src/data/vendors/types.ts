@@ -1,5 +1,14 @@
 export type CurrencyCode = 'USD' | 'GBP' | 'EUR';
 
+export interface EvidenceRecord {
+  /** Exact verbatim text observed on the vendor's official page in this session. */
+  quote: string;
+  /** Exact URL opened in the browser. */
+  url: string;
+  /** ISO-8601 UTC timestamp of when the page was fetched. */
+  fetchedAt: string;
+}
+
 export interface VendorPlan {
   id: string;
   name: string;
@@ -11,6 +20,8 @@ export interface VendorPlan {
   currency: CurrencyCode;
   notes?: string;
   sourceUrl: string;
+  confirmed: boolean;
+  evidence?: EvidenceRecord;
 }
 
 export interface VendorFactItem {
@@ -18,11 +29,12 @@ export interface VendorFactItem {
   value: string;
   sourceUrl: string;
   confirmed: boolean;
+  evidence?: EvidenceRecord;
 }
 
 export interface Vendor {
   id: string;
-  /** Canonical name used consistently across every page (Phase 5 step 8). */
+  /** Canonical name used consistently across every page. */
   name: string;
   /** Optional first-mention display name (e.g. "VSCO Workspace (formerly Táve)"). */
   firstMentionName?: string;
@@ -33,16 +45,25 @@ export interface Vendor {
   affiliateUrl?: string;
   applicationCategory?: string;
   plans: VendorPlan[];
-  trial?: { summary: string; sourceUrl: string };
+  trial?: {
+    summary: string;
+    sourceUrl: string;
+    confirmed: boolean;
+    evidence?: EvidenceRecord;
+  };
   processing?: {
     where: 'local' | 'cloud' | 'mixed';
     detail: string;
     sourceUrl: string;
+    confirmed: boolean;
+    evidence?: EvidenceRecord;
   };
   platforms?: string[];
   integrations?: string[];
-  addOnTools?: Array<{ name: string; priceNote: string }>;
+  addOnTools?: Array<{ name: string; priceNote: string; confirmed: boolean }>;
   facts?: VendorFactItem[];
-  /** ISO date of the last check against the vendor's official pages. */
+  /** ISO date of the last live browser check (only set to today when confirmed). */
   checkedOn: string;
+  /** True only when core pricing/plan facts have live browser evidence from this session. */
+  verifiedInSession: boolean;
 }

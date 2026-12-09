@@ -17,7 +17,10 @@ export function Price({
 
 export function Trial({ vendor }: { vendor: string }) {
   const v = vendors[vendor];
-  return <span>{v?.trial?.summary ?? 'Check vendor pricing page for current trial terms.'}</span>;
+  if (!v?.trial?.confirmed || !v.trial.evidence) {
+    return <span>Check the vendor&apos;s page</span>;
+  }
+  return <span>{v.trial.summary}</span>;
 }
 
 export function CheckedOn({ vendorIds }: { vendorIds: string[] }) {
