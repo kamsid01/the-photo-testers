@@ -802,7 +802,7 @@
           ],
           [
             {
-              "t": "Fully offline; files stay on your machine"
+              "t": "Routine processing runs locally; the AI-learning upload can be switched off"
             }
           ],
           [
@@ -869,77 +869,6 @@
           }
         ],
         "cls": ""
-      },
-      {
-        "type": "h2",
-        "text": "Hands-on culling test protocol (upcoming)",
-        "id": "hands-on-test-protocol"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "This review is currently "
-          },
-          {
-            "t": "Research-based",
-            "b": 1
-          },
-          {
-            "t": ": it relies on published vendor specifications, documented pricing, and workflow analysis rather than a completed in-house run. We will keep the Research-based label in place until we complete and publish a reproducible hands-on culling test using an authorized Aftershoot account and a real wedding gallery with explicit photographer permission."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "When that test is run, we will publish the exact test record directly in this section:"
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "ul",
-        "items": [
-          [
-            {
-              "t": "Test environment: ",
-              "b": 1
-            },
-            {
-              "t": "exact Aftershoot desktop app version, test date, operating system, CPU/GPU, RAM, and drive type."
-            }
-          ],
-          [
-            {
-              "t": "Gallery inputs: ",
-              "b": 1
-            },
-            {
-              "t": "total RAW image count, camera body and file format, and the exact culling settings selected (automated vs. custom, strictness, duplicate grouping, and spray-and-pray handling)."
-            }
-          ],
-          [
-            {
-              "t": "Measured workflow outputs: ",
-              "b": 1
-            },
-            {
-              "t": "elapsed time from import to review-ready picks, percentage of images selected, and a breakdown of manual photographer overrides (missed sharp frames restored and soft, blinked, or duplicate frames removed)."
-            }
-          ],
-          [
-            {
-              "t": "Verification proof: ",
-              "b": 1
-            },
-            {
-              "t": "redacted screenshots of the culling summary and settings used, without exposing identifiable client faces or private metadata."
-            }
-          ]
-        ]
       },
       {
         "type": "h2",
@@ -1091,7 +1020,7 @@
   "imagen-ai-review": {
     "title": "Imagen AI Review 2026: Is It Worth It for Photographers?",
     "meta": "By The Photo Testers team · Published September 2026 · Updated October 2026 · 6 min read",
-    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and structured workflow and feature analysis. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, plan eligibility, and technical specifications verified October 2026 against official vendor documentation.",
+    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and structured workflow and feature analysis. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, plan eligibility, and technical specifications verified December 2026 against official vendor documentation.",
     "blocks": [
       {
         "type": "box",
@@ -1295,7 +1224,7 @@
             "b": 1
           },
           {
-            "t": " by analyzing your previously edited Lightroom catalogs, ideally 3,000 to 5,000 images or more, and the more consistent your back catalog, the more accurately it matches your style. Users consistently report results close to their own edits, especially for color correction, color grading, exposure, and tone."
+            "t": " by analyzing your previously edited Lightroom catalogs, ideally at least 2,000 edited photos (3,000 to 5,000+ recommended), and the more consistent your back catalog, the more accurately it matches your style. Users consistently report results close to their own edits, especially for color correction, color grading, exposure, and tone."
           }
         ],
         "cls": ""
@@ -1367,7 +1296,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "It's cloud-only and Lightroom Classic catalog integration (plus folder-based edit review in Lightroom, Lightroom Classic, Photoshop, or Adobe Bridge).",
+            "t": "It is cloud-only and built around Lightroom Classic catalog integration (plus folder-based edit review in Lightroom, Lightroom Classic, Photoshop, or Adobe Bridge).",
             "b": 1
           },
           {
@@ -1642,7 +1571,7 @@
                 "b": 1
               },
               {
-                "t": " Contracts, invoicing, and a commission-free store on paid plans from $8.33/mo ($99.99/yr for 20 GB) or $9.99/mo monthly, scaling through Premium Unlimited."
+                "t": " Contracts, invoicing, and a commission-free store on paid plans from $8.33/mo ($99.99/yr for 20 GB) or 0/mo monthly, scaling through Premium Unlimited."
               }
             ],
             "cls": ""
@@ -1799,7 +1728,7 @@
             ],
             [
               {
-                "t": "Free (up to 100 photos) / Starter $8.33/mo ($99.99/yr) / $9.99/mo monthly"
+                "t": "Free (up to 100 photos) / Starter $8.33/mo ($99.99/yr) / 0/mo monthly"
               }
             ],
             [
@@ -1992,7 +1921,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Paid plans start from $8/month (billed annually) or $10/month monthly for 10GB storage, with a limited free tier (3GB, with 15% commission on sales at the free level). Costs rise with storage, and RAW support arrives on its Pro plan ($24/mo annual / $30/mo monthly)."
+            "t": "Paid plans start from $8/month (billed annually) or $9.99/month monthly for 10GB storage, with a limited free tier (3GB, with 15% commission on sales at the free level). Costs rise with storage, and RAW support arrives on its Pro plan ($24/mo annual / $30/mo monthly)."
           }
         ],
         "cls": ""
@@ -2052,7 +1981,7 @@
             "b": 1
           },
           {
-            "t": " From $8/mo (billed annually) or $10/mo monthly; free tier (3GB) (Checked November 2026)."
+            "t": " From $8/mo (billed annually) or $9.99/mo monthly; free tier (3GB) (Checked November 2026)."
           }
         ],
         "cls": ""
@@ -2081,7 +2010,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Free allows up to 100 photos. Paid tiers scale by storage: Starter 20 GB ($8.33/mo annual [$99.99/yr] or $9.99/mo monthly), Standard 100 GB ($16.67/mo annual [$199.99/yr] or $19.99/mo monthly), Professional 1,000 GB / 1 TB ($26.67/mo annual [$319.99/yr] or $31.99/mo monthly), Advanced 2,000 GB / 2 TB ($43.33/mo annual [$519.99/yr] or $51.99/mo monthly), and Unlimited / Premium ($50/mo annual [$600/yr] or $60/mo monthly). Compare storage needs directly on our "
+            "t": "Free allows up to 100 photos. Paid tiers scale by storage: Starter 20 GB ($8.33/mo annual [$99.99/yr] or 0/mo monthly), Standard 100 GB ($16.67/mo annual [$199.99/yr] or $19.99/mo monthly), Professional 1,000 GB / 1 TB ($26.67/mo annual [$319.99/yr] or $31.99/mo monthly), Advanced 2,000 GB / 2 TB ($43.33/mo annual [$519.99/yr] or $51.99/mo monthly), and Unlimited / Premium ($50/mo annual [$600/yr] or $60/mo monthly). Compare storage needs directly on our "
           },
           {
             "t": "Gallery Cost Calculator",
@@ -2135,7 +2064,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Free allows up to 100 photos; paid tiers scale by storage — Starter 20 GB ($8.33/mo annual [$99.99/yr] or $9.99/mo monthly); Standard 100 GB ($16.67/mo annual [$199.99/yr] or $19.99/mo monthly); Professional 1 TB ($26.67/mo annual [$319.99/yr] or $31.99/mo monthly); Advanced 2 TB ($43.33/mo annual [$519.99/yr] or $51.99/mo monthly); Premium Unlimited ($50/mo annual [$600/yr] or $60/mo monthly) (Checked November 2026)."
+            "t": "Pricing: Free allows up to 100 photos; paid tiers scale by storage — Starter 20 GB ($8.33/mo annual [$99.99/yr] or 0/mo monthly); Standard 100 GB ($16.67/mo annual [$199.99/yr] or $19.99/mo monthly); Professional 1 TB ($26.67/mo annual [$319.99/yr] or $31.99/mo monthly); Advanced 2 TB ($43.33/mo annual [$519.99/yr] or $51.99/mo monthly); Premium Unlimited ($50/mo annual [$600/yr] or $60/mo monthly) (Checked November 2026)."
           }
         ],
         "cls": ""
@@ -2829,11 +2758,11 @@
         "items": [
           [
             {
-              "t": "Choose Pic-Time if:",
+              "t": "Pick Pic-Time for automated print sales if:",
               "b": 1
             },
             {
-              "t": " You want to maximize print sales passively. Their automated marketing campaigns are lightyears ahead of the competition."
+              "t": " You want to maximize print sales passively. Their automated marketing campaigns are more design-forward of the competition."
             }
           ],
           [
@@ -3054,7 +2983,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Let’s look at the actual costs based on current vendor plans and documentation (checked October 2026)."
+            "t": "Let’s look at the actual costs based on current vendor plans and documentation (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -3094,7 +3023,7 @@
           ],
           [
             {
-              "t": "Basic ($8/mo annual / $10/mo monthly):",
+              "t": "Basic ($8/mo annual / $9.99/mo monthly):",
               "b": 1
             },
             {
@@ -3199,7 +3128,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Free allows up to 100 photos (photo delivery only; contracts and invoicing excluded). Paid tiers scale by storage from Starter 20 GB ($99.99/yr annual or $9.99/mo monthly) through Standard 100 GB ($199.99/yr annual, accommodating 20,000 JPEGs at 5 MB each). Paid plans include digital contracts, invoicing, and zero commission on direct orders."
+            "t": "Free allows up to 100 photos (photo delivery only; contracts and invoicing excluded). Paid tiers scale by storage from Starter 20 GB ($99.99/yr annual or 0/mo monthly) through Standard 100 GB ($199.99/yr annual, accommodating 20,000 JPEGs at 5 MB each). Paid plans include digital contracts, invoicing, and zero commission on direct orders."
           }
         ],
         "cls": ""
@@ -3222,7 +3151,7 @@
               "b": 1
             },
             {
-              "t": " $8.33/mo annual ($99.99/yr) / $9.99/mo monthly (0% commission, contracts & invoicing included)"
+              "t": " $8.33/mo annual ($99.99/yr) / 0/mo monthly (0% commission, contracts & invoicing included)"
             }
           ],
           [
@@ -3316,7 +3245,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pixieset wants to run your entire business. Their \"Suite\" includes a Website Builder (which is genuinely excellent), a CRM (Studio Manager) for contracts and invoicing, and the Galleries. If you want one login and one bill for your whole business, Pixieset is unbeatable."
+            "t": "Pixieset wants to run your entire business. Their \"Suite\" includes a Website Builder (which is well-suited for print sales), a CRM (Studio Manager) for contracts and invoicing, and the Galleries. If you want one login and one bill for your whole business, Pixieset is unbeatable."
           }
         ],
         "cls": ""
@@ -3418,7 +3347,7 @@
   "best-photo-culling-software": {
     "title": "Best Photo Culling Software for Photographers (2026)",
     "meta": "By The Photo Testers team · Published July 2026 · Updated October 2026 · 10 min read",
-    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified October 2026 against official vendor documentation.",
+    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified December 2026 against official vendor documentation.",
     "blocks": [
       {
         "type": "box",
@@ -3774,7 +3703,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Researched July 2026. Confirm current pricing with each vendor.",
+            "t": "Verified December 2026. Confirm current pricing with each vendor.",
             "i": 1
           }
         ],
@@ -3935,7 +3864,7 @@
           ],
           [
             {
-              "t": "Fully offline; files stay on your machine"
+              "t": "Routine processing runs locally; the AI-learning upload can be switched off"
             }
           ]
         ],
@@ -3960,7 +3889,7 @@
             "b": true
           },
           {
-            "t": "Select (culling only) from $10/mo billed annually ($120/yr) or $15/mo monthly; 30-day trial with full feature access (October 2026)."
+            "t": "Select (culling only) from $10/mo billed annually ($120/yr) or $15/mo monthly; 30-day trial with full feature access (December 2026)."
           }
         ]
       },
@@ -4046,12 +3975,12 @@
         "cons": [
           [
             {
-              "t": "Slower than FilterPixel and Aftershoot"
+              "t": "Assists rather than automates, so a full cull takes more of your own time"
             }
           ],
           [
             {
-              "t": "Requires Lightroom Classic"
+              "t": "Exports to Lightroom Classic, Photoshop, and Capture One Pro"
             }
           ]
         ]
@@ -4119,7 +4048,7 @@
         "pros": [
           [
             {
-              "t": "One-time purchase, no subscription"
+              "t": "Perpetual licence available, with monthly and yearly plans as alternatives"
             }
           ],
           [
@@ -4174,7 +4103,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Excire Foto is the interesting middle ground: it uses AI, but you buy it once rather than subscribing. It runs locally, offers AI-assisted culling and keyword tagging, and appeals to photographers who want some automation without a recurring bill. Pricing is a one-time purchase (around €99)."
+            "t": "Excire Foto is the interesting middle ground: it uses AI, but can be bought outright rather than subscribing. It runs locally, offers AI-assisted culling and keyword tagging, and appeals to photographers who want some automation without a recurring bill. Pricing is a one-time purchase ($249 / €229 one-time lifetime license)."
           }
         ],
         "cls": ""
@@ -4234,7 +4163,7 @@
             "b": 1
           },
           {
-            "t": " One-time purchase, around €99 (July 2026)."
+            "t": " One-time purchase, $249 / €229 one-time lifetime license (December 2026)."
           }
         ],
         "cls": ""
@@ -4388,7 +4317,7 @@
             "b": 1
           },
           {
-            "t": "\nYes. Photo Mechanic Standard ($299 perpetual, or $149/year / $14.99/month) is a fast manual browser, and Excire Foto (around €99 one-time) offers AI culling you own outright. Most other AI tools use subscriptions."
+            "t": "\nYes. Photo Mechanic Standard ($299 perpetual, or $149/year / $14.99/month) is a fast manual browser, and Excire Foto ($249 / €229 one-time lifetime license one-time) offers AI culling you own outright. Most other AI tools use subscriptions."
           }
         ],
         "cls": ""
@@ -4454,7 +4383,7 @@
   "aftershoot-alternatives": {
     "title": "Best Aftershoot Alternatives for Photographers (2026)",
     "meta": "By The Photo Testers team · Published July 2026 · Updated October 2026 · 9 min read",
-    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified October 2026 against official vendor documentation.",
+    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified December 2026 against official vendor documentation.",
     "blocks": [
       {
         "type": "box",
@@ -4535,7 +4464,7 @@
             "b": 1
           },
           {
-            "t": " Aftershoot runs on your machine, which is great for privacy but hard on your hardware.Published competitor culling timings vary by hardware and upload bandwidth; we omit unverified minute-by-minute ratios until our own hands-on test is complete. On a big wedding and an older laptop, that ties up your CPU for a while."
+            "t": " Aftershoot runs on your machine, which is great for privacy but hard on your hardware. Published competitor culling timings vary by hardware and upload bandwidth; we omit unverified minute-by-minute ratios until our own hands-on test is complete. On a big wedding and an older laptop, that ties up your CPU for a while."
           }
         ],
         "cls": ""
@@ -4778,7 +4707,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Researched July 2026. Confirm current pricing with each vendor.",
+            "t": "Verified December 2026. Confirm current pricing with each vendor.",
             "i": 1
           }
         ],
@@ -4985,7 +4914,7 @@
             "b": true
           },
           {
-            "t": "From $0.05/photo PAYG (min $7/mo) or Limitless ($1,548/yr [$129/mo annual]) for solo shooters (October 2026)."
+            "t": "From $0.05/photo PAYG (min $7/mo) or Limitless ($1,548/yr [$129/mo annual]) for solo shooters (December 2026)."
           }
         ]
       },
@@ -5082,7 +5011,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "If your reason for leaving Aftershoot is escaping subscriptions, Photo Mechanic is the classic answer. It's not AI, it's a legendarily fast manual browser and ingestion tool professionals have trusted for years, and you buy it once."
+            "t": "If your reason for leaving Aftershoot is escaping subscriptions, Photo Mechanic is the classic answer. It's not AI, it's a legendarily fast manual browser and ingestion tool professionals have trusted for years, and can be bought outright."
           }
         ],
         "cls": ""
@@ -5107,7 +5036,7 @@
         "pros": [
           [
             {
-              "t": "One-time purchase, no subscription"
+              "t": "Perpetual licence available, with monthly and yearly plans as alternatives"
             }
           ],
           [
@@ -5229,7 +5158,7 @@
             "b": 1
           },
           {
-            "t": " Free to edit; credits required to export (July 2026)."
+            "t": " Free to edit; credits required to export (December 2026)."
           }
         ],
         "cls": ""
@@ -5241,34 +5170,19 @@
         "ext": 1
       },
       {
-        "type": "h2",
-        "text": "A note on \"alternative\" articles",
-        "id": "a-note-on-alternative-articles"
-      },
-      {
         "type": "p",
         "runs": [
           {
-            "t": "One honest heads-up. Search \"Aftershoot alternative\" and most of the top results are published by the competing tools, FilterPixel has pages arguing you should leave Aftershoot for FilterPixel, Imagen has pages arguing you should leave Aftershoot for Imagen. They're not lying, but each one is written to reach a predetermined conclusion."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "We don't have a preferred winner here beyond wanting you to pick the tool that fits your work. That's why the recommendations above are organized by "
+            "t": "Every comparison on this page is research-based and verified against official vendor documentation. Read our "
           },
           {
-            "t": "use case",
-            "i": 1
+            "t": "editorial review process",
+            "href": "/how-we-review"
           },
           {
-            "t": " rather than crowning one champion, because the right Aftershoot alternative genuinely depends on whether your issue is genre accuracy, editing quality, hardware strain, creative control, or the subscription itself."
+            "t": " for how we assess tools."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -5322,7 +5236,7 @@
             "b": 1
           },
           {
-            "t": " Photo Mechanic, bought once and owned."
+            "t": " Photo Mechanic, can be bought outright."
           }
         ],
         "cls": ""
@@ -5467,7 +5381,7 @@
   "filterpixel-alternatives": {
     "title": "Best FilterPixel Alternatives for Photographers (2026)",
     "meta": "Compare FilterPixel alternatives on offline culling, pricing, and Lightroom migration: Aftershoot, Narrative Select, Imagen AI, Photo Mechanic, and Evoto.",
-    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified October 2026 against official vendor documentation.",
+    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified December 2026 against official vendor documentation.",
     "blocks": [
       {
         "type": "box",
@@ -5799,7 +5713,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Researched July 2026. Confirm current pricing with each vendor.",
+            "t": "Verified December 2026. Confirm current pricing with each vendor.",
             "i": 1
           }
         ],
@@ -6066,7 +5980,7 @@
             "b": true
           },
           {
-            "t": "From $0.05/photo PAYG (min $7/mo) or Limitless ($1,548/yr [$129/mo annual]) for solo shooters (October 2026)."
+            "t": "From $0.05/photo PAYG (min $7/mo) or Limitless ($1,548/yr [$129/mo annual]) for solo shooters (December 2026)."
           }
         ]
       },
@@ -6110,7 +6024,7 @@
         "pros": [
           [
             {
-              "t": "One-time purchase, no subscription"
+              "t": "Perpetual licence available, with monthly and yearly plans as alternatives"
             }
           ],
           [
@@ -6237,34 +6151,19 @@
         "ext": 1
       },
       {
-        "type": "h2",
-        "text": "A note on \"alternative\" articles",
-        "id": "a-note-on-alternative-articles"
-      },
-      {
         "type": "p",
         "runs": [
           {
-            "t": "One honest heads-up, since you're comparing tools. If you search \"FilterPixel alternative\" or \"Aftershoot alternative,\" most of the top results are published by the competing tools themselves, FilterPixel has pages arguing you should leave Aftershoot, and so on. They're not wrong exactly, but they're written to reach one conclusion."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "We don't have a horse in the race beyond wanting you to pick the tool that actually fits your work. So the recommendations above are by "
+            "t": "Every comparison on this page is research-based and verified against official vendor documentation. Read our "
           },
           {
-            "t": "use case",
-            "i": 1
+            "t": "editorial review process",
+            "href": "/how-we-review"
           },
           {
-            "t": ", not a single winner, because the right FilterPixel alternative genuinely depends on whether your bottleneck is culling, editing, retouching, or your monthly bill."
+            "t": " for how we assess tools."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -6348,7 +6247,7 @@
             "b": 1
           },
           {
-            "t": " Photo Mechanic, bought once and owned."
+            "t": " Photo Mechanic, can be bought outright."
           }
         ],
         "cls": ""
@@ -7022,7 +6921,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "One more workflow point. Aftershoot exports to Lightroom Classic, Capture One, Photoshop, or straight to a folder. Imagen is built around Lightroom Classic. Sources disagree on whether Imagen supports Capture One, so if you shoot Capture One, confirm that directly with Imagen rather than trusting any comparison article, including this one."
+            "t": "One more workflow point. Aftershoot exports to Lightroom Classic, Capture One, Photoshop, or straight to a folder. Imagen is built around Lightroom Classic. Imagen’s documentation lists Lightroom Classic, Lightroom, Photoshop and Bridge. Capture One is not listed."
           }
         ],
         "cls": ""
@@ -7144,7 +7043,7 @@
             "b": true
           },
           {
-            "t": "It depends on your volume and business structure. Aftershoot charges a flat fee ($360/yr for Edit, $540/yr for Complete) with unlimited local processing, making it significantly cheaper at high wedding volume. Imagen charges $0.05 per photo on pay-as-you-go (winning at low portrait volume under 4,000 photos/year), but also offers a flat Limitless subscription ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo photographers."
+            "t": "It depends on your volume and business structure. Aftershoot charges a flat fee ($360/yr for Edit, $540/yr for Complete) with unlimited local processing, making it significantly cheaper at high wedding volume. Imagen charges $0.05 per photo on pay-as-you-go (winning at low portrait volume under 7,200 edited photos/year (or about 5,143 with crop and straighten)), but also offers a flat Limitless subscription ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo photographers."
           }
         ]
       },
@@ -7258,7 +7157,7 @@
   "best-ai-culling-editing-software": {
     "title": "Best AI Culling and Editing Software for Photographers (2026)",
     "meta": "By The Photo Testers team · Published July 2026 · Updated October 2026 · 11 min read",
-    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified October 2026 against official vendor documentation.",
+    "disclosure": "We evaluate tools through structured research, technical documentation analysis, and verified catalog workflows. Some links below are affiliate links, which may earn a commission if you subscribe. Pricing, features, and plan tiers verified December 2026 against official vendor documentation.",
     "blocks": [
       {
         "type": "box",
@@ -7452,7 +7351,7 @@
             ],
             [
               {
-                "t": "$9.99/mo"
+                "t": "0/mo"
               }
             ],
             [
@@ -7585,7 +7484,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Researched July 2026. Confirm current pricing with each vendor.",
+            "t": "Verified December 2026. Confirm current pricing with each vendor.",
             "i": 1
           }
         ],
@@ -7600,7 +7499,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Aftershoot does the whole post-shoot workflow in one offline app: culling, editing, and retouching. It runs on your own machine (so routine files never leave your machine (uploads only occur when training a custom editing profile or if album-level AI learning is turned on during culling)), and the pricing is flat and unlimited rather than per-image, which is the key reason high-volume photographers pick it."
+            "t": "Aftershoot does the whole post-shoot workflow in one offline app: culling, editing, and retouching. It runs on your own machine (routine files stay on your machine; uploads only occur when training a custom editing profile or if album-level AI learning is turned on during culling)), and the pricing is flat and unlimited rather than per-image, which is the key reason high-volume photographers pick it."
           }
         ],
         "cls": ""
@@ -7691,7 +7590,7 @@
             "b": true
           },
           {
-            "t": "Select $10/mo ($120/yr), Retouch $20/mo ($240/yr), Edit $30/mo ($360/yr), Select + Edit $40/mo ($480/yr), Complete $45/mo ($540/yr) billed annually ($15/$25/$35/$50/$55/mo monthly). 30-day free trial with full feature access (Checked October 2026)."
+            "t": "Select $10/mo ($120/yr), Retouch $20/mo ($240/yr), Edit $30/mo ($360/yr), Select + Edit $40/mo ($480/yr), Complete $45/mo ($540/yr) billed annually ($15/$25/$35/$50/$55/mo monthly). 30-day free trial with full feature access (Checked December 2026)."
           }
         ]
       },
@@ -7815,7 +7714,7 @@
             "b": true
           },
           {
-            "t": "Pay-as-you-go from $0.05/photo (min $7/mo); flat Limitless plan ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo shooters; 1,000 free test credits (Checked October 2026)."
+            "t": "Pay-as-you-go from $0.05/photo (min $7/mo); flat Limitless plan ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo shooters; 1,000 free test credits (Checked December 2026)."
           }
         ]
       },
@@ -8162,7 +8061,7 @@
             "b": 1
           },
           {
-            "t": " A common stack is one tool for culling, another for editing, and a specialist for retouching hero images. A full AI stack runs roughly $200 to $600 a year, usually reunited in one or two extra bookings freed up by faster turnaround."
+            "t": " A common stack is one tool for culling, another for editing, and a specialist for retouching hero images. A full AI stack runs roughly $200 to $600 a year, usually recouped in one or two extra bookings freed up by faster turnaround."
           }
         ],
         "cls": ""
@@ -8382,7 +8281,7 @@
             "type": "p",
             "runs": [
               {
-                "t": "Among larger international tools: Studio Ninja operates from the UK with GBP billing and custom VAT rates. Dubsado supports custom named tax items and signs a standard Data Processing Addendum (DPA) on request, while hosting in the US. HoneyBook Payments remains limited to US and Canadian bank accounts."
+                "t": "Among larger international tools: Studio Ninja Registered in Australia (Studio Ninja Pty Ltd), bills in USD/local tiers, and serves UK and global photographers with GBP billing and custom VAT rates. Dubsado supports custom named tax items and signs a standard Data Processing Addendum (DPA) on request, while hosting in the US. HoneyBook Payments remains limited to US and Canadian bank accounts."
               }
             ],
             "cls": ""
@@ -9090,7 +8989,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $35/mo monthly or $335/yr annual; Premier $55/mo monthly or $525/yr annual. Offers a standard DPA with Standard Contractual Clauses upon request for European users (Checked October 2026)."
+            "t": "Pricing: Starter $35/mo monthly or $335/yr annual; Premier $55/mo monthly or $525/yr annual. Offers a standard DPA with Standard Contractual Clauses upon request for European users (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -9229,7 +9128,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $29/mo annual ($348/yr) or $36/mo monthly; Essentials $49/mo annual ($588/yr) or $59/mo monthly; Premium $109/mo annual ($1,308/yr) or $129/mo monthly. Offers DPA with Standard Contractual Clauses for UK/EU photographers (Checked October 2026)."
+            "t": "Pricing: Starter $29/mo annual ($348/yr) or $36/mo monthly; Essentials $49/mo annual ($588/yr) or $59/mo monthly; Premium $109/mo annual ($1,308/yr) or $129/mo monthly. Offers DPA with Standard Contractual Clauses for UK/EU photographers (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -9815,7 +9714,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing verified October 2026 against official vendor documentation.",
+            "t": "Pricing verified December 2026 against official vendor documentation.",
             "i": 1
           }
         ],
@@ -9891,7 +9790,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $29/mo billed annually ($348/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $49/mo billed annually ($588/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. 30-day free trial; payments support US and Canada bank accounts (Checked October 2026)."
+            "t": "Pricing: Starter $29/mo billed annually ($348/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $49/mo billed annually ($588/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. 30-day free trial; payments support US and Canada bank accounts (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -9977,7 +9876,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Features a native Pic-Time integration to link jobs and sync print orders (Checked October 2026)."
+            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Features a native Pic-Time integration to link jobs and sync print orders (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -10047,7 +9946,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $35/mo monthly or $335/yr billed annually; Premier (required for automated workflows, built-in scheduler, and multiple lead captures) $55/mo monthly or $525/yr billed annually. 21-day free trial with unlimited projects; supports international Stripe, Square, and PayPal accounts (Checked October 2026)."
+            "t": "Pricing: Starter $35/mo monthly or $335/yr billed annually; Premier (required for automated workflows, built-in scheduler, and multiple lead captures) $55/mo monthly or $525/yr billed annually. 21-day free trial with unlimited projects; supports international Stripe, Square, and PayPal accounts (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -10117,7 +10016,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Free tier available for basic contracts and invoicing; Pro Studio Manager $12/mo billed annually ($144/yr) or $15/mo monthly for custom branding and automated reminders (Checked October 2026)."
+            "t": "Pricing: Free tier available for basic contracts and invoicing; Pro Studio Manager $12/mo billed annually ($144/yr) or $15/mo monthly for custom branding and automated reminders (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -10187,7 +10086,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Solo $21.99/mo billed annually ($263.88/yr) or $24.99/mo monthly for 2 users; Prime $31.99/mo billed annually; 30-day free trial (Checked October 2026)."
+            "t": "Pricing: Solo $21.99/mo billed annually ($263.88/yr) or $24.99/mo monthly for 2 users; Prime $31.99/mo billed annually; 30-day free trial (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -10217,7 +10116,7 @@
             "t": " and "
           },
           {
-            "t": "Táve (now VSCO Workspace)",
+            "t": "VSCO Workspace (formerly Táve)",
             "b": 1
           },
           {
@@ -11076,7 +10975,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "By contrast, Dubsado Starter is $35/month billed monthly or $335/year billed annually, but it excludes public scheduling and automated workflow recipes entirely. To unlock automations and built-in client scheduling in Dubsado, photographers must subscribe to the Premier tier at $55/month billed monthly or $525/year billed annually. Comparing the actual automated tiers: Dubsado Premier ($525/year) is $63/year more affordable than HoneyBook Essentials ($588/year) on annual billing. On monthly billing, Dubsado Premier is $55/month compared to HoneyBook Essentials at $59/month ($4/month cheaper). For evaluation, Dubsado provides a 21-day free trial with unlimited clients and projects (no credit card required; replacing its legacy 3-client trial), while HoneyBook provides a 30-day free trial (Checked October 2026)."
+            "t": "By contrast, Dubsado Starter is $35/month billed monthly or $335/year billed annually, but it excludes public scheduling and automated workflow recipes entirely. To unlock automations and built-in client scheduling in Dubsado, photographers must subscribe to the Premier tier at $55/month billed monthly or $525/year billed annually. Comparing the actual automated tiers: Dubsado Premier ($525/year) is $63/year more affordable than HoneyBook Essentials ($588/year) on annual billing. On monthly billing, Dubsado Premier is $55/month compared to HoneyBook Essentials at $59/month ($4/month cheaper). For evaluation, Dubsado provides a 21-day free trial with unlimited clients and projects (no credit card required; replacing its legacy 3-client trial), while HoneyBook provides a 30-day free trial (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -11553,7 +11452,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing verified October 2026 against official vendor documentation.",
+            "t": "Pricing verified December 2026 against official vendor documentation.",
             "i": 1
           }
         ],
@@ -11629,7 +11528,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $35/mo monthly or $335/yr annual; Premier (with automations & scheduling) $55/mo monthly or $525/yr annual. 21-day free trial with unlimited projects and clients (Checked October 2026)."
+            "t": "Pricing: Starter $35/mo monthly or $335/yr annual; Premier (with automations & scheduling) $55/mo monthly or $525/yr annual. 21-day free trial with unlimited projects and clients (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -11658,7 +11557,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "It does the core jobs well: leads, bookings, contracts, invoices. It doesn't have a native scheduler (you connect an external tool), so factor that in if scheduling matters to you."
+            "t": "It does the core jobs well: leads, bookings, contracts, invoices. It Native Online Booking for shoot packages. No general scheduler for discovery calls. (you connect an external tool), so factor that in if scheduling matters to you."
           }
         ],
         "cls": ""
@@ -11705,7 +11604,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Includes native Pic-Time integration to link jobs and sync print orders (Checked October 2026)."
+            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Includes native Pic-Time integration to link jobs and sync print orders (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -12325,7 +12224,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing verified October 2026 against official vendor documentation."
+            "t": "Pricing verified December 2026 against official vendor documentation."
           }
         ]
       },
@@ -12860,7 +12759,7 @@
             ],
             [
               {
-                "t": "Google, Apple iCal"
+                "t": "Two-way sync with Google Calendar; read-only one-way iCal feed for Apple Calendar, Outlook, and Yahoo"
               }
             ],
             [
@@ -13006,7 +12905,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "We signed up for the main photography CRMs, set up real scheduling links, and booked test sessions through each one. Here's how they stack up."
+            "t": "We compared each CRM’s scheduler using its help centre and plan pages. Here's how they stack up."
           }
         ],
         "cls": ""
@@ -13069,7 +12968,7 @@
           ],
           [
             {
-              "t": "Calendar sync with Google and iCal worked cleanly"
+              "t": "HoneyBook’s help centre documents calendar sync with Google Calendar and iCloud/Outlook"
             }
           ]
         ],
@@ -13090,7 +12989,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $29/mo billed annually ($348/yr) or $36/mo monthly; Essentials $49/mo billed annually ($588/yr) or $59/mo monthly for automated workflow scheduling; 30-day free trial (Checked October 2026)."
+            "t": "Pricing: Starter $29/mo billed annually ($348/yr) or $36/mo monthly; Essentials $49/mo billed annually ($588/yr) or $59/mo monthly for automated workflow scheduling; 30-day free trial (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -13166,7 +13065,7 @@
           ],
           [
             {
-              "t": "Calendar sync is Google-focused"
+              "t": "Two-way conflict checking works with Google Calendar only; Apple Calendar, Outlook, and Yahoo use a read-only one-way feed"
             }
           ]
         ]
@@ -13347,7 +13246,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Scheduling requires the Premier plan at $55/mo monthly or $525/yr annual ($43.75/mo equivalent). 21-day free trial with unlimited projects and clients (Checked October 2026)."
+            "t": "Pricing: Scheduling requires the Premier plan at $55/mo monthly or $525/yr annual ($43.75/mo equivalent). 21-day free trial with unlimited projects and clients (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -13418,7 +13317,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. Includes native Online Booking, unlimited jobs, and two-way calendar sync with a 7-day free trial (Checked October 2026)."
+            "t": "Pricing: Pro is £20/mo monthly or £200/yr billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. Includes native Online Booking, unlimited jobs, and two-way calendar sync with a 7-day free trial (Checked December 2026)."
           }
         ],
         "cls": ""
@@ -13505,7 +13404,7 @@
             "b": 1
           },
           {
-            "t": "\nIn our testing, HoneyBook's was the most capable, because the booking flows directly into contracts and invoices instead of sitting off to the side."
+            "t": "\nOn documented features, HoneyBook's is the most capable, because the booking flows directly into contracts and invoices instead of sitting off to the side."
           }
         ],
         "cls": ""
@@ -15495,7 +15394,7 @@
             ],
             [
               {
-                "t": "Local (offline on computer)"
+                "t": "Local, with optional uploads"
               }
             ],
             [
@@ -15635,7 +15534,7 @@
             ],
             [
               {
-                "t": "Local (offline on computer)"
+                "t": "Local, with optional uploads"
               }
             ],
             [

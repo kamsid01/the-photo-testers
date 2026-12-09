@@ -135,28 +135,21 @@ export default async function PostPage({ params }: Props) {
     .split(/\s+/)
     .filter(Boolean).length;
 
-  // About / Mentions software nodes for product reviews
-  const REVIEW_SUBJECTS: Record<string, { name: string; url: string; os: string; cat: string }> = {
-    'aftershoot-review': {
-      name: 'Aftershoot',
-      url: 'https://aftershoot.com',
-      os: 'macOS, Windows',
-      cat: 'MultimediaApplication',
-    },
-    'imagen-ai-review': {
-      name: 'Imagen AI',
-      url: 'https://imagen-ai.com',
-      os: 'macOS, Windows',
-      cat: 'MultimediaApplication',
-    },
+  // About / Mentions software nodes derived directly from the Phase 3 vendor registry
+  const { vendors } = await import('@/data/vendors');
+  const REVIEW_VENDOR_MAP: Record<string, string> = {
+    'aftershoot-review': 'aftershoot',
+    'imagen-ai-review': 'imagen',
   };
-  const reviewSubj = REVIEW_SUBJECTS[a.slug];
-  const aboutNode = reviewSubj
+  const reviewVendor = REVIEW_VENDOR_MAP[a.slug] ? vendors[REVIEW_VENDOR_MAP[a.slug]] : undefined;
+  const aboutNode = reviewVendor
     ? softwareAppNode({
-        name: reviewSubj.name,
-        url: reviewSubj.url,
-        applicationCategory: reviewSubj.cat,
-        operatingSystem: reviewSubj.os,
+        name: reviewVendor.name,
+        url: reviewVendor.url,
+        applicationCategory: reviewVendor.applicationCategory ?? 'MultimediaApplication',
+        operatingSystem: (reviewVendor.platforms ?? ['macOS', 'Windows']).join(', '),
+        price: reviewVendor.plans[0]?.annualPerMonth ?? reviewVendor.plans[0]?.monthly,
+        priceCurrency: reviewVendor.plans[0]?.currency ?? 'USD',
       })
     : undefined;
 
