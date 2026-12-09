@@ -31,11 +31,11 @@ export function SiteChrome({
   return (
     <>
       <Header />
-      <ConsentManager />
       <main id="main-content" tabIndex={-1} style={{ flex: 1, outline: 'none' }}>
         {children}
       </main>
       {footer}
+      <ConsentManager />
     </>
   );
 }

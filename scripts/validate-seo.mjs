@@ -446,7 +446,7 @@ for (const loc of locs) {
     ];
     const rowsAndSentences = [
       ...[...bodyHtml.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((m) => stripTags(m[1])),
-      ...stripTags(bodyHtml).split(/(?<=[.!?])\s+/),
+      ...stripTags(bodyHtml.replace(/<table\b[\s\S]*?<\/table>/gi, ' ')).split(/(?<=[.!?])\s+/),
     ];
     for (const chunk of rowsAndSentences) {
       for (const rule of knownWrongVendorPrices) {
