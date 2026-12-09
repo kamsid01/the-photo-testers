@@ -178,6 +178,28 @@ export default async function CategoryPage({ params }: Props) {
             {c.title}
           </h1>
           <p style={{ margin: 0, fontSize: '18px', lineHeight: 1.55, color: '#4A4E49' }}>{lede}</p>
+          {c.published && (
+            <p style={{ margin: '12px 0 0', fontSize: '16px', lineHeight: 1.5, color: '#20221F' }}>
+              Start with our{' '}
+              <Link
+                href={
+                  c.slug === 'client-crms'
+                    ? '/best-crm-wedding-photographers'
+                    : c.slug === 'gallery-delivery'
+                    ? '/best-client-gallery-software'
+                    : '/best-ai-culling-editing-software'
+                }
+                style={{ color: '#3159D7', fontWeight: 600, textDecoration: 'underline' }}
+              >
+                {c.slug === 'client-crms'
+                  ? 'best CRM for wedding photographers'
+                  : c.slug === 'gallery-delivery'
+                  ? 'best client gallery software'
+                  : 'best AI culling and editing software'}
+              </Link>{' '}
+              buying guide.
+            </p>
+          )}
         </div>
       </header>
 
