@@ -88,7 +88,6 @@ const FORBIDDEN_PHRASES = [
   'Continue exploring this workflow:',
   'Related comparisons in this guide cluster:',
   // Round 4 Item 8 additions:
-  'nth or',
   ')nth',
   '~$260',
 ];
@@ -288,6 +287,11 @@ for (const loc of locs) {
   // I.3: "$399" near "Photo Mechanic Plus"
   if (/Photo Mechanic Plus[\s\S]{0,160}\$399|\$399[\s\S]{0,160}Photo Mechanic Plus/i.test(plainText)) {
     failures.push(`${path}: "$399" appears near "Photo Mechanic Plus"`);
+  }
+
+  // Round 4 Item 8: garbled "nth or" (not "month or")
+  if (/(?<!mo)nth or/i.test(plainText)) {
+    failures.push(`${path}: garbled "nth or" string found`);
   }
 
   // Round 4 Item 8: "30-day" within 80 chars of "HoneyBook"

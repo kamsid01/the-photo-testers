@@ -1990,7 +1990,7 @@
                 "b": 1
               },
               {
-                "t": " Free plan (5 GB, 3 active galleries) and entry plans from $6/mo billed annually ($72/yr)."
+                "t": " Free plan (5 GB, 3 active galleries) and entry plans from $7/mo monthly billed annually ($84/yr at monthly rate)."
               }
             ],
             "cls": ""
@@ -2167,7 +2167,7 @@
             ],
             [
               {
-                "t": "$6/mo annual ($72/yr)"
+                "t": "$7/mo monthly ($84/yr at monthly rate)"
               }
             ],
             [
@@ -2389,7 +2389,7 @@
             ],
             [
               {
-                "t": "Free (5 GB) / Entry $6/mo ($72/yr)"
+                "t": "Free (5 GB) / Entry $7/mo monthly ($84/yr at monthly rate)"
               }
             ],
             [
@@ -2526,7 +2526,7 @@
             "ext": true
           },
           {
-            "t": "; seasonal promotions are separate). CloudSpot Lite (100 GB) is $144/year ($12/month billed annually) with 0% store commission. SmugMug Direct covers unlimited JPEG storage and digital delivery for $240/year (delivery-only); selling prints or downloads requires SmugMug Portfolio at $282/year. Pic-Time Professional (100 GB) is $252/year ($21/month billed annually): its 0% commission applies when the photographer collects payment, whereas Pic-Time documents an 8% fee on order profit when Pic-Time collects payment on Professional ("
+            "t": "; seasonal promotions are separate). CloudSpot Lite (100 GB) is $17/mo monthly ($204/yr at monthly rate) with 0% store commission. SmugMug Direct covers unlimited JPEG storage and digital delivery for $240/year (delivery-only); selling prints or downloads requires SmugMug Portfolio at $282/year. Pic-Time Professional (100 GB) is $252/year ($21/month billed annually): its 0% commission applies when the photographer collects payment, whereas Pic-Time documents an 8% fee on order profit when Pic-Time collects payment on Professional ("
           },
           {
             "t": "Pic-Time commission rates",
@@ -2746,7 +2746,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Its five plans run from Free (5 GB, 3 active galleries cap, 15% commission, no Studio Manager) and Entry ($7/mo monthly or $72/yr annual upfront [$6/mo equivalent], 15 GB, 15 active galleries cap, 15% commission) up through Full Suite tiers: Lite ($17/mo monthly or $144/yr annual upfront [$12/mo equivalent], 100 GB, unlimited galleries), Pro ($34/mo published rate [approx. $408/yr spend over 12 months], 500 GB, unlimited galleries), and Unlimited ($50/mo published rate [approx. $600/yr spend over 12 months], unlimited storage and galleries). The Full Suite tiers eliminate print commissions entirely (0%) and include Studio Manager contracts and invoicing. Note: CloudSpot's annual rates represent discounted upfront annual subscriptions ($72/yr for Entry and $144/yr for Lite), while Pro and Unlimited annual totals represent estimated annual spend on monthly billing ($34/mo and $50/mo published rates)."
+            "t": "Its five plans run from Free (5 GB, 3 active galleries cap, 15% commission, no Studio Manager) and Entry ($7/mo monthly or $84/yr at monthly rate annual upfront [$7/mo monthly equivalent], 15 GB, 15 active galleries cap, 15% commission) up through Full Suite tiers: Lite ($17/mo monthly or $204/yr at monthly rate annual upfront [$12/mo equivalent], 100 GB, unlimited galleries), Pro ($34/mo published rate [approx. $408/yr spend over 12 months], 500 GB, unlimited galleries), and Unlimited ($50/mo published rate [approx. $600/yr spend over 12 months], unlimited storage and galleries). The Full Suite tiers eliminate print commissions entirely (0%) and include Studio Manager contracts and invoicing. Note: CloudSpot's annual rates represent discounted upfront annual subscriptions ($84/yr at monthly rate for Entry and $204/yr at monthly rate for Lite), while Pro and Unlimited annual totals represent estimated annual spend on monthly billing ($34/mo and $50/mo published rates)."
           }
         ],
         "cls": ""
@@ -2767,7 +2767,7 @@
           ],
           [
             {
-              "t": "Affordable Lite entry point ($144/yr) with unlimited galleries and 0% commission"
+              "t": "Affordable Lite entry point ($204/yr at monthly rate) with unlimited galleries and 0% commission"
             }
           ],
           [
@@ -2793,7 +2793,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Free tier (5 GB, 3 galleries); Entry 15 GB ($7/mo monthly or $72/yr annual [$6/mo equivalent]); Lite 100 GB ($17/mo monthly or $144/yr annual [$12/mo equivalent]); Pro 500 GB ($34/mo published rate [approx. $408/yr spend]); Unlimited ($50/mo published rate [approx. $600/yr spend])."
+            "t": "Pricing: Free tier (5 GB, 3 galleries); Entry 15 GB ($7/mo monthly or $84/yr at monthly rate annual [$7/mo monthly equivalent]); Lite 100 GB ($17/mo monthly or $204/yr at monthly rate annual [$12/mo equivalent]); Pro 500 GB ($34/mo published rate [approx. $408/yr spend]); Unlimited ($50/mo published rate [approx. $600/yr spend])."
           }
         ],
         "cls": ""
@@ -3268,7 +3268,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "For straightforward client photo delivery, Pixieset offers the cleanest workflow: upload finished JPEGs directly from Lightroom Classic, set a download PIN and resolution limit (web-size or full-resolution), and send a branded gallery link. CloudSpot is the lowest-cost alternative for light volume, starting with a free 5 GB tier and paid plans from $6/month billed annually."
+            "t": "For straightforward client photo delivery, Pixieset offers the cleanest workflow: upload finished JPEGs directly from Lightroom Classic, set a download PIN and resolution limit (web-size or full-resolution), and send a branded gallery link. CloudSpot is the lowest-cost alternative for light volume, starting with a free 5 GB tier and paid plans from $7/mo monthlynth billed annually."
           }
         ]
       },
@@ -3354,7 +3354,7 @@
             "b": 1
           },
           {
-            "t": "\nCloudSpot offers a functional free plan (up to 5 GB and 3 active galleries) and entry paid plans from $6/mo ($72/year) on annual billing. ShootProof starts at $8.33/mo ($99.99/year) with contracts and invoicing included. Pixieset offers a 3 GB free tier and starts at $8/mo ($96/year). Always account for storage requirements and print commission fees when comparing total costs."
+            "t": "\nCloudSpot offers a functional free plan (up to 5 GB and 3 active galleries) and entry paid plans from $7/mo monthly ($72/year) on annual billing. ShootProof starts at $8.33/mo ($99.99/year) with contracts and invoicing included. Pixieset offers a 3 GB free tier and starts at $8/mo ($96/year). Always account for storage requirements and print commission fees when comparing total costs."
           }
         ],
         "cls": ""
@@ -12374,7 +12374,7 @@
             ],
             [
               {
-                "t": "30-day trial"
+                "t": "Free trial (length not stated)"
               }
             ],
             [
@@ -12486,7 +12486,7 @@
             ],
             [
               {
-                "t": "30-day trial"
+                "t": "Free trial (length not stated)"
               }
             ],
             [
@@ -12583,7 +12583,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $38/mo billed annually ($456/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. 30-day free trial; payments support US and Canada bank accounts."
+            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $38/mo billed annually ($456/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. free trial (length not stated); payments support US and Canada bank accounts."
           }
         ],
         "cls": ""
@@ -12899,7 +12899,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Solo $41.67/mo ($499.99/yr via VSCO One) billed annually ($499.99/yr) or $41.67/mo billed annually ($499.99/yr via VSCO One) monthly for 2 users; Prime $31.99/mo billed annually; 30-day free trial."
+            "t": "Pricing: Solo $41.67/mo ($499.99/yr via VSCO One) billed annually ($499.99/yr) or $41.67/mo billed annually ($499.99/yr via VSCO One) monthly for 2 users; Prime $31.99/mo billed annually; free trial (length not stated)."
           }
         ],
         "cls": ""
@@ -15829,7 +15829,7 @@
             "ext": true
           },
           {
-            "t": ". Pricing: Studio Ninja Pro is $27/mo (Pro)nth monthly or £200/year billed annually (~$260/year, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual; Pic-Time subscription is separate. 7-day free trial."
+            "t": "Studio Ninja Starter is $16/mo ($160/yr, 5 active jobs); Pro is $27/mo or $270/yr (unlimited jobs and Online Booking Forms); Master is $40/mo or $400/yr."
           }
         ]
       },
@@ -16584,7 +16584,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials $38/mo billed annually ($456/yr) or $59/mo monthly for automated workflow scheduling; 30-day free trial."
+            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials $38/mo billed annually ($456/yr) or $59/mo monthly for automated workflow scheduling; free trial (length not stated)."
           }
         ],
         "cls": ""
@@ -19839,11 +19839,11 @@
           ],
           [
             {
-              "t": "Photo Mechanic Plus (Adds Catalog Database): ",
+              "t": "Photo Mechanic (Standard) is $14.99/mo, $149/yr, or $299 perpetual (with 1 year of updates). Photo Mechanic Plus has been withdrawn from sale.",
               "b": true
             },
             {
-              "t": "$299 perpetual (standard edition; Plus is withdrawn) one-time license, or a subscription at $41.67/mo billed annually ($499.99/yr via VSCO One)nth or $249/year."
+              "t": "Photo Mechanic (Standard) is $14.99/mo, $149/yr, or $299 perpetual (with 1 year of updates). Photo Mechanic Plus has been withdrawn from sale."
             }
           ]
         ]
