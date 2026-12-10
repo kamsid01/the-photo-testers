@@ -87,6 +87,10 @@ const FORBIDDEN_PHRASES = [
   'VSCO Workspace (VSCO Workspace)',
   'Continue exploring this workflow:',
   'Related comparisons in this guide cluster:',
+  // Round 4 Item 8 additions:
+  'nth or',
+  ')nth',
+  '~$260',
 ];
 
 const GENERIC_GO_ANCHORS = new Set(['view', 'visit', 'try free', 'click here', 'link', 'website', 'official site', 'check price']);
@@ -286,6 +290,11 @@ for (const loc of locs) {
     failures.push(`${path}: "$399" appears near "Photo Mechanic Plus"`);
   }
 
+  // Round 4 Item 8: "30-day" within 80 chars of "HoneyBook"
+  if (/HoneyBook[\s\S]{0,80}30-day|30-day[\s\S]{0,80}HoneyBook/i.test(plainText)) {
+    failures.push(`${path}: "30-day" appears within 80 characters of "HoneyBook"`);
+  }
+
   // I.3: "Check the vendor's page" for a confirmed vendor (specifically in At-a-glance / VendorFacts)
   if (/Check the vendor(?:'|&#x27;|’)?s page/i.test(plainText)) {
     for (const vName of confirmedVendorNames) {
@@ -331,7 +340,7 @@ for (const loc of locs) {
     }
   }
 
-  // I.8: Every <table> has a <caption> that is not "Comparison table"
+  // I.8 + Round 4 Item 8: Every <table> has a <caption> that is not "Comparison table", does not contain "Review (", and has no ISO date
   const tables = [...html.matchAll(/<table\b[^>]*>([\s\S]*?)<\/table>/gi)];
   for (let ti = 0; ti < tables.length; ti++) {
     const capM = tables[ti][1].match(/<caption\b[^>]*>([\s\S]*?)<\/caption>/i);
@@ -340,6 +349,10 @@ for (const loc of locs) {
       failures.push(`${path}: table #${ti + 1} missing <caption>`);
     } else if (/^comparison table$/i.test(capText)) {
       failures.push(`${path}: table #${ti + 1} has generic caption "Comparison table"`);
+    } else if (/Review\s*\(/i.test(capText)) {
+      failures.push(`${path}: table #${ti + 1} caption contains "Review (" ("${capText}")`);
+    } else if (/\b202\d-\d{2}-\d{2}\b/.test(capText)) {
+      failures.push(`${path}: table #${ti + 1} caption contains ISO date ("${capText}")`);
     }
   }
 
@@ -425,11 +438,14 @@ for (const loc of locs) {
       }
     }
 
-    // I.7: Buying guides and alternatives pages must have a use-case / "Best for" table
+    // I.7 + Round 4 Item 8: Buying guides and alternatives pages must have a use-case / "Best for" table AND at least one /go/ link
     if (artMeta.type === 'guide' || artMeta.type === 'alternatives') {
       const hasUseCaseTable = tables.some((t) => /Best for|Use case|Best pick/i.test(stripTags(t[1])));
       if (!hasUseCaseTable) {
         failures.push(`${path}: buying guide/alternatives missing "Best for" / use-case table`);
+      }
+      if (!/href="\/go\//i.test(html)) {
+        failures.push(`${path}: buying guide/alternatives has zero /go/ vendor links`);
       }
     }
 
@@ -453,6 +469,47 @@ for (const loc of locs) {
         if (rule.vendor.test(chunk) && rule.bad.test(chunk)) {
           failures.push(`${path}: stale/non-registry price in "${chunk.slice(0, 120)}"`);
           break;
+        }
+      }
+    }
+
+    // Round 4 Item 8: Fail if any <p> in article body has > 2 internal article links
+    const bodyParas = [...bodyHtml.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)];
+    for (let pi = 0; pi < bodyParas.length; pi++) {
+      const pLinks = new Set();
+      for (const lm of bodyParas[pi][1].matchAll(/\bhref="\/([a-z0-9-]+)(?:#[^"]*)?"/gi)) {
+        if (lm[1] !== slug && publishedSlugs.has(lm[1])) pLinks.add(lm[1]);
+      }
+      if (pLinks.size > 2) {
+        failures.push(`${path}: paragraph #${pi + 1} has ${pLinks.size} internal article links (max 2): ${[...pLinks].join(', ')}`);
+      }
+    }
+
+    // Round 4 Item 8: Fail if a vendor name appears within 80 chars of a price belonging exclusively to another vendor
+    const exclusiveVendorPrices = [
+      { price: 499.99, owner: 'VSCO Workspace' },
+      { price: 41.67, owner: 'VSCO Workspace' },
+      { price: 525, owner: 'Dubsado' },
+      { price: 335, owner: 'Dubsado' },
+      { price: 456, owner: 'HoneyBook' },
+      { price: 996, owner: 'HoneyBook' },
+      { price: 1548, owner: 'Imagen AI' },
+      { price: 249, owner: 'Excire Foto' },
+      { price: 299, owner: 'Photo Mechanic' },
+    ];
+    for (const chunk of rowsAndSentences) {
+      for (const { price, owner } of exclusiveVendorPrices) {
+        const pRe = new RegExp(`\\$${String(price).replace('.', '\\.')}\\b`);
+        const pm = pRe.exec(chunk);
+        if (!pm) continue;
+        const win = chunk.slice(Math.max(0, pm.index - 80), pm.index + 80);
+        if (new RegExp(owner, 'i').test(win)) continue;
+        for (const otherName of confirmedVendorNames) {
+          if (otherName === owner) continue;
+          if (new RegExp(`\\b${otherName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(win)) {
+            failures.push(`${path}: "${otherName}" within 80 chars of $${price} (belongs to ${owner}) in "${win.slice(0, 100)}"`);
+            break;
+          }
         }
       }
     }
