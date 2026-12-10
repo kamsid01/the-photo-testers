@@ -335,13 +335,14 @@ export default async function PostPage({ params }: Props) {
                 {!editorial && (
                   <p className="mt-2.5 mb-0 text-[14px] text-[#60645F]">
                     Last verified{' '}
-                    <time dateTime={a.checked || a.updated || a.date || '2026-12-09'}>
-                      {new Date(`${a.checked || a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
-                        day: 'numeric',
-                        month: 'short',
-                        year: 'numeric',
-                        timeZone: 'UTC',
-                      })}
+                    <time dateTime={a.updated || a.date || '2026-12-09'}>
+                      {a.checked ||
+                        new Date(`${a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                          day: 'numeric',
+                          month: 'short',
+                          year: 'numeric',
+                          timeZone: 'UTC',
+                        })}
                     </time>
                   </p>
                 )}
@@ -438,12 +439,13 @@ export default async function PostPage({ params }: Props) {
                   <table className="w-full border-collapse text-[15px] tabular-nums">
                     <caption className="sr-only">
                       {reviewVendor?.name || a.product || a.short} plans and prices, checked{' '}
-                      {new Date(`${a.checked || a.updated || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
-                        day: 'numeric',
-                        month: 'short',
-                        year: 'numeric',
-                        timeZone: 'UTC',
-                      })}
+                      {a.checked ||
+                        new Date(`${a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                          day: 'numeric',
+                          month: 'short',
+                          year: 'numeric',
+                          timeZone: 'UTC',
+                        })}
                     </caption>
                     <thead>
                       <tr>

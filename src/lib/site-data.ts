@@ -230,6 +230,12 @@ export function formatDateLabel(d: string): string {
   const [y, m, dd] = d.split('-').map(Number);
   return `${MONTHS[m - 1]} ${dd}, ${y}`;
 }
+export function formatCheckedDate(d?: string): string | undefined {
+  if (!d) return undefined;
+  const m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return d;
+  return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}`;
+}
 
 let cachedSite: SiteData | null = null;
 
@@ -288,6 +294,7 @@ export function getSiteData(): SiteData {
         dateLabel: formatDateLabel(a.date),
         updated: a.updated,
         updatedDateLabel: a.updated ? formatDateLabel(a.updated) : undefined,
+        checked: formatCheckedDate(a.checked),
         readMins,
         words: wc,
         readLabel: `${readMins} min read`,
@@ -435,13 +442,8 @@ export function buildArticlePageData(slug: string) {
   const currentPath = `/${a.slug}`;
   let lastHeading = '';
   let tableIdx = 0;
-  const checkedIso = a.checked || a.updated || a.date || '2026-12-09';
-  const checkedFmt = new Date(`${checkedIso}T00:00:00Z`).toLocaleDateString('en-GB', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric',
-    timeZone: 'UTC',
-  });
+  const checkedIso = a.updated || a.date || '2026-12-09';
+  const checkedFmt = a.checked || formatCheckedDate(checkedIso) || '9 Dec 2026';
 
   blocks.forEach((b) => {
     if (b.type === 'h2') {
