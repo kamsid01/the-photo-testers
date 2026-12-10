@@ -437,7 +437,13 @@ export default async function PostPage({ params }: Props) {
                   </p>
                   <table className="w-full border-collapse text-[15px] tabular-nums">
                     <caption className="sr-only">
-                      {a.product || a.short} pricing plans and billing tiers, checked {a.checked || a.updated || '2026-12-09'}
+                      {reviewVendor?.name || a.product || a.short} plans and prices, checked{' '}
+                      {new Date(`${a.checked || a.updated || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                        day: 'numeric',
+                        month: 'short',
+                        year: 'numeric',
+                        timeZone: 'UTC',
+                      })}
                     </caption>
                     <thead>
                       <tr>

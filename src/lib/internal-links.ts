@@ -77,13 +77,24 @@ export function autoLinkRuns(
   runs: SimpleRun[],
   currentPath: string,
   usedTargets: Set<string>,
-  maxLinks = 10
+  maxLinks = 10,
+  maxPerParagraph = 2
 ): SimpleRun[] {
   if (!runs || runs.length === 0 || usedTargets.size >= maxLinks) return runs;
 
+  const linksInPara = new Set<string>();
+  for (const r of runs) {
+    if (r.href && r.href.startsWith('/') && !r.href.startsWith('/go/')) {
+      const clean = r.href.split(/[?#]/)[0];
+      linksInPara.add(clean);
+      usedTargets.add(clean);
+    }
+  }
+  if (linksInPara.size >= maxPerParagraph) return runs;
+
   const out: SimpleRun[] = [];
   for (const run of runs) {
-    if (run.href || !run.t || usedTargets.size >= maxLinks) {
+    if (run.href || !run.t || usedTargets.size >= maxLinks || linksInPara.size >= maxPerParagraph) {
       out.push(run);
       continue;
     }
@@ -91,7 +102,7 @@ export function autoLinkRuns(
     let remaining = run.t;
     let changed = false;
 
-    while (remaining.length > 0 && usedTargets.size < maxLinks) {
+    while (remaining.length > 0 && usedTargets.size < maxLinks && linksInPara.size < maxPerParagraph) {
       let bestMatch: { index: number; length: number; rule: LinkRule } | null = null;
 
       for (const rule of INTERNAL_LINK_RULES) {
@@ -120,6 +131,7 @@ export function autoLinkRuns(
         href: bestMatch.rule.href,
       });
       usedTargets.add(bestMatch.rule.href);
+      linksInPara.add(bestMatch.rule.href);
       remaining = remaining.slice(bestMatch.index + bestMatch.length);
       changed = true;
     }

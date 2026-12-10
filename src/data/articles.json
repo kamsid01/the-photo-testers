@@ -18448,6 +18448,12 @@
         ]
       },
       {
+        "type": "cta",
+        "text": "Visit Dehancer Photo ↗",
+        "href": "/go/dehancer?to=pricing",
+        "ext": true
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -22492,13 +22498,13 @@
   "photon-by-aftershoot-review": {
     "title": "Photon by Aftershoot Review: Free RAW Editor With an AI Coach",
     "meta": "Research-based review of Photon by Aftershoot.",
-    "disclosure": "We evaluate desktop photo editors using vendor launch documentation, independent trade coverage, and side-by-side workflow comparisons against Lightroom Classic and Aftershoot paid tiers.",
+    "disclosure": "This review is based on ProVideo Coalition’s launch coverage (September 2026) and Aftershoot’s published pricing; no hands-on testing was performed.",
     "blocks": [
       {
         "type": "p",
         "runs": [
           {
-            "t": "Photon by Aftershoot is a free desktop RAW and JPEG editor for macOS and Windows that pairs standard manual editing controls with an interactive AI Coach. Rather than applying a black-box auto-enhance button, Photon walks photographers through what to adjust in an image and explains why each adjustment improves tone, exposure, or color balance."
+            "t": "Photon by Aftershoot is a free desktop RAW and JPEG editor for macOS and Windows that combines a manual RAW toolkit (exposure, color, tone curves, HSL, sharpening, noise reduction, and cropping) with an optional AI Coach. Based on launch coverage in ProVideo Coalition (September 2026), Photon runs offline and non-destructively on your computer and explains in plain language what to adjust and why so photographers can learn to edit without a subscription."
           }
         ],
         "cls": ""
@@ -22550,7 +22556,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Most entry-level photo editors give beginners two extremes: either a cryptic stack of curves and color wheels with no context, or a one-click filter that hides what changed. Photon’s AI Coach sits between those two poles. When you load a RAW or JPEG file on macOS or Windows, the coach evaluates exposure, dynamic range, and tonal balance, then suggests specific adjustments and explains the reasoning behind them."
+            "t": "According to ProVideo Coalition’s launch report, photographers open a RAW or JPEG photo in Photon and can either edit manually using its toolkit (exposure, color, tone curves, HSL, sharpening, noise reduction, and cropping) or turn on AI Coach. With AI Coach enabled, you pick from suggested styles and the app explains in plain language what could be improved, which adjustment to make, and how that adjustment changes the image. ProVideo Coalition’s brief beta check noted that AI Coach offered three editing options and could be slow to generate a lesson, while allowing you to turn AI Coach off at any time and adjust the sliders yourself."
           }
         ],
         "cls": ""
@@ -22559,7 +22565,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Because the photographer still executes and refines the edits, the tool functions like an on-screen mentor rather than an automated batch processor. For someone who recently bought a mirrorless camera and switched from JPEG to RAW, seeing why pulling highlights down recovers sky detail or why lifting shadows balances backlit portraits builds transferable editing judgment. Those same skills carry directly into pro tools if you later graduate to Adobe’s ecosystem—which we break down in "
+            "t": "ProVideo Coalition quotes Aftershoot stating that photographers remain in control of every edit, that all edits are non-destructive so original files are never altered, and that the core editing workflow runs offline on your computer. That guided approach gives newer camera owners a free way to learn manual RAW editing before deciding whether they ever need a catalog suite like Adobe’s—covered in "
           },
           {
             "t": "Lightroom vs Lightroom Classic",
@@ -23161,6 +23167,12 @@
         ]
       },
       {
+        "type": "cta",
+        "text": "View live Aftershoot plans & 30-day trial ↗",
+        "href": "/go/aftershoot?to=pricing",
+        "ext": true
+      },
+      {
         "type": "h2",
         "id": "full-aftershoot-pricing-table",
         "text": "All five Aftershoot plans across all three billing schedules"
@@ -23597,6 +23609,12 @@
         "cls": ""
       },
       {
+        "type": "cta",
+        "text": "Start your 30-day free Aftershoot trial ↗",
+        "href": "/go/aftershoot?to=trial",
+        "ext": true
+      },
+      {
         "type": "h2",
         "id": "faq",
         "text": "Frequently asked questions"
@@ -23719,6 +23737,11 @@
             {
               "t": "Price from"
             }
+          ],
+          [
+            {
+              "t": "Link"
+            }
           ]
         ],
         "rows": [
@@ -23742,6 +23765,14 @@
               {
                 "t": "Starter $30/mo ($360/yr); Essentials $38/mo ($456/yr)"
               }
+            ],
+            [
+              {
+                "t": "Try HoneyBook free",
+                "href": "/go/honeybook?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -23763,6 +23794,14 @@
             [
               {
                 "t": "Starter $335/yr ($35/mo); Premier $525/yr ($55/mo)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Dubsado",
+                "href": "/go/dubsado?to=trial",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ],
@@ -23786,6 +23825,14 @@
               {
                 "t": "Starter $16/mo ($160/yr); Pro $27/mo ($270/yr)"
               }
+            ],
+            [
+              {
+                "t": "Visit Studio Ninja",
+                "href": "/go/studio-ninja?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -23807,6 +23854,14 @@
             [
               {
                 "t": "Free tier available; paid galleries from $8/mo annual"
+              }
+            ],
+            [
+              {
+                "t": "Visit Pixieset",
+                "href": "/go/pixieset?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ],
@@ -23830,6 +23885,14 @@
               {
                 "t": "Fotostudio €18/mo; Octoa €17.50/mo (€210/yr)"
               }
+            ],
+            [
+              {
+                "t": "Visit Fotostudio",
+                "href": "/go/fotostudio?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -23851,6 +23914,14 @@
             [
               {
                 "t": "$41.67/mo annual ($499.99/yr) or $49.99/mo"
+              }
+            ],
+            [
+              {
+                "t": "Visit VSCO Workspace",
+                "href": "/go/vsco-workspace?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ]
@@ -24255,7 +24326,7 @@
             "href": "/pixieset-review"
           },
           {
-            "t": "), check whether Pixieset Studio Manager covers your booking needs before adding a $456–$525/year CRM. Conversely, if you deliver on Pic-Time or ShootProof (see "
+            "t": "), check whether Pixieset Studio Manager covers your booking needs before adding a standalone CRM such as HoneyBook Essentials ($456/year) or Dubsado Premier ($525/year). Conversely, if you deliver on Pic-Time or ShootProof (see "
           },
           {
             "t": "ShootProof alternatives",
@@ -24302,6 +24373,12 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "cta",
+        "text": "Start a 21-day free Dubsado trial ↗",
+        "href": "/go/dubsado?to=trial",
+        "ext": true
       },
       {
         "type": "h2",
@@ -24892,6 +24969,11 @@
             {
               "t": "Price from"
             }
+          ],
+          [
+            {
+              "t": "Link"
+            }
           ]
         ],
         "rows": [
@@ -24915,6 +24997,14 @@
               {
                 "t": "$10/mo yearly ($120/yr)"
               }
+            ],
+            [
+              {
+                "t": "Try Aftershoot free",
+                "href": "/go/aftershoot?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -24936,6 +25026,14 @@
             [
               {
                 "t": "Lite $10/mo ($120/yr); Standard $20/mo ($240/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Narrative Select",
+                "href": "/go/narrative-select?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ],
@@ -24959,6 +25057,14 @@
               {
                 "t": "$14.99/mo yearly ($180/yr)"
               }
+            ],
+            [
+              {
+                "t": "Visit FilterPixel",
+                "href": "/go/filterpixel?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -24981,6 +25087,14 @@
               {
                 "t": "$249 one-time"
               }
+            ],
+            [
+              {
+                "t": "Visit Excire Foto",
+                "href": "/go/excire-foto?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -25002,6 +25116,14 @@
             [
               {
                 "t": "Adobe Photography Plan"
+              }
+            ],
+            [
+              {
+                "t": "Visit Adobe Lightroom",
+                "href": "/go/lightroom?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ]
@@ -25267,6 +25389,12 @@
         "cls": ""
       },
       {
+        "type": "cta",
+        "text": "Try Aftershoot Select free (30-day trial) ↗",
+        "href": "/go/aftershoot?to=trial",
+        "ext": true
+      },
+      {
         "type": "h2",
         "id": "faq",
         "text": "Frequently asked questions"
@@ -25389,6 +25517,11 @@
             {
               "t": "Price from (annual)"
             }
+          ],
+          [
+            {
+              "t": "Link"
+            }
           ]
         ],
         "rows": [
@@ -25412,6 +25545,14 @@
               {
                 "t": "Free (3 GB); Basic $8/mo (10 GB); Plus $16/mo (100 GB)"
               }
+            ],
+            [
+              {
+                "t": "Visit Pixieset",
+                "href": "/go/pixieset?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -25433,6 +25574,14 @@
             [
               {
                 "t": "Free (10 GB); Beginner $7/mo (20 GB); Pro $21/mo (100 GB)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Pic-Time",
+                "href": "/go/pic-time?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ],
@@ -25456,6 +25605,14 @@
               {
                 "t": "Free (100 photos); Starter $8.33/mo (20 GB); Standard $16.67/mo (100 GB)"
               }
+            ],
+            [
+              {
+                "t": "Visit ShootProof",
+                "href": "/go/shootproof?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -25478,6 +25635,14 @@
               {
                 "t": "Free (5 GB); Entry $7/mo (15 GB); Lite $17/mo (100 GB)"
               }
+            ],
+            [
+              {
+                "t": "Visit CloudSpot",
+                "href": "/go/cloudspot?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -25499,6 +25664,14 @@
             [
               {
                 "t": "Direct $20/mo ($240/yr); Portfolio $23.50/mo"
+              }
+            ],
+            [
+              {
+                "t": "Visit SmugMug",
+                "href": "/go/smugmug?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ]
@@ -25916,6 +26089,12 @@
         "cls": ""
       },
       {
+        "type": "cta",
+        "text": "Compare Pixieset free proofing plan ↗",
+        "href": "/go/pixieset?to=pricing",
+        "ext": true
+      },
+      {
         "type": "h2",
         "id": "faq",
         "text": "Frequently asked questions"
@@ -26038,6 +26217,11 @@
             {
               "t": "Price from (annual)"
             }
+          ],
+          [
+            {
+              "t": "Link"
+            }
           ]
         ],
         "rows": [
@@ -26061,6 +26245,14 @@
               {
                 "t": "Free (3 GB); Plus $16/mo (100 GB); Pro $24/mo (1,000 GB)"
               }
+            ],
+            [
+              {
+                "t": "Visit Pixieset",
+                "href": "/go/pixieset?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -26082,6 +26274,14 @@
             [
               {
                 "t": "Free (10 GB); Beginner $7/mo (20 GB); Pro $21/mo (100 GB)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Pic-Time",
+                "href": "/go/pic-time?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ],
@@ -26105,6 +26305,14 @@
               {
                 "t": "Free (5 GB); Entry $7/mo (15 GB); Lite $17/mo (100 GB)"
               }
+            ],
+            [
+              {
+                "t": "Visit CloudSpot",
+                "href": "/go/cloudspot?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -26127,6 +26335,14 @@
               {
                 "t": "Direct $20/mo ($240/yr); Portfolio $23.50/mo"
               }
+            ],
+            [
+              {
+                "t": "Visit SmugMug",
+                "href": "/go/smugmug?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -26148,6 +26364,14 @@
             [
               {
                 "t": "Free (1 GB); Basic $9/mo; Pro $23/mo (150 GB)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Zenfolio",
+                "href": "/go/zenfolio?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ]
@@ -26347,6 +26571,12 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "cta",
+        "text": "Start free on Pixieset (3 GB) ↗",
+        "href": "/go/pixieset?to=trial",
+        "ext": true
       },
       {
         "type": "h2",
@@ -27400,6 +27630,11 @@
             {
               "t": "Price from"
             }
+          ],
+          [
+            {
+              "t": "Link"
+            }
           ]
         ],
         "rows": [
@@ -27423,6 +27658,14 @@
               {
                 "t": "Edit $30/mo ($360/yr); Complete $45/mo ($540/yr)"
               }
+            ],
+            [
+              {
+                "t": "Try Aftershoot free",
+                "href": "/go/aftershoot?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -27444,6 +27687,14 @@
             [
               {
                 "t": "$40/mo yearly ($480/yr)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Narrative Select",
+                "href": "/go/narrative-select?to=pricing",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ],
@@ -27467,6 +27718,14 @@
               {
                 "t": "$14.99/mo yearly ($180/yr)"
               }
+            ],
+            [
+              {
+                "t": "Visit FilterPixel",
+                "href": "/go/filterpixel?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -27489,6 +27748,14 @@
               {
                 "t": "Credits from $89/yr (Starter, 800 credits)"
               }
+            ],
+            [
+              {
+                "t": "Visit Evoto",
+                "href": "/go/evoto?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
             ]
           ],
           [
@@ -27510,6 +27777,14 @@
             [
               {
                 "t": "Free ($0)"
+              }
+            ],
+            [
+              {
+                "t": "Visit Aftershoot (Photon)",
+                "href": "/go/photon",
+                "ext": 1,
+                "sponsored": true
               }
             ]
           ]
@@ -27804,6 +28079,12 @@
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "cta",
+        "text": "Try Aftershoot free (30-day trial) ↗",
+        "href": "/go/aftershoot?to=trial",
+        "ext": true
       },
       {
         "type": "h2",
