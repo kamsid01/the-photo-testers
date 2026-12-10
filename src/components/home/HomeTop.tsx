@@ -1,5 +1,7 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { getSiteData } from '@/lib/site-data';
+import { getImageDimensions } from '@/lib/image-dimensions';
 import { SERIF, btnPrimary, btnSecondary } from '../ui';
 
 export function HomeHero() {
@@ -23,10 +25,13 @@ export function HomeHero() {
         </p>
         <h1
           id="home-title"
-          style={{ margin: '0 0 22px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(38px,4.6vw,60px)', lineHeight: 1.04, letterSpacing: '-0.02em', textWrap: 'balance' }}
+          style={{ margin: '0 0 14px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(36px,4.2vw,54px)', lineHeight: 1.06, letterSpacing: '-0.02em', textWrap: 'balance' }}
         >
-          Better software decisions. More time behind the camera.
+          Photography software reviews and comparisons for working photographers
         </h1>
+        <p style={{ margin: '0 0 14px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(20px,1.8vw,24px)', lineHeight: 1.3, color: '#20221F' }}>
+          Better software decisions. More time behind the camera.
+        </p>
         <p style={{ margin: '0 0 30px', fontSize: 'clamp(17px,1.4vw,19px)', lineHeight: 1.55, color: '#4A4E49', maxWidth: '30em', textWrap: 'pretty' }}>
           Independent reviews, practical comparisons, and useful tools for choosing the software that fits your photography business.
         </p>
@@ -38,22 +43,17 @@ export function HomeHero() {
 
       <article style={{ minWidth: 0 }}>
         <Link href={lead.href} style={{ display: 'block', textDecoration: 'none', color: '#20221F' }}>
-          <figure style={{ margin: '0 0 18px', background: '#1B1C1A', borderRadius: '4px', overflow: 'hidden', aspectRatio: '4/3', border: '1px solid #DFE2DB' }}>
-            <picture>
-              <source
-                type="image/webp"
-                srcSet="/assets/hero-camera-laptop-480.webp 480w, /assets/hero-camera-laptop-800.webp 800w, /assets/hero-camera-laptop.webp 1448w"
-                sizes="(max-width: 640px) 480px, (max-width: 1024px) 800px, 720px"
-              />
-              <img
-                src="/assets/hero-camera-laptop.webp"
-                alt="A mirrorless camera with a large lens beside an open laptop showing a grid of landscape and still-life photos, on a sunlit desk by a window"
-                width={1448}
-                height={1086}
-                fetchPriority="high"
-                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '55% 50%', display: 'block' }}
-              />
-            </picture>
+          <figure style={{ margin: '0 0 18px', background: '#1B1C1A', borderRadius: '4px', overflow: 'hidden', aspectRatio: '4/3', border: '1px solid #DFE2DB', position: 'relative' }}>
+            <Image
+              src="/assets/hero-camera-laptop.webp"
+              alt="A mirrorless camera with a large lens beside an open laptop showing a grid of landscape and still-life photos, on a sunlit desk by a window"
+              width={1448}
+              height={1086}
+              sizes="(max-width: 768px) 100vw, 336px"
+              priority
+              fetchPriority="high"
+              style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '55% 50%', display: 'block' }}
+            />
           </figure>
         </Link>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', fontSize: '14px', color: '#60645F', marginBottom: '8px' }}>
@@ -73,12 +73,12 @@ export function HomeHero() {
 }
 
 const SHOTS = [
-  { href: '/best-client-gallery-software#pixieset', src: '/assets/pixieset-v3.webp', alt: 'Pixieset client gallery screenshot', pos: '80% 50%', name: 'Pixieset', sub: 'Client gallery guide' },
-  { href: '/pic-time-vs-pixieset-vs-shootproof', src: '/assets/pic-time.webp', alt: 'Pic-Time gallery screenshot', pos: '50% 0', name: 'Pic-Time', sub: 'Gallery comparison' },
-  { href: '/best-crm-wedding-photographers', src: '/assets/honeybook-scheduler.webp', alt: 'HoneyBook scheduler screenshot', pos: '50% 30%', name: 'HoneyBook', sub: 'Wedding CRM guide' },
-  { href: '/dubsado-vs-honeybook', src: '/assets/dubsado.webp', alt: 'Dubsado workflow screenshot', pos: '0 0', name: 'Dubsado', sub: 'Dubsado vs HoneyBook' },
-  { href: '/filterpixel-alternatives', src: '/assets/filterpixel.webp', alt: 'FilterPixel culling screenshot', pos: '50% 50%', name: 'FilterPixel', sub: 'FilterPixel alternatives' },
-  { href: '/best-photo-culling-software#narrative-select', src: '/assets/narrative-select.webp', alt: 'Narrative Select culling screenshot', pos: '50% 50%', name: 'Narrative Select', sub: 'Culling software guide' },
+  { href: '/best-client-gallery-software#pixieset', src: '/assets/pixieset-v3.webp', alt: 'Pixieset client gallery interface showing portfolio layout and print store controls', pos: '50% 50%', fit: 'contain' as const, name: 'Pixieset', sub: 'Client gallery guide' },
+  { href: '/pic-time-vs-pixieset-vs-shootproof', src: '/assets/pic-time.webp', alt: 'Pic-Time client gallery layout displaying editorial photo grid and print shop', pos: '50% 0', fit: 'cover' as const, name: 'Pic-Time', sub: 'Gallery comparison' },
+  { href: '/best-crm-wedding-photographers', src: '/assets/honeybook-scheduler.webp', alt: 'HoneyBook online scheduler showing available session times and booking flow', pos: '50% 30%', fit: 'cover' as const, name: 'HoneyBook', sub: 'Wedding CRM guide' },
+  { href: '/dubsado-vs-honeybook', src: '/assets/dubsado.webp', alt: 'Dubsado workflow automation builder with triggers and client email steps', pos: '0 0', fit: 'cover' as const, name: 'Dubsado', sub: 'Dubsado vs HoneyBook' },
+  { href: '/filterpixel-alternatives', src: '/assets/filterpixel.webp', alt: 'FilterPixel AI culling workspace showing star ratings and sharpness indicators', pos: '50% 50%', fit: 'cover' as const, name: 'FilterPixel', sub: 'FilterPixel alternatives' },
+  { href: '/best-photo-culling-software#narrative-select', src: '/assets/narrative-select.webp', alt: 'Narrative Select face comparison panel highlighting eye sharpness and expressions', pos: '50% 50%', fit: 'cover' as const, name: 'Narrative Select', sub: 'Culling software guide' },
 ];
 
 export function HomeInside() {
@@ -94,8 +94,15 @@ export function HomeInside() {
             <li key={s.name} style={{ minWidth: 0 }}>
               <Link href={s.href} className="pt-hover-blue" style={{ display: 'block', textDecoration: 'none', color: '#20221F' }}>
                 <span style={{ display: 'block', aspectRatio: '4/3', borderRadius: '3px', overflow: 'hidden', border: '1px solid #DFE2DB', background: '#F3F2EE', marginBottom: '10px' }}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={s.src} alt={s.alt} width={480} height={360} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.pos, display: 'block' }} />
+                  <Image
+                    src={s.src}
+                    alt={s.alt}
+                    width={getImageDimensions(s.src).width}
+                    height={getImageDimensions(s.src).height}
+                    sizes="(max-width: 768px) 100vw, 240px"
+                    loading="lazy"
+                    style={{ width: '100%', height: '100%', objectFit: s.fit, objectPosition: s.pos, display: 'block' }}
+                  />
                 </span>
                 <span style={{ display: 'block', fontWeight: 600, fontSize: '16px', lineHeight: 1.3 }}>{s.name}</span>
                 <span style={{ display: 'block', fontSize: '14px', color: '#60645F', lineHeight: 1.4 }}>{s.sub}</span>

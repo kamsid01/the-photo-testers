@@ -1,12 +1,22 @@
 'use client';
 
 import React from 'react';
+import dynamic from 'next/dynamic';
 import { usePathname } from 'next/navigation';
 import { Header } from '@/components/Header';
-import { Footer } from '@/components/Footer';
-import { ConsentManager } from '@/components/ConsentManager';
 
-export function SiteChrome({ children }: { children: React.ReactNode }) {
+const ConsentManager = dynamic(
+  () => import('@/components/ConsentManager').then((m) => m.ConsentManager),
+  { ssr: false }
+);
+
+export function SiteChrome({
+  children,
+  footer,
+}: {
+  children: React.ReactNode;
+  footer: React.ReactNode;
+}) {
   const pathname = usePathname();
   const isEmbed = pathname?.startsWith('/embed');
 
@@ -21,11 +31,11 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   return (
     <>
       <Header />
-      <ConsentManager />
       <main id="main-content" tabIndex={-1} style={{ flex: 1, outline: 'none' }}>
         {children}
       </main>
-      <Footer />
+      {footer}
+      <ConsentManager />
     </>
   );
 }

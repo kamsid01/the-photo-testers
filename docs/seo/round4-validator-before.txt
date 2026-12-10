@@ -1,0 +1,34 @@
+Checked 50 sitemap URLs (33 published articles, 0 drafts).
+VALIDATION FAILED (32 issues):
+ - /pixieset-review: table #1 caption contains "Review (" ("Pixieset Review (2026): Client Galleries, Studio & Pricing pricing plans and billing tiers, checked 2026-12-09")
+ - /filterpixel-review: table #1 caption contains ISO date ("FilterPixel Review & Pricing (2026): Cloud AI Culling pricing plans and billing tiers, checked 2026-12-09")
+ - /imagen-ai-alternatives: buying guide/alternatives has zero /go/ vendor links
+ - /imagen-ai-alternatives: paragraph #1 has 5 internal article links (max 2): imagen-ai-review, aftershoot-review, narrative-select-review, filterpixel-review, photon-by-aftershoot-review
+ - /narrative-select-vs-photo-mechanic: forbidden phrase found -> "nth or"
+ - /narrative-select-review: table #1 caption contains "Review (" ("Narrative Select Review (2026): Pricing, Speed & Pros/Cons pricing plans and billing tiers, checked 2026-12-09")
+ - /shootproof-alternatives: buying guide/alternatives has zero /go/ vendor links
+ - /online-proofing-software-photographers: buying guide/alternatives has zero /go/ vendor links
+ - /photo-mechanic-alternatives: buying guide/alternatives has zero /go/ vendor links
+ - /photo-mechanic-alternatives: paragraph #1 has 4 internal article links (max 2): aftershoot-review, narrative-select-review, filterpixel-review, lightroom-vs-lightroom-classic
+ - /narrative-select-vs-aftershoot: paragraph #13 has 3 internal article links (max 2): narrative-select-review, filterpixel-review, best-photo-culling-software
+ - /best-crm-for-photographers: buying guide/alternatives has zero /go/ vendor links
+ - /best-crm-for-photographers: "Pixieset" within 80 chars of $525 (belongs to Dubsado) in " whether Pixieset Studio Manager covers your booking needs before adding a $456–$525/year CRM."
+ - /best-crm-for-photographers: "Pixieset" within 80 chars of $456 (belongs to HoneyBook) in "check whether Pixieset Studio Manager covers your booking needs before adding a $456–$525/year CRM."
+ - /aftershoot-pricing: buying guide/alternatives has zero /go/ vendor links
+ - /photon-by-aftershoot-review: table #1 caption contains "Review (" ("Photon by Aftershoot Review (2026): What It Is & Who It Suits pricing plans and billing tiers, checked 2026-12-09")
+ - /narrative-select-alternatives: forbidden phrase found -> "nth or"
+ - /narrative-select-alternatives: forbidden phrase found -> ")nth"
+ - /fylm-ai-alternatives: forbidden phrase found -> "nth or"
+ - /fylm-ai-alternatives: buying guide/alternatives has zero /go/ vendor links
+ - /how-ai-culling-changed-wedding-post-production: paragraph #2 has 3 internal article links (max 2): best-photo-culling-software, aftershoot-vs-evoto, photo-mechanic-alternatives
+ - /aftershoot-review: table #1 caption contains ISO date ("Aftershoot pricing plans and billing tiers, checked 2026-12-09")
+ - /aftershoot-review: paragraph #9 has 3 internal article links (max 2): photon-by-aftershoot-review, aftershoot-pricing, aftershoot-alternatives
+ - /imagen-ai-review: table #1 caption contains ISO date ("Imagen AI pricing plans and billing tiers, checked 2026-12-09")
+ - /imagen-ai-review: paragraph #7 has 3 internal article links (max 2): lightroom-vs-lightroom-classic, aftershoot-review, imagen-ai-alternatives
+ - /best-photo-culling-software: paragraph #11 has 3 internal article links (max 2): aftershoot-review, aftershoot-alternatives, filterpixel-review
+ - /filterpixel-alternatives: paragraph #16 has 3 internal article links (max 2): aftershoot-review, aftershoot-alternatives, photo-mechanic-alternatives
+ - /aftershoot-vs-imagen: paragraph #18 has 4 internal article links (max 2): aftershoot-review, imagen-ai-review, aftershoot-alternatives, aftershoot-pricing
+ - /best-crm-wedding-photographers: "30-day" appears within 80 characters of "HoneyBook"
+ - /photography-crm-pic-time-integration: forbidden phrase found -> ")nth"
+ - /photography-crm-pic-time-integration: forbidden phrase found -> "~$260"
+ - /photography-crm-built-in-scheduler: "30-day" appears within 80 characters of "HoneyBook"

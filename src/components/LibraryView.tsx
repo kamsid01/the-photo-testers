@@ -2,8 +2,10 @@
 
 import React, { useState, useEffect, useCallback, Suspense } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useSearchParams } from 'next/navigation';
 import { getSiteData, ArticleSummary } from '@/lib/site-data';
+import { getArticleThumbnail, getImageDimensions } from '@/lib/image-dimensions';
 import { SERIF } from './ui';
 
 const site = getSiteData();
@@ -425,27 +427,32 @@ export function LibraryView() {
                       {a.summary}
                     </p>
                   </div>
-                  {a.img && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={a.img}
-                      alt=""
-                      width={240}
-                      height={160}
-                      loading="lazy"
-                      style={{
-                        flex: '0 0 auto',
-                        width: 'clamp(84px, 14vw, 150px)',
-                        aspectRatio: '3/2',
-                        objectFit: 'cover',
-                        objectPosition: a.imgPos || '50% 30%',
-                        borderRadius: '3px',
-                        border: '1px solid #DFE2DB',
-                        background: '#F3F2EE',
-                        display: 'block',
-                      }}
-                    />
-                  )}
+                  {(() => {
+                    const thumb = getArticleThumbnail(a.slug, a.img);
+                    if (!thumb) return null;
+                    const dims = getImageDimensions(thumb);
+                    return (
+                      <Image
+                        src={thumb}
+                        alt=""
+                        width={dims.width}
+                        height={dims.height}
+                        sizes="192px"
+                        loading="lazy"
+                        style={{
+                          flex: '0 0 auto',
+                          width: 'clamp(84px, 14vw, 150px)',
+                          aspectRatio: '3/2',
+                          objectFit: thumb.includes('pixieset') ? 'contain' : 'cover',
+                          objectPosition: thumb.includes('pixieset') ? '50% 50%' : (a.imgPos || '50% 30%'),
+                          borderRadius: '3px',
+                          border: '1px solid #DFE2DB',
+                          background: '#F3F2EE',
+                          display: 'block',
+                        }}
+                      />
+                    );
+                  })()}
                 </article>
               </li>
             ))}

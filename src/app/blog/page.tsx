@@ -1,71 +1,42 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { LibraryView } from '@/components/LibraryView';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph, itemList as itemListNode } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
+import { getSiteData } from '@/lib/site-data';
 
-export const metadata: Metadata = {
-  title: 'Photography Software Reviews, Comparisons & Guides | The Photo Testers',
+export const metadata: Metadata = buildMetadata({
+  path: '/blog',
+  title: 'All Reviews, Comparisons & Guides | The Photo Testers',
   description:
     'Every review, comparison, and buying guide we have published, with the date it was published and what its findings are based on.',
-  alternates: {
-    canonical: 'https://www.thephototesters.com/blog',
-  },
-  openGraph: {
-    title: 'Photography Software Reviews, Comparisons & Guides | The Photo Testers',
-    description:
-      'Every review, comparison, and buying guide we have published, with the date it was published and what its findings are based on.',
-    url: 'https://www.thephototesters.com/blog',
-    type: 'website',
-    images: [
-      {
-        url: '/og/default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'The Photo Testers Reviews and Guides',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Photography Software Reviews, Comparisons & Guides | The Photo Testers',
-    description:
-      'Every review, comparison, and buying guide we have published, with the date it was published and what its findings are based on.',
-    images: ['/og/default.jpg'],
-  },
-};
+});
 
 export default function BlogPage() {
-  const schemaBreadcrumbs = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.thephototesters.com' },
-      { '@type': 'ListItem', position: 2, name: 'Reviews & Guides', item: 'https://www.thephototesters.com/blog' },
+  const site = getSiteData();
+  const graph = basePageGraph({
+    path: '/blog',
+    type: 'CollectionPage',
+    name: 'All Reviews, Comparisons & Guides | The Photo Testers',
+    description:
+      'Every review, comparison, and buying guide we have published, with the date it was published and what its findings are based on.',
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Reviews & Guides', path: '/blog' },
     ],
-  };
-
-  const schemaCollection = {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'Photography Software Reviews, Comparisons & Guides | The Photo Testers',
-    description: 'Every review, comparison, and buying guide we have published, with the date it was published and what its findings are based on.',
-    url: 'https://www.thephototesters.com/blog',
-    isPartOf: {
-      '@type': 'WebSite',
-      name: 'The Photo Testers',
-      url: 'https://www.thephototesters.com',
-    },
-  };
+    extra: [
+      itemListNode(
+        '/blog',
+        'All Reviews, Comparisons & Guides',
+        site.articles.map((a) => ({ name: a.title, url: `/${a.slug}` }))
+      ),
+    ],
+  });
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumbs) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaCollection) }}
-      />
+      <JsonLd graph={graph} />
       <LibraryView />
     </>
   );

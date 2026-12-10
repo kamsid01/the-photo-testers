@@ -1,5 +1,6 @@
 import siteRaw from '@/data/site.json';
 import articlesRaw from '@/data/articles.json';
+import { autoLinkRuns } from '@/lib/internal-links';
 
 export interface Run {
   t: string;
@@ -163,18 +164,39 @@ export function runsText(rs?: Run[]): string {
 export function formatRuns(rs?: Run[]): RenderedRun[] {
   return (rs || []).map((r) => {
     const link = !!r.href;
-    const isExternal = !!(r.ext || (r.href && r.href.startsWith('http')));
+    const isGo = !!(r.href && r.href.startsWith('/go/'));
+    const isExternal = !!(r.ext || isGo || (r.href && r.href.startsWith('http')));
     const isCommercial =
+      isGo ||
       r.sponsored === true ||
       (link && /^(view|try free|try aftershoot free|try filterpixel free|get started)$/i.test(r.t.trim()));
 
     let rel: string | undefined = undefined;
-    if (isExternal) {
+    if (isGo) {
+      rel = 'sponsored nofollow noopener';
+    } else if (isExternal) {
       rel = isCommercial ? 'sponsored nofollow noopener' : 'noopener noreferrer';
     }
 
+    let text = r.t;
+    if (isGo && /^(view|visit|try free)$/i.test(text.trim())) {
+      const slug = r.href!.replace(/^\/go\//, '').split(/[/?#]/)[0];
+      const labelMap: Record<string, string> = {
+        'vsco-workspace': 'Visit VSCO Workspace',
+        honeybook: 'Try HoneyBook free',
+        dubsado: 'Visit Dubsado',
+        aftershoot: 'Try Aftershoot free',
+        imagen: 'Visit Imagen AI',
+        'pic-time': 'Visit Pic-Time',
+        pixieset: 'Visit Pixieset',
+        shootproof: 'Visit ShootProof',
+        'studio-ninja': 'Visit Studio Ninja',
+      };
+      text = labelMap[slug] || `Visit ${slug}`;
+    }
+
     return {
-      t: r.t,
+      t: text,
       href: r.href,
       target: isExternal ? '_blank' : undefined,
       rel,
@@ -207,6 +229,12 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 export function formatDateLabel(d: string): string {
   const [y, m, dd] = d.split('-').map(Number);
   return `${MONTHS[m - 1]} ${dd}, ${y}`;
+}
+export function formatCheckedDate(d?: string): string | undefined {
+  if (!d) return undefined;
+  const m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return d;
+  return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}`;
 }
 
 let cachedSite: SiteData | null = null;
@@ -242,7 +270,8 @@ export function getSiteData(): SiteData {
   }));
   const catBy = Object.fromEntries(cats.map((c) => [c.slug, c]));
 
-  const arts: ArticleSummary[] = (siteRaw.articles as unknown as ArticleSummary[])
+  const arts: ArticleSummary[] = (siteRaw.articles as unknown as Array<ArticleSummary & { draft?: boolean }>)
+    .filter((a) => !a.draft)
     .map((a) => {
       const c = contentMap[a.slug] || { title: a.short, blocks: [] };
       const wc = countWords(c.blocks);
@@ -265,6 +294,7 @@ export function getSiteData(): SiteData {
         dateLabel: formatDateLabel(a.date),
         updated: a.updated,
         updatedDateLabel: a.updated ? formatDateLabel(a.updated) : undefined,
+        checked: formatCheckedDate(a.checked),
         readMins,
         words: wc,
         readLabel: `${readMins} min read`,
@@ -297,6 +327,10 @@ export function getSiteData(): SiteData {
     bySlug,
   };
   return cachedSite;
+}
+
+export function getPublishedArticles(): ArticleSummary[] {
+  return getSiteData().articles;
 }
 
 export function getRawArticlesMap() {
@@ -358,7 +392,9 @@ export function buildArticlePageData(slug: string) {
 
   const faq: { q: string; runs: RenderedRun[] }[] = [];
   let disclaimerNote: { runs: RenderedRun[] } | null = null;
-  const fi = blocks.findIndex((b) => b.type === 'h2' && /^FAQ/i.test(b.text || ''));
+  const fi = blocks.findIndex(
+    (b) => b.type === 'h2' && /^(FAQ|Frequently asked questions)/i.test(b.text || '')
+  );
   if (fi > -1) {
     const postFaqBlocks: RawBlock[] = [];
     const faqBlocks = blocks.slice(fi + 1);
@@ -402,9 +438,16 @@ export function buildArticlePageData(slug: string) {
   let heroUsed = false;
   const out: any[] = [];
   const toc: { id: string; label: string }[] = [];
+  const usedAutoLinks = new Set<string>();
+  const currentPath = `/${a.slug}`;
+  let lastHeading = '';
+  let tableIdx = 0;
+  const checkedIso = a.updated || a.date || '2026-12-09';
+  const checkedFmt = a.checked || formatCheckedDate(checkedIso) || '9 Dec 2026';
 
   blocks.forEach((b) => {
     if (b.type === 'h2') {
+      if (b.text) lastHeading = b.text;
       if (b.productId && b.text) {
         const m = b.text.match(/^(\d+)\.\s+(.+?)(?:\s[-–]\s|:\s)(.+)$/);
         const best = m ? m[3].trim() : '';
@@ -436,19 +479,25 @@ export function buildArticlePageData(slug: string) {
       if (b.runs[0] && b.runs[0].b && /^Pricing:/.test(b.runs[0].t)) {
         out.push({ isPricing: true, runs: formatRuns(b.runs) });
       } else {
-        out.push({ isP: true, runs: formatRuns(b.runs) });
+        out.push({ isP: true, runs: formatRuns(autoLinkRuns(b.runs, currentPath, usedAutoLinks, 10) as Run[]) });
       }
     } else if ((b.type === 'ul' || b.type === 'ol') && b.items) {
       out.push({
         isUl: b.type === 'ul',
         isOl: b.type === 'ol',
-        items: b.items.map((it) => ({ runs: formatRuns(it) })),
+        items: b.items.map((it) => ({
+          runs: formatRuns(autoLinkRuns(it, currentPath, usedAutoLinks, 10) as Run[]),
+        })),
       });
     } else if (b.type === 'table' && b.head && b.rows) {
+      tableIdx += 1;
       const cols = b.head.length || (b.rows[0] || []).length;
+      const explicitCap = (b as { caption?: string }).caption;
+      const headingPart = lastHeading ? `${lastHeading} — ` : '';
+      const autoCap = `${headingPart}${a.short} (table ${tableIdx}, checked ${checkedFmt})`;
       out.push({
         isTable: true,
-        label: 'Comparison table',
+        label: explicitCap || autoCap,
         minW: `${Math.max(520, cols * 140)}px`,
         cols,
         head: b.head.map((h) => ({ text: runsText(h).trim() || ' ' })),

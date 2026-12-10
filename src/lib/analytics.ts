@@ -10,7 +10,8 @@ export type TrackEventName =
   | 'pricing_estimate_used'
   | 'comparison_estimate_used'
   | 'share_link_copied'
-  | 'widget_referral';
+  | 'widget_referral'
+  | 'outbound_click';
 
 export interface TrackPayload {
   event: TrackEventName;
@@ -25,6 +26,7 @@ const ALLOWED_EVENTS = new Set<TrackEventName>([
   'comparison_estimate_used',
   'share_link_copied',
   'widget_referral',
+  'outbound_click',
 ]);
 
 // In-memory guard against React StrictMode / rapid re-render double firing

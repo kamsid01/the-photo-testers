@@ -2,6 +2,30 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { RenderedRun } from '@/lib/site-data';
+import { getImageDimensions } from '@/lib/image-dimensions';
+import { ScrollableTable } from './ScrollableTable';
+import { vendors } from '@/data/vendors';
+import { VendorLink } from '@/components/VendorLink';
+
+function resolveVendorId(href?: string): string | null {
+  if (!href) return null;
+  const lower = href.toLowerCase();
+  if (lower.startsWith('/go/')) {
+    const seg = lower.slice(4).split(/[?#]/)[0];
+    return vendors[seg] ? seg : null;
+  }
+  try {
+    const hHost = new URL(href).hostname.replace(/^www\./, '');
+    if (hHost === 'tave.com' || hHost.endsWith('.tave.com')) return 'vsco-workspace';
+    for (const v of Object.values(vendors)) {
+      const vHost = new URL(v.url).hostname.replace(/^www\./, '');
+      if (hHost === vHost || hHost.endsWith(`.${vHost}`)) {
+        return v.id;
+      }
+    }
+  } catch {}
+  return null;
+}
 
 export function InlineRuns({ runs }: { runs: RenderedRun[] }) {
   if (!runs || !runs.length) return null;
@@ -11,7 +35,21 @@ export function InlineRuns({ runs }: { runs: RenderedRun[] }) {
         if (r.isLink && r.href) {
           const isExternal = r.target === '_blank' || r.href.startsWith('http');
           if (isExternal) {
-            const computedRel = r.rel || (r.isSponsored ? 'sponsored nofollow noopener' : 'noopener noreferrer');
+            const vendorId = resolveVendorId(r.href);
+            const isCommercial = Boolean(r.isSponsored) || r.t.trim().toLowerCase() === 'view';
+            if (vendorId && isCommercial) {
+              const v = vendors[vendorId];
+              let label = r.t.trim();
+              if (label.toLowerCase() === 'view') label = `Visit ${v.name}`;
+              else if (label.toLowerCase() === 'try free') label = `Try ${v.name} free`;
+              else if (/^(view|try|visit)\s+imagen$/i.test(label)) label = label.replace(/imagen$/i, 'Imagen AI');
+              return (
+                <VendorLink key={i} vendor={vendorId} variant="inline" position="table" showCaption={false}>
+                  {label}
+                </VendorLink>
+              );
+            }
+            const computedRel = r.isSponsored ? 'sponsored nofollow noopener' : 'noopener noreferrer';
             return (
               <a
                 key={i}
@@ -174,16 +212,12 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
         if (b.isTable) {
           return (
             <figure key={idx} className="my-4 font-sans">
-              <div
-                role="region"
-                aria-label={b.label}
-                tabIndex={0}
-                className="overflow-x-auto max-w-full border border-[#DFE2DB] bg-white rounded"
-              >
+              <ScrollableTable>
                 <table
                   style={{ minWidth: b.minW }}
                   className="w-full border-collapse text-[15px] leading-[1.45]"
                 >
+                  {b.label && <caption className="sr-only">{b.label}</caption>}
                   <thead>
                     <tr>
                       {b.head.map((h: { text: string }, hi: number) => (
@@ -213,30 +247,32 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
                     ))}
                   </tbody>
                 </table>
-              </div>
-              <figcaption className="mt-1.5 text-[13px] text-[#60645F]">
-                Scroll the table sideways to see every column.
-              </figcaption>
+              </ScrollableTable>
             </figure>
           );
         }
 
         if (b.isImg) {
+          if (b.src.startsWith('/assets/thumbs/')) return null;
+          const imgDims = getImageDimensions(b.src);
           return (
             <figure key={idx} className="my-5">
               <div
                 style={{ aspectRatio: b.ratio }}
                 className="border border-[#DFE2DB] rounded overflow-hidden bg-[#F3F2EE] relative w-full"
               >
-                <img
+                <Image
                   src={b.src}
-                  alt={b.alt}
+                  alt={b.alt || b.cap || 'Software interface screenshot'}
+                  width={imgDims.width}
+                  height={imgDims.height}
+                  sizes="(max-width: 768px) 100vw, 440px"
                   loading="lazy"
                   style={{
                     width: '100%',
                     height: '100%',
-                    objectFit: 'cover',
-                    objectPosition: b.pos,
+                    objectFit: 'contain',
+                    objectPosition: '50% 50%',
                   }}
                 />
               </div>
@@ -290,6 +326,27 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
         }
 
         if (b.isCta) {
+          const vendorId = resolveVendorId(b.href);
+          if (vendorId) {
+            const to = /try|free|trial/i.test(b.text || '')
+              ? 'trial'
+              : /pricing|price/i.test(b.text || '')
+              ? 'pricing'
+              : undefined;
+            const v = vendors[vendorId];
+            let label = (b.text || '').trim();
+            if (label.toLowerCase() === 'view') label = `Visit ${v.name}`;
+            else if (label.toLowerCase() === 'try free') label = `Try ${v.name} free`;
+            else if (/^(view|try|visit)\s+imagen$/i.test(label)) label = label.replace(/imagen$/i, 'Imagen AI');
+            else if (/^view\s+/i.test(label)) label = label.replace(/^view\s+/i, 'Visit ');
+            return (
+              <div key={idx} className="my-4 font-sans">
+                <VendorLink vendor={vendorId} to={to} position="body">
+                  {label} ↗
+                </VendorLink>
+              </div>
+            );
+          }
           return (
             <p
               key={idx}
@@ -298,7 +355,7 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
               <a
                 href={b.href}
                 target={b.target}
-                rel={b.rel || 'sponsored nofollow noopener'}
+                rel="noopener noreferrer"
                 className="inline-flex items-center whitespace-nowrap h-11 px-4 border border-[#20221F] rounded text-[#20221F] no-underline font-semibold text-[15px] bg-white hover:bg-[#20221F] hover:text-white transition-colors"
               >
                 <span>{b.text}</span>
@@ -307,9 +364,7 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
                 </span>
               </a>
               {b.ext && (
-                <span className="text-[13px] text-[#60645F]">
-                  Vendor site. May be an affiliate link.
-                </span>
+                <span className="text-[13px] text-[#60645F]">Vendor site</span>
               )}
             </p>
           );

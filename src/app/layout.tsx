@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { SiteChrome } from "@/components/SiteChrome";
+import { Footer } from "@/components/Footer";
 import { PageViewTracker } from "@/components/PageViewTracker";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.thephototesters.com'),
-  title: "Photography Software Reviews & Comparisons | The Photo Testers",
-  description: "Independent reviews of photography CRMs, client galleries, AI culling tools, schedulers, portfolio platforms and more.",
+  title: 'Photography Software Reviews & Guides | The Photo Testers',
+  description:
+    'Independent reviews of photography CRMs, client galleries, AI culling tools, schedulers, portfolio platforms and more.',
+  alternates: {
+    types: {
+      'application/rss+xml': '/feed.xml',
+    },
+  },
   openGraph: {
-    title: "Photography Software Reviews & Comparisons | The Photo Testers",
-    description: "Independent reviews of photography CRMs, client galleries, AI culling tools, schedulers, portfolio platforms and more.",
+    title: 'Photography Software Reviews & Guides | The Photo Testers',
+    description:
+      'Independent reviews of photography CRMs, client galleries, AI culling tools, schedulers, portfolio platforms and more.',
     url: '/',
     siteName: 'The Photo Testers',
     type: 'website',
@@ -18,16 +26,17 @@ export const metadata: Metadata = {
         url: '/og/default.jpg',
         width: 1200,
         height: 630,
-        alt: 'The Photo Testers'
-      }
+        alt: 'The Photo Testers',
+      },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Photography Software Reviews & Comparisons | The Photo Testers",
-    description: "Independent reviews of photography CRMs, client galleries, AI culling tools, schedulers, portfolio platforms and more.",
+    title: 'Photography Software Reviews & Guides | The Photo Testers',
+    description:
+      'Independent reviews of photography CRMs, client galleries, AI culling tools, schedulers, portfolio platforms and more.',
     images: ['/og/default.jpg'],
-  }
+  },
 };
 
 export default function RootLayout({
@@ -51,7 +60,7 @@ export default function RootLayout({
         }}
       >
         <PageViewTracker />
-        <SiteChrome>{children}</SiteChrome>
+        <SiteChrome footer={<Footer />}>{children}</SiteChrome>
       </body>
     </html>
   );

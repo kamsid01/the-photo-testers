@@ -1,0 +1,83 @@
+Checked 50 sitemap URLs (33 published articles, 0 drafts).
+VALIDATION FAILED (169 issues):
+ - /: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /about: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /how-we-review: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /affiliate-disclosure: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /privacy: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /terms: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /cookies: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /legal: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /contact: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /blog: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /tools: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /tools/pricing-calculator: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /tools/culling-tool-finder: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /tools/gallery-cost-calculator: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /category/client-crms: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /category/gallery-delivery: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /category/ai-culling-editing: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /pixieset-review: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /pixieset-review: review page missing /go/ vendor link inside verdict box
+ - /pixieset-review: published article body word count 279 < 800
+ - /filterpixel-review: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /filterpixel-review: forbidden phrase found -> "Culling Pro"
+ - /filterpixel-review: forbidden phrase found -> "$179.88"
+ - /filterpixel-review: review page missing /go/ vendor link inside verdict box
+ - /filterpixel-review: published article body word count 243 < 800
+ - /imagen-ai-alternatives: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /imagen-ai-alternatives: forbidden phrase found -> "Culling Pro"
+ - /imagen-ai-alternatives: buying guide/alternatives missing ItemList JSON-LD node
+ - /imagen-ai-alternatives: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /imagen-ai-alternatives: published article body word count 240 < 800
+ - /narrative-select-vs-photo-mechanic: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /narrative-select-vs-photo-mechanic: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /narrative-select-vs-photo-mechanic: published article body word count 176 < 800
+ - /narrative-select-review: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /narrative-select-review: review page missing /go/ vendor link inside verdict box
+ - /narrative-select-review: published article body word count 250 < 800
+ - /shootproof-alternatives: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /shootproof-alternatives: buying guide/alternatives missing ItemList JSON-LD node
+ - /shootproof-alternatives: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /shootproof-alternatives: published article body word count 242 < 800
+ - /online-proofing-software-photographers: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /online-proofing-software-photographers: buying guide/alternatives missing ItemList JSON-LD node
+ - /online-proofing-software-photographers: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /online-proofing-software-photographers: published article body word count 257 < 800
+ - /photo-mechanic-alternatives: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /photo-mechanic-alternatives: forbidden phrase found -> "$179.88"
+ - /photo-mechanic-alternatives: buying guide/alternatives missing ItemList JSON-LD node
+ - /photo-mechanic-alternatives: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /photo-mechanic-alternatives: published article body word count 244 < 800
+ - /narrative-select-vs-aftershoot: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /narrative-select-vs-aftershoot: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /narrative-select-vs-aftershoot: published article body word count 231 < 800
+ - /best-crm-for-photographers: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /best-crm-for-photographers: buying guide/alternatives missing ItemList JSON-LD node
+ - /best-crm-for-photographers: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /best-crm-for-photographers: published article body word count 295 < 800
+ - /aftershoot-pricing: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /aftershoot-pricing: buying guide/alternatives missing ItemList JSON-LD node
+ - /aftershoot-pricing: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /aftershoot-pricing: published article body word count 300 < 800
+ - /photon-by-aftershoot-review: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /photon-by-aftershoot-review: forbidden phrase found -> "$0/month billed annually"
+ - /photon-by-aftershoot-review: review page missing /go/ vendor link inside verdict box
+ - /photon-by-aftershoot-review: published article body word count 362 < 800
+ - /lightroom-vs-lightroom-classic: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /lightroom-vs-lightroom-classic: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /aftershoot-vs-evoto: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /aftershoot-vs-evoto: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /narrative-select-alternatives: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /narrative-select-alternatives: forbidden phrase found -> "All processing runs 100% locally on your computer without cloud uploads"
+ - /narrative-select-alternatives: forbidden phrase found -> "Subject Mask, Denoise"
+ - /narrative-select-alternatives: buying guide/alternatives missing ItemList JSON-LD node
+ - /narrative-select-alternatives: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /fylm-ai-alternatives: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /fylm-ai-alternatives: buying guide/alternatives missing ItemList JSON-LD node
+ - /fylm-ai-alternatives: Article JSON-LD missing mentions/about SoftwareApplication node
+ - /the-admin-work-thats-quietly-costing-you-bookings: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /the-admin-work-thats-quietly-costing-you-bookings: forbidden phrase found -> "over at The Photo Testers"
+ - /how-ai-culling-changed-wedding-post-production: missing RSS <link rel="alternate" type="application/rss+xml">
+ - /how-ai-culling-changed-wedding-post-production: forbidden phrase found -> "over at The Photo Testers"
+ ... and 89 more issues.

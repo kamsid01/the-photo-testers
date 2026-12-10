@@ -1,9 +1,9 @@
 import { MetadataRoute } from 'next';
-import { getSiteData } from '@/lib/site-data';
+import { getPublishedArticles } from '@/lib/site-data';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.thephototesters.com';
-  const site = getSiteData();
+  const publishedArticles = getPublishedArticles();
 
   // Real modification dates for static pages and category hubs
   const staticPageDates: Record<string, string> = {
@@ -33,8 +33,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: route === '' ? 1.0 : 0.8,
   }));
 
-  // Article pages from unified site-data
-  const articlePages = site.articles.map((a) => {
+  // Article pages from unified getPublishedArticles() helper (excludes draft: true)
+  const articlePages = publishedArticles.map((a) => {
     const rawDate = a.updated || a.date;
     const parsedDate = rawDate ? new Date(rawDate) : new Date();
     const lastModified = isNaN(parsedDate.getTime()) ? new Date() : parsedDate;

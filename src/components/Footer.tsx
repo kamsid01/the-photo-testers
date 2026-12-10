@@ -107,6 +107,33 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li style={{ marginTop: '6px', paddingTop: '8px', borderTop: '1px solid #DFE2DB' }}>
+                <Link
+                  href="/best-crm-wedding-photographers"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '14.5px' }}
+                >
+                  Best Wedding CRM Guide
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/best-client-gallery-software"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '14.5px' }}
+                >
+                  Best Client Gallery Guide
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/best-ai-culling-editing-software"
+                  className="pt-hover-blue pt-hover-light-underline"
+                  style={{ color: '#20221F', textDecoration: 'none', fontSize: '14.5px' }}
+                >
+                  Best AI Culling &amp; Editing Guide
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -1,13 +1,19 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { getSiteData } from '@/lib/site-data';
+import { getArticleThumbnail, getImageDimensions } from '@/lib/image-dimensions';
 import {
   calculateGalleryVolume,
   getStandardGalleryPlans,
   GALLERY_DEFAULT_PHOTOS,
   GALLERY_DEFAULT_SHOOTS,
 } from '@/lib/gallery-plans';
+import dynamic from 'next/dynamic';
 import { SERIF, h2Serif, lede, sectionHead, linkStrong } from '../ui';
-import { NewsletterForm } from '../NewsletterForm';
+
+const NewsletterForm = dynamic(() =>
+  import('../NewsletterForm').then((m) => m.NewsletterForm)
+);
 
 const CMP_META: Record<string, { decision: string; pos: string[] }> = {
   'aftershoot-vs-imagen': {
@@ -63,19 +69,19 @@ export function HomeCompare() {
             <li key={c.slug} style={{ minWidth: 0, display: 'flex', flexDirection: 'column' }}>
               <Link href={c.href} tabIndex={-1} aria-hidden="true" style={{ display: 'grid', gridTemplateColumns: c.cols, gap: '3px', marginBottom: '20px' }}>
                 {c.shots.map((s, idx) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
+                  <Image
                     key={idx}
                     src={s.src}
                     alt=""
-                    width={400}
-                    height={300}
+                    width={getImageDimensions(s.src).width}
+                    height={getImageDimensions(s.src).height}
+                    sizes="(max-width: 768px) 50vw, 220px"
                     loading="lazy"
                     style={{
                       width: '100%',
                       aspectRatio: s.ratio,
-                      objectFit: 'cover',
-                      objectPosition: s.pos,
+                      objectFit: s.src.includes('pixieset') ? 'contain' : 'cover',
+                      objectPosition: s.src.includes('pixieset') ? '50% 50%' : s.pos,
                       background: '#2E302C',
                       borderRadius: '2px',
                       display: 'block',
@@ -257,14 +263,17 @@ export function HomeLatest() {
               Reviews, comparisons &amp; guides
             </h3>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-              {latest.map((a) => (
+              {latest.map((a) => {
+                const thumb = getArticleThumbnail(a.slug, a.img);
+                const thumbDims = getImageDimensions(thumb);
+                return (
                 <li key={a.slug} style={{ borderBottom: '1px solid #DFE2DB' }}>
                   <Link
                     href={a.href}
                     className="pt-hover-blue"
                     style={{
                       display: 'grid',
-                      gridTemplateColumns: a.img ? '96px 1fr' : '1fr',
+                      gridTemplateColumns: thumb ? '96px 1fr' : '1fr',
                       gap: '16px',
                       alignItems: 'center',
                       padding: '14px 0',
@@ -272,7 +281,7 @@ export function HomeLatest() {
                       color: '#20221F',
                     }}
                   >
-                    {a.img && (
+                    {thumb && (
                       <span
                         style={{
                           display: 'block',
@@ -284,18 +293,18 @@ export function HomeLatest() {
                           background: '#F3F2EE',
                         }}
                       >
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
-                          src={a.img}
+                        <Image
+                          src={thumb}
                           alt=""
-                          width={192}
-                          height={128}
+                          width={thumbDims.width}
+                          height={thumbDims.height}
+                          sizes="192px"
                           loading="lazy"
                           style={{
                             width: '100%',
                             height: '100%',
-                            objectFit: 'cover',
-                            objectPosition: a.imgPos || '50% 30%',
+                            objectFit: thumb.includes('pixieset') ? 'contain' : 'cover',
+                            objectPosition: thumb.includes('pixieset') ? '50% 50%' : (a.imgPos || '50% 30%'),
                             display: 'block',
                           }}
                         />
@@ -308,7 +317,8 @@ export function HomeLatest() {
                     </span>
                   </Link>
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </div>
         </div>

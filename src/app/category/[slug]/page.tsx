@@ -2,7 +2,12 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getSiteData } from '@/lib/site-data';
+import { getImageDimensions } from '@/lib/image-dimensions';
+import { buildMetadata } from '@/lib/metadata';
+import { basePageGraph, itemList as itemListNode } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { SERIF } from '@/components/ui';
 
@@ -18,40 +23,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = site.catBy[slug];
   if (!c) return {};
 
-  const url = `https://www.thephototesters.com/category/${slug}`;
   const title = c.metaTitle || `${c.name} — Reviews, Comparisons & Guides | The Photo Testers`;
-  const description = c.metaDescription || c.desc || c.liveDesc;
+  const description = c.metaDescription || c.desc || c.liveDesc || `${c.name} software reviews and comparisons.`;
 
-  const isDeveloping = !c.published;
-
-  return {
+  return buildMetadata({
+    path: `/category/${slug}`,
     title,
     description,
-    robots: isDeveloping ? { index: false, follow: true } : { index: true, follow: true },
-    alternates: {
-      canonical: url,
-    },
-    openGraph: {
-      title,
-      description,
-      url,
-      type: 'website',
-      images: [
-        {
-          url: '/og/default.jpg',
-          width: 1200,
-          height: 630,
-          alt: c.name,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title,
-      description,
-      images: ['/og/default.jpg'],
-    },
-  };
+    index: c.published,
+  });
 }
 
 export async function generateStaticParams() {
@@ -130,28 +110,27 @@ export default async function CategoryPage({ params }: Props) {
   const relatedCats = (c.related || []).map((s) => site.catBy[s]).filter(Boolean);
   const elsewhere = (c.elsewhere || []).map((s) => site.bySlug[s]).filter(Boolean);
 
-  const schemaBreadcrumbs = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.thephototesters.com' },
-      { '@type': 'ListItem', position: 2, name: 'Reviews & Guides', item: 'https://www.thephototesters.com/blog' },
-      { '@type': 'ListItem', position: 3, name: c.name, item: `https://www.thephototesters.com/category/${slug}` },
-    ],
-  };
-
-  const schemaCollection = {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: `${c.name} — Reviews, Comparisons & Guides | The Photo Testers`,
+  const graph = basePageGraph({
+    path: `/category/${slug}`,
+    type: 'CollectionPage',
+    name: c.metaTitle || `${c.name} — Reviews, Comparisons & Guides | The Photo Testers`,
     description: lede,
-    url: `https://www.thephototesters.com/category/${slug}`,
-    isPartOf: {
-      '@type': 'WebSite',
-      name: 'The Photo Testers',
-      url: 'https://www.thephototesters.com',
-    },
-  };
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Reviews & Guides', path: '/blog' },
+      { name: c.name, path: `/category/${slug}` },
+    ],
+    extra:
+      c.articles.length > 0
+        ? [
+            itemListNode(
+              `/category/${slug}`,
+              `${c.name} Articles`,
+              c.articles.map((a) => ({ name: a.title, url: `/${a.slug}` }))
+            ),
+          ]
+        : [],
+  });
 
   return (
     <div
@@ -161,14 +140,7 @@ export default async function CategoryPage({ params }: Props) {
         padding: '24px clamp(16px,4vw,40px) clamp(56px,7vw,96px)',
       }}
     >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumbs) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaCollection) }}
-      />
+      <JsonLd graph={graph} />
       <Breadcrumb
         items={[
           { label: 'Home', href: '/' },
@@ -206,6 +178,28 @@ export default async function CategoryPage({ params }: Props) {
             {c.title}
           </h1>
           <p style={{ margin: 0, fontSize: '18px', lineHeight: 1.55, color: '#4A4E49' }}>{lede}</p>
+          {c.published && (
+            <p style={{ margin: '12px 0 0', fontSize: '16px', lineHeight: 1.5, color: '#20221F' }}>
+              Start with our{' '}
+              <Link
+                href={
+                  c.slug === 'client-crms'
+                    ? '/best-crm-wedding-photographers'
+                    : c.slug === 'gallery-delivery'
+                    ? '/best-client-gallery-software'
+                    : '/best-ai-culling-editing-software'
+                }
+                style={{ color: '#3159D7', fontWeight: 600, textDecoration: 'underline' }}
+              >
+                {c.slug === 'client-crms'
+                  ? 'best CRM for wedding photographers'
+                  : c.slug === 'gallery-delivery'
+                  ? 'best client gallery software'
+                  : 'best AI culling and editing software'}
+              </Link>{' '}
+              buying guide.
+            </p>
+          )}
         </div>
       </header>
 
@@ -326,17 +320,18 @@ export default async function CategoryPage({ params }: Props) {
                 aria-hidden="true"
                 style={{ flex: '1 1 300px', maxWidth: '560px', display: 'block' }}
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={start.img || ''}
+                <Image
+                  src={start.img || '/og/default.jpg'}
                   alt=""
-                  width={1120}
-                  height={700}
+                  width={getImageDimensions(start.img).width}
+                  height={getImageDimensions(start.img).height}
+                  sizes="(max-width: 768px) 100vw, 440px"
+                  loading="lazy"
                   style={{
                     width: '100%',
                     aspectRatio: '16/10',
-                    objectFit: 'cover',
-                    objectPosition: start.imgPos || '0 0',
+                    objectFit: (start.img || '').includes('pixieset') ? 'contain' : 'cover',
+                    objectPosition: (start.img || '').includes('pixieset') ? '50% 50%' : (start.imgPos || '0 0'),
                     borderRadius: '3px',
                     border: '1px solid #DFE2DB',
                     background: '#F3F2EE',
@@ -567,25 +562,42 @@ export default async function CategoryPage({ params }: Props) {
                   >
                     Related categories
                   </h2>
-                  {relatedCats.map((r) => (
-                    <Link
-                      key={r.slug}
-                      href={r.href}
-                      className="pt-hover-blue"
-                      style={{
-                        display: 'block',
-                        padding: '12px 0',
-                        borderBottom: '1px solid #DFE2DB',
-                        textDecoration: 'none',
-                        color: '#20221F',
-                      }}
-                    >
-                      <span style={{ display: 'block', fontWeight: 600 }}>{r.name}</span>
-                      <span style={{ display: 'block', fontSize: '14px', color: r.statusColor }}>
-                        {r.statusLabel}
-                      </span>
-                    </Link>
-                  ))}
+                  {relatedCats.map((r) =>
+                    r.published ? (
+                      <Link
+                        key={r.slug}
+                        href={r.href}
+                        className="pt-hover-blue"
+                        style={{
+                          display: 'block',
+                          padding: '12px 0',
+                          borderBottom: '1px solid #DFE2DB',
+                          textDecoration: 'none',
+                          color: '#20221F',
+                        }}
+                      >
+                        <span style={{ display: 'block', fontWeight: 600 }}>{r.name}</span>
+                        <span style={{ display: 'block', fontSize: '14px', color: r.statusColor }}>
+                          {r.statusLabel}
+                        </span>
+                      </Link>
+                    ) : (
+                      <div
+                        key={r.slug}
+                        style={{
+                          display: 'block',
+                          padding: '12px 0',
+                          borderBottom: '1px solid #DFE2DB',
+                          color: '#20221F',
+                        }}
+                      >
+                        <span style={{ display: 'block', fontWeight: 600 }}>{r.name}</span>
+                        <span style={{ display: 'block', fontSize: '14px', color: '#60645F' }}>
+                          In development
+                        </span>
+                      </div>
+                    )
+                  )}
                 </div>
               )}
             </aside>

@@ -1,7 +1,20 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { buildArticlePageData, getSiteData, RenderedRun } from '@/lib/site-data';
+import { buildMetadata } from '@/lib/metadata';
+import { getImageDimensions } from '@/lib/image-dimensions';
+import {
+  article as articleNode,
+  basePageGraph,
+  faqPage as faqPageNode,
+  itemList as itemListNode,
+  softwareApplication as softwareAppNode,
+} from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
+import { AtAGlance } from '@/components/VendorFacts';
+import { VendorLink } from '@/components/VendorLink';
 import { ArticleDesktopToc, ArticleMobileToc } from '@/components/article/ArticleToc';
 import { ArticleBlocks, InlineRuns } from '@/components/article/ArticleBody';
 import { Breadcrumb } from '@/components/Breadcrumb';
@@ -22,36 +35,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {};
   }
 
-  const canonicalUrl = `https://www.thephototesters.com/${slug}`;
   const metaDesc = a.metaDescription || a.summary;
 
-  return {
+  return buildMetadata({
+    path: `/${slug}`,
     title: a.metaTitle || a.title,
     description: metaDesc,
-    alternates: {
-      canonical: canonicalUrl,
+    article: {
+      published: a.date || '2026-07-01',
+      modified: a.updated || a.date || '2026-12-09',
+      section: a.catName || 'Photography Software',
     },
-    openGraph: {
-      title: a.metaTitle || a.title,
-      description: metaDesc,
-      type: 'article',
-      url: canonicalUrl,
-      images: [
-        {
-          url: a.img ? (a.img.startsWith('/') ? a.img : `/${a.img}`) : `/og/default.jpg`,
-          width: 1200,
-          height: 630,
-          alt: a.title,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: a.title,
-      description: metaDesc,
-      images: [a.img ? (a.img.startsWith('/') ? a.img : `/${a.img}`) : `/og/default.jpg`],
-    },
-  };
+    useGeneratedOgImage: true,
+  });
 }
 
 export async function generateStaticParams() {
@@ -119,91 +115,137 @@ export default async function PostPage({ params }: Props) {
 
   const showSidebar = !editorial && toc.length > 2;
 
-  // Schemas
-  const articleJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': editorial ? 'Article' : 'TechArticle',
-    headline: a.title,
-    description: a.summary,
-    image: a.img ? `https://www.thephototesters.com${a.img.startsWith('/') ? a.img : '/' + a.img}` : 'https://www.thephototesters.com/og/default.jpg',
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': `https://www.thephototesters.com/${a.slug}`,
-    },
-    author: {
-      '@type': 'Organization',
-      name: 'The Photo Testers team',
-      url: 'https://www.thephototesters.com/about',
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'The Photo Testers',
-      url: 'https://www.thephototesters.com/',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.thephototesters.com/logo.svg',
-      },
-    },
-    datePublished: a.date,
-    dateModified: a.updated || a.date,
-  };
-
-  const breadcrumbJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Home',
-        item: 'https://www.thephototesters.com/',
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: a.catName,
-        item: `https://www.thephototesters.com${a.catHref}`,
-      },
-      {
-        '@type': 'ListItem',
-        position: 3,
-        name: a.title,
-        item: `https://www.thephototesters.com/${a.slug}`,
-      },
-    ],
-  };
-
-  const faqJsonLd = hasFaq
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: faq.map((item) => ({
-          '@type': 'Question',
-          name: item.q,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: item.runs.map((r) => r.t).join(''),
-          },
-        })),
+  // Compute approximate wordCount from rendered article blocks + FAQ
+  const blockTextParts: string[] = [a.title, standfirst || ''];
+  for (const b of blocks) {
+    if (b.text) blockTextParts.push(b.text);
+    if (b.runs) blockTextParts.push(b.runs.map((r: RenderedRun) => r.t).join(''));
+    if (b.items) {
+      for (const it of b.items) {
+        if (it.runs) blockTextParts.push(it.runs.map((r: RenderedRun) => r.t).join(''));
       }
-    : null;
+    }
+  }
+  if (hasFaq) {
+    for (const item of faq) {
+      blockTextParts.push(item.q, item.runs.map((r) => r.t).join(''));
+    }
+  }
+  const wordCount = blockTextParts
+    .join(' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
+  // About / Mentions software nodes derived directly from the Phase 3 vendor registry
+  const { vendors } = await import('@/data/vendors');
+  const REVIEW_VENDOR_MAP: Record<string, string> = {
+    'aftershoot-review': 'aftershoot',
+    'imagen-ai-review': 'imagen',
+    'photon-by-aftershoot-review': 'photon',
+    'narrative-select-review': 'narrative-select',
+    'filterpixel-review': 'filterpixel',
+    'pixieset-review': 'pixieset',
+  };
+  const reviewVendorId = REVIEW_VENDOR_MAP[a.slug];
+  const reviewVendor = reviewVendorId ? vendors[reviewVendorId] : undefined;
+  const aboutNode = reviewVendor
+    ? softwareAppNode({
+        name: reviewVendor.name,
+        url: reviewVendor.url,
+        applicationCategory: reviewVendor.applicationCategory ?? 'MultimediaApplication',
+        operatingSystem: (reviewVendor.platforms ?? ['macOS', 'Windows']).join(', '),
+        price:
+          reviewVendor.plans[0]?.confirmed
+            ? (reviewVendor.plans[0]?.annualPerMonth ?? reviewVendor.plans[0]?.monthly)
+            : undefined,
+        priceCurrency: reviewVendor.plans[0]?.currency ?? 'USD',
+      })
+    : undefined;
+
+  // D5: Build mentions (SoftwareApplication[]) from registry for all products discussed in the article
+  const fullPlainText = blockTextParts.join(' ').toLowerCase();
+  const mentionedVendors = !editorial
+    ? Object.values(vendors).filter((v) => {
+        if (v.id === reviewVendorId) return false;
+        const nameMatch = fullPlainText.includes(v.name.toLowerCase());
+        const altMatch = v.id === 'vsco-workspace' && fullPlainText.includes('táve');
+        return nameMatch || altMatch;
+      })
+    : [];
+  const mentionNodes = mentionedVendors.map((v) =>
+    softwareAppNode({
+      name: v.name,
+      url: v.url,
+      applicationCategory: v.applicationCategory ?? 'MultimediaApplication',
+      operatingSystem: (v.platforms ?? ['macOS', 'Windows']).join(', '),
+      price:
+        v.plans[0]?.confirmed
+          ? (v.plans[0]?.annualPerMonth ?? v.plans[0]?.monthly ?? v.plans[0]?.perpetual)
+          : undefined,
+      priceCurrency: v.plans[0]?.currency ?? 'USD',
+    })
+  );
+
+  // D5: ItemList for buying guides and alternatives (from isProduct blocks, falling back to shortlist or numbered toc)
+  const productBlocks = blocks.filter((b) => b.isProduct && b.name && b.id);
+  const numberedItems =
+    a.type === 'guide' || a.type === 'alternatives'
+      ? productBlocks.length > 0
+        ? productBlocks.map((b) => ({
+            name: b.name,
+            url: `/${a.slug}#${b.id}`,
+          }))
+        : shortlist && shortlist.length > 0
+        ? shortlist.map((s) => ({
+            name: s.tool,
+            url: s.href ? `/${a.slug}${s.href}` : `/${a.slug}`,
+          }))
+        : mentionedVendors.map((v) => ({
+            name: v.name,
+            url: `/${a.slug}`,
+          }))
+      : [];
+
+  const graph = basePageGraph({
+    path: `/${a.slug}`,
+    name: a.metaTitle || a.title,
+    description: a.metaDescription || a.summary,
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: a.catName, path: a.catHref },
+      { name: a.title, path: `/${a.slug}` },
+    ],
+    extra: [
+      articleNode({
+        path: `/${a.slug}`,
+        headline: a.title,
+        description: a.metaDescription || a.summary,
+        section: a.catName || 'Photography Software',
+        wordCount,
+        datePublished: a.date,
+        dateModified: a.updated || a.date,
+        about: aboutNode,
+        mentions: mentionNodes,
+      }),
+      numberedItems.length > 0
+        ? itemListNode(`/${a.slug}`, a.title, numberedItems)
+        : null,
+      hasFaq
+        ? faqPageNode(
+            `/${a.slug}`,
+            faq.map((item) => ({
+              question: item.q,
+              answer: item.runs.map((r) => r.t).join(''),
+            }))
+          )
+        : null,
+    ],
+  });
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-      />
-      {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
+      <JsonLd graph={graph} />
 
       <article className="bg-[#FAF9F6]">
         <div className="max-w-[1160px] mx-auto px-4 sm:px-6 md:px-10 pt-6 pb-16 md:pb-24">
@@ -282,28 +324,52 @@ export default async function PostPage({ params }: Props) {
                 {hasDisclosure && (
                   <div className="mt-4 text-[15px] leading-[1.55] text-[#4A4E49]">
                     <p className="m-0">
-                      <strong className="text-[#20221F]">How this was assessed.</strong> {disclosure?.replace(/^How we assess tools:\s*/i, '')}
+                      <strong className="text-[#20221F]">How this was assessed.</strong>{' '}
+                      {(disclosure || '')
+                        .replace(/^How we assess tools:\s*/i, '')
+                        .replace(/\s*\(?(?:verified|checked|as of)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+202\d\)?\.?/gi, '')
+                        .trim()}
                     </p>
                   </div>
                 )}
+                {!editorial && (
+                  <p className="mt-2.5 mb-0 text-[14px] text-[#60645F]">
+                    Last verified{' '}
+                    <time dateTime={a.updated || a.date || '2026-12-09'}>
+                      {a.checked ||
+                        new Date(`${a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                          day: 'numeric',
+                          month: 'short',
+                          year: 'numeric',
+                          timeZone: 'UTC',
+                        })}
+                    </time>
+                  </p>
+                )}
               </header>
+
+              {/* At-a-glance facts box for single-product reviews (Phase 5 step 3) */}
+              {reviewVendorId && <AtAGlance vendorId={reviewVendorId} />}
 
               {/* Mobile TOC Details */}
               {showSidebar && <ArticleMobileToc toc={toc} />}
 
-              {/* Review Hero Image */}
-              {hasHero && a.img && (
+              {/* Review Hero Image (D3: uncropped contain; D4: never render generated title card inside article body) */}
+              {hasHero && a.img && !a.img.startsWith('/assets/thumbs/') && (
                 <figure className="m-0 mb-8">
-                  <div className="bg-[#1B1C1A] rounded overflow-hidden aspect-[16/9] border border-[#DFE2DB] relative">
-                    <img
-                      src={a.img}
-                      alt={heroAlt}
+                  <div className="bg-[#F3F2EE] rounded overflow-hidden aspect-[16/9] border border-[#DFE2DB] relative">
+                    <Image
+                      src={a.img.startsWith('/') ? a.img : `/${a.img}`}
+                      alt={heroAlt || `${a.title} software workspace screenshot`}
+                      width={getImageDimensions(a.img).width}
+                      height={getImageDimensions(a.img).height}
+                      sizes="(max-width: 768px) 100vw, 440px"
                       loading="lazy"
                       style={{
                         width: '100%',
                         height: '100%',
-                        objectFit: 'cover',
-                        objectPosition: heroPos,
+                        objectFit: 'contain',
+                        objectPosition: '50% 50%',
                       }}
                     />
                   </div>
@@ -351,6 +417,13 @@ export default async function PostPage({ params }: Props) {
                   <p className="mt-4 pt-4 border-t border-[#DFE2DB] text-[16px] leading-[1.55] text-[#20221F]">
                     <strong>Bottom line:</strong> {verdict.bottom}
                   </p>
+                  {reviewVendorId && reviewVendor && (
+                    <div className="mt-5 pt-4 border-t border-[#DFE2DB]">
+                      <VendorLink vendor={reviewVendorId} to="trial" position="verdict">
+                        Visit {reviewVendor.name} ↗
+                      </VendorLink>
+                    </div>
+                  )}
                 </section>
               )}
 
@@ -364,6 +437,16 @@ export default async function PostPage({ params }: Props) {
                     Checked {a.checked} · USD
                   </p>
                   <table className="w-full border-collapse text-[15px] tabular-nums">
+                    <caption className="sr-only">
+                      {reviewVendor?.name || a.product || a.short} plans and prices, checked{' '}
+                      {a.checked ||
+                        new Date(`${a.updated || a.date || '2026-12-09'}T00:00:00Z`).toLocaleDateString('en-GB', {
+                          day: 'numeric',
+                          month: 'short',
+                          year: 'numeric',
+                          timeZone: 'UTC',
+                        })}
+                    </caption>
                     <thead>
                       <tr>
                         <th
@@ -435,24 +518,50 @@ export default async function PostPage({ params }: Props) {
                     </div>
                   )}
                   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-px bg-[#DFE2DB] border border-[#DFE2DB]">
-                    {chooseIf.map((c, ci) => (
-                      <div key={ci} className="bg-white p-4 sm:p-5">
-                        <h3 className="m-0 mb-2 text-[17px] font-semibold text-[#20221F]">
-                          Choose {c.name} if
-                        </h3>
-                        <p className="m-0 text-[15px] leading-[1.55] text-[#4A4E49]">
-                          {c.text}
-                        </p>
-                        {c.href && (
-                          <Link
-                            href={c.href}
-                            className="inline-block mt-2.5 text-[14px] font-semibold text-[#3159D7] hover:underline"
-                          >
-                            {c.linkLabel}
-                          </Link>
-                        )}
-                      </div>
-                    ))}
+                    {chooseIf.map((c, ci) => {
+                      const vendorLookup: Record<string, string> = {
+                        'pic-time': 'pic-time',
+                        pixieset: 'pixieset',
+                        shootproof: 'shootproof',
+                        aftershoot: 'aftershoot',
+                        'imagen ai': 'imagen',
+                        imagen: 'imagen',
+                        dubsado: 'dubsado',
+                        honeybook: 'honeybook',
+                        evoto: 'evoto',
+                        'narrative select': 'narrative-select',
+                        'photo mechanic': 'photo-mechanic',
+                        filterpixel: 'filterpixel',
+                      };
+                      const cardVendorId = vendorLookup[c.name.trim().toLowerCase()];
+                      return (
+                        <div key={ci} className="bg-white p-4 sm:p-5 flex flex-col justify-between gap-3">
+                          <div>
+                            <h3 className="m-0 mb-2 text-[17px] font-semibold text-[#20221F]">
+                              Choose {c.name} if
+                            </h3>
+                            <p className="m-0 text-[15px] leading-[1.55] text-[#4A4E49]">
+                              {c.text}
+                            </p>
+                            {c.href && (
+                              <Link
+                                href={c.href}
+                                className="inline-block mt-2.5 text-[14px] font-semibold text-[#3159D7] hover:underline"
+                              >
+                                {c.linkLabel}
+                              </Link>
+                            )}
+                          </div>
+                          {cardVendorId && (
+                            <div className="pt-2">
+                              <VendorLink vendor={cardVendorId} to="trial" position="verdict">
+                                Visit {c.name} ↗
+                              </VendorLink>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
                   </div>
                   {hasAssumption && (
                     <p className="mt-3 text-[14px] leading-[1.55] text-[#60645F]">

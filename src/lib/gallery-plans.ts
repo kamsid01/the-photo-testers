@@ -1,3 +1,5 @@
+import { vendors } from '@/data/vendors';
+
 export type PricingCategory = 'annual-list' | 'monthly-estimate' | 'promo';
 
 export interface GalleryPlatformPlan {
@@ -30,7 +32,7 @@ export interface GalleryVolumeEstimate {
   gbLabel: string;
 }
 
-export const GALLERY_PRICING_CHECKED = 'November 2026';
+export const GALLERY_PRICING_CHECKED = '10 Dec 2026';
 export const GALLERY_MB_PER_JPEG = 5;
 export const GALLERY_MB_PER_GB = 1000; // Decimal GB (1,000 MB = 1 GB) to match vendor storage tiers
 
@@ -402,10 +404,14 @@ export function getGalleryPlans(shoots: number, photosPerShoot: number): Gallery
     });
   }
 
-  // 6. CloudSpot (https://cloudspot.io/pricing)
-  // Entry ($72/yr) and Lite ($144/yr) publish upfront annual subscriptions;
-  // Pro ($34/mo) and Unlimited ($50/mo) do not publish a verified standard upfront annual list price,
-  // so their 12-month totals ($408 and $600) are categorized as 'monthly-estimate' and excluded from annual-list badges.
+  // 6. CloudSpot (https://cloudspot.io/pricing — read from vendor registry, verified 10 Dec 2026)
+  // CloudSpot's live pricing page publishes regular monthly rates ($7 Entry, $17 Lite, $34 Pro, $50 Unlimited)
+  // with a $3/mo 3-month promo and no separate upfront annual list rate.
+  const csEntryMo = vendors.cloudspot.plans.find((p) => p.id === 'entry')?.monthly ?? 7;
+  const csLiteMo = vendors.cloudspot.plans.find((p) => p.id === 'lite')?.monthly ?? 17;
+  const csProMo = vendors.cloudspot.plans.find((p) => p.id === 'pro')?.monthly ?? 34;
+  const csUnlimMo = vendors.cloudspot.plans.find((p) => p.id === 'unlimited')?.monthly ?? 50;
+
   if (gb <= 5 && shoots <= 3) {
     list.push({
       platform: 'CloudSpot',
@@ -420,47 +426,51 @@ export function getGalleryPlans(shoots: number, photosPerShoot: number): Gallery
       sourceUrl: 'https://cloudspot.io/pricing',
       pricingCategory: 'annual-list',
       isStandardList: true,
-      billingBasis: 'Free tier ($0/yr)',
+      billingBasis: 'Free tier ($0/mo forever)',
     });
   } else if (gb <= 15 && shoots <= 15) {
     list.push({
       platform: 'CloudSpot',
       planName: 'Entry',
-      monthlyCost: 6,
-      annualCost: 72,
-      limit: '15 GB storage limit (max 15 active galleries; $7/mo monthly)',
+      monthlyCost: csEntryMo,
+      annualCost: csEntryMo * 12,
+      limit: `15 GB storage limit, up to 15 galleries ($${csEntryMo}/mo monthly; $3/mo promo first 3 months)`,
       commission: '15%',
       canSell: true,
       sellingNote: 'Client sales included (15% commission)',
       slug: 'cloudspot',
       sourceUrl: 'https://cloudspot.io/pricing',
-      pricingCategory: 'annual-list',
-      isStandardList: true,
-      billingBasis: 'Standard annual list ($72/yr; $6/mo equivalent)',
+      pricingCategory: 'monthly-estimate',
+      isStandardList: false,
+      billingBasis: `Estimated 12-month spend on monthly billing ($${csEntryMo}/mo × 12 = $${csEntryMo * 12}/yr)`,
+      billingNote:
+        'CloudSpot publishes regular monthly rates on cloudspot.io/pricing (with a $3/mo 3-month promo) rather than a separate upfront annual rate.',
     });
   } else if (gb <= 100) {
     list.push({
       platform: 'CloudSpot',
       planName: 'Lite',
-      monthlyCost: 12,
-      annualCost: 144,
-      limit: '100 GB storage, unlimited galleries, Studio Manager ($17/mo monthly)',
+      monthlyCost: csLiteMo,
+      annualCost: csLiteMo * 12,
+      limit: `100 GB storage, unlimited galleries, Studio Manager ($${csLiteMo}/mo monthly; $3/mo promo first 3 months)`,
       commission: '0%',
       canSell: true,
       sellingNote: 'Commission-free client sales & Studio Manager included',
       slug: 'cloudspot',
       sourceUrl: 'https://cloudspot.io/pricing',
-      pricingCategory: 'annual-list',
-      isStandardList: true,
-      billingBasis: 'Standard annual list ($144/yr; $12/mo equivalent)',
+      pricingCategory: 'monthly-estimate',
+      isStandardList: false,
+      billingBasis: `Estimated 12-month spend on monthly billing ($${csLiteMo}/mo × 12 = $${csLiteMo * 12}/yr)`,
+      billingNote:
+        'CloudSpot publishes regular monthly rates on cloudspot.io/pricing (with a $3/mo 3-month promo) rather than a separate upfront annual rate.',
     });
   } else if (gb <= 500) {
     list.push({
       platform: 'CloudSpot',
       planName: 'Pro',
-      monthlyCost: 34,
-      annualCost: 408,
-      limit: '500 GB storage, unlimited galleries, Studio Manager ($34/mo published monthly rate)',
+      monthlyCost: csProMo,
+      annualCost: csProMo * 12,
+      limit: `500 GB storage, unlimited galleries, Studio Manager ($${csProMo}/mo monthly)`,
       commission: '0%',
       canSell: true,
       sellingNote: 'Commission-free client sales & Studio Manager included',
@@ -468,17 +478,17 @@ export function getGalleryPlans(shoots: number, photosPerShoot: number): Gallery
       sourceUrl: 'https://cloudspot.io/pricing',
       pricingCategory: 'monthly-estimate',
       isStandardList: false,
-      billingBasis: 'Estimated 12-month spend on monthly billing ($34/mo × 12)',
+      billingBasis: `Estimated 12-month spend on monthly billing ($${csProMo}/mo × 12 = $${csProMo * 12}/yr)`,
       billingNote:
-        'CloudSpot does not publish a verified standard upfront annual price for Pro; $408/yr reflects 12 months at $34/mo and is excluded from annual-list lowest-cost badges.',
+        'CloudSpot publishes regular monthly rates on cloudspot.io/pricing rather than a separate upfront annual rate.',
     });
   } else {
     list.push({
       platform: 'CloudSpot',
       planName: 'Unlimited',
-      monthlyCost: 50,
-      annualCost: 600,
-      limit: 'Unlimited storage, all file types, Studio Manager ($50/mo published monthly rate)',
+      monthlyCost: csUnlimMo,
+      annualCost: csUnlimMo * 12,
+      limit: `Unlimited storage, all file types, Studio Manager ($${csUnlimMo}/mo monthly)`,
       commission: '0%',
       canSell: true,
       sellingNote: 'Commission-free client sales & Studio Manager included',
@@ -486,9 +496,9 @@ export function getGalleryPlans(shoots: number, photosPerShoot: number): Gallery
       sourceUrl: 'https://cloudspot.io/pricing',
       pricingCategory: 'monthly-estimate',
       isStandardList: false,
-      billingBasis: 'Estimated 12-month spend on monthly billing ($50/mo × 12)',
+      billingBasis: `Estimated 12-month spend on monthly billing ($${csUnlimMo}/mo × 12 = $${csUnlimMo * 12}/yr)`,
       billingNote:
-        'CloudSpot does not publish a verified standard upfront annual price for Unlimited; $600/yr reflects 12 months at $50/mo and is excluded from annual-list lowest-cost badges.',
+        'CloudSpot publishes regular monthly rates on cloudspot.io/pricing rather than a separate upfront annual rate.',
     });
   }
 

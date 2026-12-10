@@ -12,6 +12,7 @@ const ALLOWED_EVENTS = new Set([
   'comparison_estimate_used',
   'share_link_copied',
   'widget_referral',
+  'outbound_click',
 ]);
 
 export async function POST(req: NextRequest) {

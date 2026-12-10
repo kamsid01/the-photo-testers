@@ -1,0 +1,2 @@
+Checked 38 sitemap URLs (21 published articles, 12 drafts).
+ALL 38 SITEMAP URLs PASSED STRICT ROUND 2 VALIDATION (0 issues).
