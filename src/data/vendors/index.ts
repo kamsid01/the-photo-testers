@@ -198,13 +198,13 @@ export const vendors: Record<string, Vendor> = {
       },
     ],
     trial: {
-      summary: 'Full free trial on Ultra plan, no card required.',
-      sourceUrl: 'https://narrative.so/select',
+      summary: '30-day free trial of Ultra, no card required.',
+      sourceUrl: 'https://narrative.so/edit',
       confirmed: true,
       evidence: {
-        quote: 'Start Free on Ultra Plan ... Try Narrative Free',
-        url: 'https://narrative.so/select',
-        fetchedAt: '2026-12-15T07:27:41.000Z',
+        quote: 'Try Narrative on your next shoot with a free 30-day trial of the Ultra plan on Windows and macOS.',
+        url: 'https://narrative.so/edit',
+        fetchedAt: '2026-12-15T07:46:19.000Z',
       },
     },
     facts: [
@@ -228,6 +228,17 @@ export const vendors: Record<string, Vendor> = {
           quote: 'Premium: Choose 1 color and 1 black & white. Ultra: Choose up to 5 color and up to 5 black & white.',
           url: 'https://narrative.so/pricing',
           fetchedAt: '2026-12-15T07:27:41.000Z',
+        },
+      },
+      {
+        key: 'personal_preset_minimum',
+        value: 'At least 1,500 edited images (uploaded to Narrative servers for training)',
+        sourceUrl: 'https://narrative.so/edit',
+        confirmed: true,
+        evidence: {
+          quote: 'Train a unique AI Preset that is exclusively yours to use. Requires at least 1,500 edited images, uploaded to our secure servers.',
+          url: 'https://narrative.so/edit',
+          fetchedAt: '2026-12-15T07:46:19.000Z',
         },
       },
     ],
@@ -478,6 +489,19 @@ export const vendors: Record<string, Vendor> = {
       { name: 'Straighten', priceNote: '$0.01/photo', confirmed: true },
       { name: 'Subject Mask', priceNote: '$0.01/photo', confirmed: true },
       { name: 'Smooth Skin', priceNote: '$0.01/photo', confirmed: true },
+    ],
+    facts: [
+      {
+        key: 'personal_profile_minimum',
+        value: 'At least 2,000 edited photos in the same style and camera profile',
+        sourceUrl: 'https://support.imagen-ai.com/hc/en-us/articles/4446646190097',
+        confirmed: true,
+        evidence: {
+          quote: 'At least 2,000 edited photos in the same style and with the same camera profile (per Imagen Help Centre, 15 Dec 2026).',
+          url: 'https://support.imagen-ai.com/hc/en-us/articles/4446646190097',
+          fetchedAt: '2026-12-15T07:46:19.000Z',
+        },
+      },
     ],
     processing: { where: 'cloud', detail: 'Cloud-based AI editing integrated with Adobe Lightroom Classic.', sourceUrl: 'https://imagen-ai.com/pricing/', confirmed: true },
     platforms: ['macOS', 'Windows'],
