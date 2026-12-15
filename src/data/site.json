@@ -119,6 +119,38 @@
   ],
   "articles": [
     {
+      "slug": "narrative-select-vs-imagen-ai",
+      "type": "comparison",
+      "cat": "ai-culling-editing",
+      "date": "2026-12-15",
+      "updated": "2026-12-15",
+      "checked": "2026-12-15",
+      "evidence": "research",
+      "draft": false,
+      "short": "Narrative AI vs Imagen AI",
+      "metaTitle": "Narrative AI vs Imagen AI (2026): Culling & Editing",
+      "metaDescription": "Narrative Select vs Imagen AI compared on 2026 prices: local assisted culling from $10/mo against cloud editing from $0.05 a photo. See which fits you.",
+      "img": "/assets/thumbs/narrative-select-vs-imagen-ai.webp",
+      "summary": "Compare Narrative Select ($10–$60/mo yearly, local assisted culling) against Imagen AI ($0.05/photo or $129/mo yearly Limitless, cloud editing) with worked annual cost crossovers.",
+      "vs": [
+        "Narrative Select",
+        "Imagen AI"
+      ],
+      "chooseIf": [
+        {
+          "name": "Narrative Select",
+          "text": "Culling is where you lose your evenings, you want to keep files local on your computer, or you edit enough volume that flat $480/yr Premium beats per-photo billing.",
+          "href": "/narrative-select-review"
+        },
+        {
+          "name": "Imagen AI",
+          "text": "Editing is the bottleneck, you live in Lightroom Classic, and your annual volume fits pay-as-you-go ($0.05/photo) or justifies Limitless ($129/mo yearly).",
+          "href": "/imagen-ai-review"
+        }
+      ],
+      "pricingAssumption": "Narrative Select USD prices checked on narrative.so/pricing (15 Dec 2026); Imagen AI USD prices checked on imagen-ai.com/pricing (9 Dec 2026)."
+    },
+    {
       "slug": "pixieset-review",
       "title": "Pixieset Review (2026): Client Galleries, Studio & Pricing",
       "metaTitle": "Pixieset Review (2026): Galleries, Storage & Pricing",

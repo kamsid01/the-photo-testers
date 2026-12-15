@@ -1825,6 +1825,22 @@
         "ext": 1
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Photographers comparing Imagen’s per-photo cloud model against local assisted culling and flat-rate presets can see the full breakdown in "
+          },
+          {
+            "t": "Narrative Select vs Imagen AI",
+            "href": "/narrative-select-vs-imagen-ai"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -10503,6 +10519,22 @@
         "runs": [
           {
             "t": "Nearly all of them have a free trial. Since the \"right\" tool depends entirely on your genre and volume, test two or three on a real shoot before committing."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "To compare local assisted culling directly against pay-per-photo cloud editing with worked annual volume tables, read "
+          },
+          {
+            "t": "Narrative AI vs Imagen AI",
+            "href": "/narrative-select-vs-imagen-ai"
+          },
+          {
+            "t": "."
           }
         ],
         "cls": ""
@@ -20303,6 +20335,22 @@
         "cls": ""
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If you are weighing Narrative Select specifically against cloud-based Lightroom Classic editing profiles, see our "
+          },
+          {
+            "t": "Narrative Select vs Imagen AI comparison",
+            "href": "/narrative-select-vs-imagen-ai"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -24837,6 +24885,22 @@
         "cls": ""
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Studios considering cloud per-photo editing instead of a second local suite should also compare "
+          },
+          {
+            "t": "Narrative AI vs Imagen AI",
+            "href": "/narrative-select-vs-imagen-ai"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
         "type": "h2",
         "id": "faq",
         "text": "Frequently asked questions"
@@ -27040,6 +27104,22 @@
         "cls": ""
       },
       {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If you are deciding between Narrative’s flat annual pricing and cloud per-photo Lightroom editing, our head-to-head "
+          },
+          {
+            "t": "Narrative AI vs Imagen AI comparison",
+            "href": "/narrative-select-vs-imagen-ai"
+          },
+          {
+            "t": " maps the exact yearly cost crossovers."
+          }
+        ],
+        "cls": ""
+      },
+      {
         "type": "h2",
         "id": "faq",
         "text": "Frequently asked questions"
@@ -28075,6 +28155,22 @@
         "text": "Try Aftershoot free (30-day trial) ↗",
         "href": "/go/aftershoot?to=trial",
         "ext": true
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "For a dedicated side-by-side look at local assisted culling versus cloud profiles—including the 6,720-photo annual crossover—read "
+          },
+          {
+            "t": "Narrative AI vs Imagen AI",
+            "href": "/narrative-select-vs-imagen-ai"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
       },
       {
         "type": "h2",
@@ -29136,6 +29232,882 @@
           },
           {
             "t": "Yes, via Pixieset Studio Manager, which can be used alongside Client Gallery plans or bundled into a Pixieset Suite subscription."
+          }
+        ],
+        "cls": ""
+      }
+    ]
+  },
+  "narrative-select-vs-imagen-ai": {
+    "title": "Narrative AI vs Imagen AI: Which Is Better for Photo Culling and Editing?",
+    "meta": "Research-based comparison of Narrative Select and Imagen AI.",
+    "disclosure": "This comparison is built from each vendor's published pricing and product pages. We have not run a hands-on head-to-head test, so we do not name a winner on speed or edit quality. Some links are affiliate links.",
+    "blocks": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "The short answer. ",
+            "b": true
+          },
+          {
+            "t": "Choose Narrative if culling is where you lose your evenings and you want to stay in control of every pick: it runs on your own computer and costs a flat $10 to $60 a month on yearly billing. Choose Imagen AI if editing is the bottleneck and you live in Lightroom Classic: it edits in the cloud from $0.05 a photo, or $129 a month for unlimited use. Many people searching \"Narrative AI\" mean Narrative Select, the culling app; the same company's AI editing is included in its Standard plan and above."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "narrative-vs-imagen-at-a-glance",
+        "text": "Narrative vs Imagen AI at a glance"
+      },
+      {
+        "type": "table",
+        "caption": "Narrative Select vs Imagen AI at a glance, checked 15 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Feature"
+            }
+          ],
+          [
+            {
+              "t": "Narrative"
+            }
+          ],
+          [
+            {
+              "t": "Imagen AI"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Built around"
+              }
+            ],
+            [
+              {
+                "t": "Culling first, editing added"
+              }
+            ],
+            [
+              {
+                "t": "Editing first, culling added"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Where the AI runs"
+              }
+            ],
+            [
+              {
+                "t": "Culling runs locally on your computer"
+              }
+            ],
+            [
+              {
+                "t": "Cloud; an internet connection is required"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Pricing model"
+              }
+            ],
+            [
+              {
+                "t": "Flat subscription, unlimited images"
+              }
+            ],
+            [
+              {
+                "t": "Per photo, or flat unlimited plan"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Cheapest way in"
+              }
+            ],
+            [
+              {
+                "t": "Lite, $10/mo billed yearly ($15 monthly)"
+              }
+            ],
+            [
+              {
+                "t": "Pay-as-you-go, $0.05/photo with a $7/mo base fee"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "AI culling from"
+              }
+            ],
+            [
+              {
+                "t": "Standard, $20/mo billed yearly ($29 monthly)"
+              }
+            ],
+            [
+              {
+                "t": "Add-on, $12/mo billed yearly ($18 monthly)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Editing in your own style"
+              }
+            ],
+            [
+              {
+                "t": "Premium, $40/mo billed yearly ($59 monthly)"
+              }
+            ],
+            [
+              {
+                "t": "Included on every editing plan"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Unlimited everything"
+              }
+            ],
+            [
+              {
+                "t": "Ultra, $60/mo billed yearly ($79 monthly)"
+              }
+            ],
+            [
+              {
+                "t": "Limitless, $129/mo billed yearly ($165 monthly)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Free to try"
+              }
+            ],
+            [
+              {
+                "t": "Full trial of Ultra, no card"
+              }
+            ],
+            [
+              {
+                "t": "Free start, plus 2 free AI culling projects"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Platforms"
+              }
+            ],
+            [
+              {
+                "t": "macOS and Windows"
+              }
+            ],
+            [
+              {
+                "t": "macOS and Windows"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Prices checked on narrative.so/pricing (15 Dec 2026) and imagen-ai.com/pricing (9 Dec 2026)."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "two-tools-that-started-at-opposite-ends",
+        "text": "Two tools that started at opposite ends"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Narrative and Imagen now both sell culling and editing, but they arrived from different directions, and it still shows."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Narrative began with the cull. Narrative Select opens RAW files quickly, zooms into faces for you, and scores eyes and focus so you can decide faster. You remain the one choosing. Editing came later, as AI presets that send their results to Lightroom."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Imagen began with the edit. It learns how you grade from your past work, then applies that look to a new shoot in the cloud. Culling arrived afterwards as an add-on that groups and rates images for you."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "That history is the simplest way to choose between them: buy the tool whose first job matches your biggest problem."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "culling-assisted-vs-automated",
+        "text": "Culling: assisted on your machine, or automated in the cloud"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Narrative",
+            "b": true
+          },
+          {
+            "t": " keeps you in the driving seat. Its culling tools include the Close-ups Panel, Eye and Focus Assessments, Scenes View with Image Rank, AI First Pass and a Survey Mode for comparing frames. Narrative says culling and AI assessments run locally, and photos stay on your machine unless you use a feature that needs an upload. Selects ship to Lightroom Classic on Mac and Windows; shipping to Lightroom CC, Photoshop and Capture One is Mac-only for now. A few features, including People Filter and Key Element Detection, are also Mac-first. Our "
+          },
+          {
+            "t": "Narrative Select review",
+            "href": "/narrative-select-review"
+          },
+          {
+            "t": " covers the plans in detail."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Imagen",
+            "b": true
+          },
+          {
+            "t": " takes more of the decision off your hands. Its culling detects faces and duplicates, blurry frames, closed eyes and even kisses, groups similar images, and rates them with stars, colours or flags. Two features stand out: Cull to Exact Number, which keeps a set count or percentage, and Cull Edited Previews, which shows your AI Profile applied while you choose. Imagen describes culling as cloud-based, so it does not load your CPU or GPU, but it does need a connection."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If you cull on flights, in venues with poor wifi, or on client work you would rather not upload, Narrative's local approach is the safer fit. If your laptop is ageing and your connection is good, Imagen's cloud does the heavy lifting."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "editing-presets-vs-profile",
+        "text": "Editing: presets you pick, or a profile that learns you"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Narrative",
+            "b": true
+          },
+          {
+            "t": " includes unlimited AI editing from the Standard plan, using Narrative AI Presets and presets from its Marketplace. To edit in your own style you need Premium, which adds Personal AI Presets (one colour and one black-and-white) plus AI straightening. Ultra raises that to five of each. Applying AI preset edits requires Lightroom Classic or Lightroom CC, and training a personal preset requires Lightroom Classic and uploads your edited images."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Imagen",
+            "b": true
+          },
+          {
+            "t": " is built on the Personal AI Profile, trained on your own past edits, with Talent AI Profiles and a Profile Shop if you would rather start from another photographer's look. On pay-as-you-go, extras such as Straighten, Crop, Subject Mask and Smooth Skin cost $0.01 a photo each; on Limitless they are included. Our "
+          },
+          {
+            "t": "Imagen AI review",
+            "href": "/imagen-ai-review"
+          },
+          {
+            "t": " goes deeper on how the profiles work."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "The practical difference is pricing shape. Narrative charges the same whether you edit 2,000 photos or 40,000. Imagen's pay-as-you-go bill rises with every export."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "what-each-costs-over-a-year",
+        "text": "What each costs over a year"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "The table below is a worked example, not a quote. It assumes yearly billing, base AI edits only on Imagen ($0.05 a photo), and the $144 a year culling add-on, which Imagen says covers the pay-as-you-go monthly minimum."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "table",
+        "caption": "Narrative Premium vs Imagen AI yearly cost example across 5,000 to 40,000 edited photos, checked 15 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Photos edited a year"
+            }
+          ],
+          [
+            {
+              "t": "Narrative Premium (culling + personal-style editing)"
+            }
+          ],
+          [
+            {
+              "t": "Imagen pay-as-you-go + culling"
+            }
+          ],
+          [
+            {
+              "t": "Imagen Limitless"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "5,000"
+              }
+            ],
+            [
+              {
+                "t": "$480"
+              }
+            ],
+            [
+              {
+                "t": "$394"
+              }
+            ],
+            [
+              {
+                "t": "$1,548"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "10,000"
+              }
+            ],
+            [
+              {
+                "t": "$480"
+              }
+            ],
+            [
+              {
+                "t": "$644"
+              }
+            ],
+            [
+              {
+                "t": "$1,548"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "20,000"
+              }
+            ],
+            [
+              {
+                "t": "$480"
+              }
+            ],
+            [
+              {
+                "t": "$1,144"
+              }
+            ],
+            [
+              {
+                "t": "$1,548"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "40,000"
+              }
+            ],
+            [
+              {
+                "t": "$480"
+              }
+            ],
+            [
+              {
+                "t": "$2,144"
+              }
+            ],
+            [
+              {
+                "t": "$1,548"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "On these assumptions the lines cross at about 6,720 edited photos a year. Below that, Imagen pay-as-you-go is cheaper; above it, Narrative Premium is. Add Crop and Straighten on Imagen ($0.07 a photo in total) and the crossover drops to about 4,800. Imagen Limitless only beats its own pay-as-you-go above roughly 28,000 edited photos a year."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Culling alone is closer. Narrative Lite is $120 a year without the AI assessments, Narrative Standard is $240 with them, and Imagen's culling add-on is $144."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "One caution: price is not quality. Whether a Narrative personal preset or an Imagen profile gets closer to your look is something only your own catalogue can answer, so use both free trials on the same shoot."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "which-one-fits-your-work",
+        "text": "Which one fits your work"
+      },
+      {
+        "type": "table",
+        "caption": "Which one fits your photography workflow: Narrative Select vs Imagen AI, checked 15 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "If you are"
+            }
+          ],
+          [
+            {
+              "t": "Pick"
+            }
+          ],
+          [
+            {
+              "t": "Why"
+            }
+          ],
+          [
+            {
+              "t": "Link"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "A wedding photographer who wants to keep choosing every keeper"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Standard"
+              }
+            ],
+            [
+              {
+                "t": "Local culling with face and focus help, $20/mo yearly, unlimited images"
+              }
+            ],
+            [
+              {
+                "t": "Visit Narrative Select",
+                "href": "/go/narrative-select?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "A high-volume studio editing 10,000+ photos a year"
+              }
+            ],
+            [
+              {
+                "t": "Narrative Premium"
+              }
+            ],
+            [
+              {
+                "t": "Flat $480 a year for culling and personal-style editing"
+              }
+            ],
+            [
+              {
+                "t": "Visit Narrative Select",
+                "href": "/go/narrative-select?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "A part-time or seasonal shooter under about 5,000 edits a year"
+              }
+            ],
+            [
+              {
+                "t": "Imagen pay-as-you-go"
+              }
+            ],
+            [
+              {
+                "t": "You pay only for what you export"
+              }
+            ],
+            [
+              {
+                "t": "Visit Imagen AI",
+                "href": "/go/imagen?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "A Lightroom Classic editor who cares most about a learned personal style"
+              }
+            ],
+            [
+              {
+                "t": "Imagen AI"
+              }
+            ],
+            [
+              {
+                "t": "The product is built around the Personal AI Profile"
+              }
+            ],
+            [
+              {
+                "t": "Visit Imagen AI",
+                "href": "/go/imagen?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Working offline or with sensitive client files"
+              }
+            ],
+            [
+              {
+                "t": "Narrative"
+              }
+            ],
+            [
+              {
+                "t": "Culling runs on your computer"
+              }
+            ],
+            [
+              {
+                "t": "Visit Narrative Select",
+                "href": "/go/narrative-select?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "On an older laptop with fast internet"
+              }
+            ],
+            [
+              {
+                "t": "Imagen AI"
+              }
+            ],
+            [
+              {
+                "t": "Culling and editing run in the cloud"
+              }
+            ],
+            [
+              {
+                "t": "Visit Imagen AI",
+                "href": "/go/imagen?to=trial",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "A Windows user who ships to Capture One or Photoshop"
+              }
+            ],
+            [
+              {
+                "t": "Check before buying"
+              }
+            ],
+            [
+              {
+                "t": "Narrative ships to those apps on Mac only for now"
+              }
+            ],
+            [
+              {
+                "t": "Compare Narrative plans",
+                "href": "/go/narrative-select?to=pricing",
+                "ext": 1,
+                "sponsored": true
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If neither feels right, a flat-fee tool that culls and edits locally is the usual third option; see "
+          },
+          {
+            "t": "Aftershoot vs Imagen",
+            "href": "/aftershoot-vs-imagen"
+          },
+          {
+            "t": " and "
+          },
+          {
+            "t": "Narrative Select vs Aftershoot",
+            "href": "/narrative-select-vs-aftershoot"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "the-verdict",
+        "text": "The verdict"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Narrative is the better buy for photographers whose problem is the cull, who want their files to stay local, or who edit enough volume that per-photo pricing stings. Imagen AI is the better buy for photographers whose problem is the edit, who work in Lightroom Classic, and whose volume is low enough for pay-as-you-go or high enough to justify Limitless."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "They are not mutually exclusive. Culling in Narrative Lite and editing in Imagen pay-as-you-go is a sensible pairing for a low-volume shooter, at $120 a year plus five cents a photo."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Both offer a free start. Run the same wedding through each before you pay for a year."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "cta",
+        "text": "Try Narrative Select free (Ultra trial) ↗",
+        "href": "/go/narrative-select?to=trial",
+        "ext": true
+      },
+      {
+        "type": "cta",
+        "text": "Try Imagen AI (2 free culling projects) ↗",
+        "href": "/go/imagen?to=trial",
+        "ext": true
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "For the wider field, start with our guide to the "
+          },
+          {
+            "t": "best AI culling and editing software",
+            "href": "/best-ai-culling-editing-software"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "faq",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Narrative AI the same as Narrative Select? ",
+            "b": true
+          },
+          {
+            "t": "Narrative is the company and Narrative Select is its culling app. \"Narrative AI\" is how many photographers refer to the AI culling and AI editing features sold in the same subscription."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Narrative or Imagen AI cheaper? ",
+            "b": true
+          },
+          {
+            "t": "It depends on volume. On yearly billing, Narrative Premium is a flat $480 a year. Imagen pay-as-you-go with the culling add-on costs $144 a year plus $0.05 a photo, so it is cheaper below about 6,720 edited photos a year and dearer above that."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Imagen AI include culling? ",
+            "b": true
+          },
+          {
+            "t": "Culling is included in the Limitless plan. On pay-as-you-go it is an add-on at $12 a month billed yearly or $18 monthly, and every account gets 2 free AI culling projects."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Can I cull offline with either tool? ",
+            "b": true
+          },
+          {
+            "t": "Narrative says its culling and AI assessments run locally on your computer. Imagen's culling is cloud-based and needs an internet connection."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Do both work with Lightroom Classic? ",
+            "b": true
+          },
+          {
+            "t": "Yes. Narrative ships selects and AI preset edits to Lightroom Classic on Mac and Windows. Imagen is built around the Lightroom Classic workflow."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Can I use Narrative for culling and Imagen for editing? ",
+            "b": true
+          },
+          {
+            "t": "Yes. Narrative Lite at $10 a month billed yearly, paired with Imagen pay-as-you-go at $0.05 a photo, is a workable low-volume setup."
           }
         ],
         "cls": ""
