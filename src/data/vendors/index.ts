@@ -495,6 +495,16 @@ export const vendors: Record<string, Vendor> = {
         },
       },
     ],
+    trial: {
+      summary: 'Free trial edits (number not published) + 2 free AI culling projects.',
+      sourceUrl: 'https://support.imagen-ai.com/hc/en-us/articles/6398395326993',
+      confirmed: true,
+      evidence: {
+        quote: 'Every photographer who joins gets free trial edits; the remaining number shows in the app; the trial includes two free culling projects (Imagen trial explained, updated 31 May 2026).',
+        url: 'https://support.imagen-ai.com/hc/en-us/articles/6398395326993',
+        fetchedAt: '2026-12-15T08:12:00.000Z',
+      },
+    },
     addOnTools: [
       { name: 'Crop', priceNote: '$0.01/photo', confirmed: true },
       { name: 'Straighten', priceNote: '$0.01/photo', confirmed: true },
