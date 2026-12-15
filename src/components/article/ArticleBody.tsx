@@ -212,42 +212,87 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
         if (b.isTable) {
           return (
             <figure key={idx} className="my-4 font-sans">
-              <ScrollableTable>
-                <table
-                  style={{ minWidth: b.minW }}
-                  className="w-full border-collapse text-[15px] leading-[1.45]"
-                >
-                  {b.label && <caption className="sr-only">{b.label}</caption>}
-                  <thead>
-                    <tr>
-                      {b.head.map((h: { text: string }, hi: number) => (
-                        <th
-                          key={hi}
-                          scope="col"
-                          className="text-left py-3 px-3.5 border-b border-[#20221F] font-semibold bg-[#F6F5F1] whitespace-nowrap text-[#20221F]"
-                        >
-                          {h.text}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {b.rows.map((row: { cells: { fw: string; runs: RenderedRun[] }[] }, ri: number) => (
-                      <tr key={ri}>
-                        {row.cells.map((c, ci: number) => (
-                          <td
-                            key={ci}
-                            style={{ fontWeight: c.fw }}
-                            className="py-3 px-3.5 border-b border-[#E6E7E1] align-top text-[#20221F]"
+              {/* Mobile stacked cards (<640px) to eliminate excessive horizontal scrolling on small phones */}
+              <div className="sm:hidden space-y-3" data-table-cards="true">
+                {b.label && (
+                  <p className="m-0 text-[13px] font-semibold text-[#60645F]">
+                    {b.label}
+                  </p>
+                )}
+                {b.rows.map((row: { cells: { fw: string; runs: RenderedRun[] }[] }, ri: number) => {
+                  const firstCell = row.cells[0];
+                  const firstHead = b.head[0]?.text?.trim();
+                  return (
+                    <div
+                      key={ri}
+                      className="bg-white border border-[#DFE2DB] rounded p-3.5 space-y-2 text-[15px] leading-[1.45]"
+                    >
+                      {firstCell && (
+                        <div className="pb-2 border-b border-[#E6E7E1] font-semibold text-[#20221F]">
+                          {firstHead && firstHead !== 'Feature' && firstHead !== 'If you are' && (
+                            <span className="block text-[12px] font-semibold uppercase tracking-[0.04em] text-[#60645F] mb-0.5">
+                              {firstHead}
+                            </span>
+                          )}
+                          <InlineRuns runs={firstCell.runs} />
+                        </div>
+                      )}
+                      <dl className="m-0 space-y-2">
+                        {row.cells.slice(1).map((c, ci: number) => (
+                          <div key={ci} className="space-y-0.5">
+                            <dt className="text-[12px] font-semibold text-[#60645F]">
+                              {b.head[ci + 1]?.text || ''}
+                            </dt>
+                            <dd className="m-0 text-[#20221F]">
+                              <InlineRuns runs={c.runs} />
+                            </dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Desktop / tablet table (>=640px) */}
+              <div className="hidden sm:block">
+                <ScrollableTable>
+                  <table
+                    style={{ minWidth: b.minW }}
+                    className="w-full border-collapse text-[15px] leading-[1.45]"
+                  >
+                    {b.label && <caption className="sr-only">{b.label}</caption>}
+                    <thead>
+                      <tr>
+                        {b.head.map((h: { text: string }, hi: number) => (
+                          <th
+                            key={hi}
+                            scope="col"
+                            className="text-left py-3 px-3.5 border-b border-[#20221F] font-semibold bg-[#F6F5F1] whitespace-nowrap text-[#20221F]"
                           >
-                            <InlineRuns runs={c.runs} />
-                          </td>
+                            {h.text}
+                          </th>
                         ))}
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </ScrollableTable>
+                    </thead>
+                    <tbody>
+                      {b.rows.map((row: { cells: { fw: string; runs: RenderedRun[] }[] }, ri: number) => (
+                        <tr key={ri}>
+                          {row.cells.map((c, ci: number) => (
+                            <td
+                              key={ci}
+                              style={{ fontWeight: c.fw }}
+                              className="py-3 px-3.5 border-b border-[#E6E7E1] align-top text-[#20221F]"
+                            >
+                              <InlineRuns runs={c.runs} />
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </ScrollableTable>
+              </div>
             </figure>
           );
         }

@@ -29387,7 +29387,7 @@
           [
             [
               {
-                "t": "Unlimited everything"
+                "t": "Top-tier plan"
               }
             ],
             [
@@ -30025,7 +30025,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Culling alone is closer. Narrative Lite is $120 a year without the AI assessments, Narrative Standard is $240 with them, and Imagen's culling add-on is $144."
+            "t": "Culling alone is closer. Narrative Lite costs $120/year and includes basic face and focus assessments on hover. Standard costs $240/year and adds advanced AI culling, Scenes View, and the Close-ups Panel, while Imagen's culling add-on is $144/year."
           }
         ],
         "cls": ""
@@ -30426,7 +30426,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "They are not mutually exclusive. Culling in Narrative Lite and editing in Imagen pay-as-you-go is a sensible pairing for a low-volume shooter, at $120 a year plus five cents a photo."
+            "t": "They are not mutually exclusive. Culling in Narrative Lite and editing in Imagen pay-as-you-go is a sensible pairing for a low-volume shooter, at $120 a year plus $0.05 a photo (with Imagen's $7 monthly base fee, since Imagen only waives that minimum when you subscribe to its own culling add-on)."
           }
         ],
         "cls": ""
@@ -30616,7 +30616,7 @@
             "b": true
           },
           {
-            "t": "Yes. Narrative Lite at $10 a month billed yearly, paired with Imagen pay-as-you-go at $0.05 a photo, is a workable low-volume setup."
+            "t": "Yes. Narrative Lite at $10 a month billed yearly ($120/year), paired with Imagen pay-as-you-go at $0.05 a photo with Imagen's $7 monthly base fee (unused balance rolls over as export credit), is a workable low-volume setup."
           }
         ],
         "cls": ""

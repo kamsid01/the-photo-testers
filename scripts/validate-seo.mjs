@@ -488,7 +488,11 @@ for (const loc of locs) {
     ];
     const rowsAndSentences = [
       ...[...bodyHtml.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((m) => stripTags(m[1])),
-      ...stripTags(bodyHtml.replace(/<table\b[\s\S]*?<\/table>/gi, ' ')).split(/(?<=[.!?])\s+/),
+      ...stripTags(
+        bodyHtml
+          .replace(/<div[^>]*data-table-cards="true"[\s\S]*?(?=<div[^>]*class="hidden sm:block")/gi, ' ')
+          .replace(/<table\b[\s\S]*?<\/table>/gi, ' ')
+      ).split(/(?<=[.!?])\s+/),
     ];
     for (const chunk of rowsAndSentences) {
       for (const rule of knownWrongVendorPrices) {
