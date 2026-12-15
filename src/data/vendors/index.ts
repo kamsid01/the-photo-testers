@@ -422,7 +422,7 @@ export const vendors: Record<string, Vendor> = {
     trialUrl: 'https://imagen-ai.com/pricing/',
     applicationCategory: 'MultimediaApplication',
     verifiedInSession: true,
-    checkedOn: TODAY,
+    checkedOn: '2026-12-15',
     plans: [
       {
         id: 'payg',
@@ -447,13 +447,13 @@ export const vendors: Record<string, Vendor> = {
         annualPerMonth: 12,
         annualTotal: 144,
         currency: 'USD',
-        notes: '$12/mo billed yearly ($144/yr) or $18/mo monthly; every account gets 2 free AI culling projects. Included in Limitless.',
+        notes: '$12/mo billed yearly ($144/yr) or $18/mo monthly; "Cull 2 projects for free". Cloud-based and needs internet. Included in Limitless.',
         sourceUrl: 'https://imagen-ai.com/culling',
         confirmed: true,
         evidence: {
-          quote: 'AI culling add-on at $12/month billed annually ($144/yr) or $18/month monthly; 2 free AI culling projects.',
+          quote: 'AI culling add-on $12/mo billed yearly ($144) or $18 monthly, "Cull 2 projects for free", cloud-based and needs internet.',
           url: 'https://imagen-ai.com/culling',
-          fetchedAt: '2026-12-09T13:55:00.000Z',
+          fetchedAt: '2026-12-15T07:36:00.000Z',
         },
       },
       {

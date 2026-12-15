@@ -18480,7 +18480,7 @@
       },
       {
         "type": "cta",
-        "text": "Visit Dehancer Photo ↗",
+        "text": "Visit Dehancer Photo",
         "href": "/go/dehancer?to=pricing",
         "ext": true
       },
@@ -23206,7 +23206,7 @@
       },
       {
         "type": "cta",
-        "text": "View live Aftershoot plans & 30-day trial ↗",
+        "text": "View live Aftershoot plans & 30-day trial",
         "href": "/go/aftershoot?to=pricing",
         "ext": true
       },
@@ -23648,7 +23648,7 @@
       },
       {
         "type": "cta",
-        "text": "Start your 30-day free Aftershoot trial ↗",
+        "text": "Start your 30-day free Aftershoot trial",
         "href": "/go/aftershoot?to=trial",
         "ext": true
       },
@@ -24414,7 +24414,7 @@
       },
       {
         "type": "cta",
-        "text": "Start a 21-day free Dubsado trial ↗",
+        "text": "Start a 21-day free Dubsado trial",
         "href": "/go/dubsado?to=trial",
         "ext": true
       },
@@ -25444,7 +25444,7 @@
       },
       {
         "type": "cta",
-        "text": "Try Aftershoot Select free (30-day trial) ↗",
+        "text": "Try Aftershoot Select free (30-day trial)",
         "href": "/go/aftershoot?to=trial",
         "ext": true
       },
@@ -26144,7 +26144,7 @@
       },
       {
         "type": "cta",
-        "text": "Compare Pixieset free proofing plan ↗",
+        "text": "Compare Pixieset free proofing plan",
         "href": "/go/pixieset?to=pricing",
         "ext": true
       },
@@ -26628,7 +26628,7 @@
       },
       {
         "type": "cta",
-        "text": "Start free on Pixieset (3 GB) ↗",
+        "text": "Start free on Pixieset (3 GB)",
         "href": "/go/pixieset?to=trial",
         "ext": true
       },
@@ -28152,7 +28152,7 @@
       },
       {
         "type": "cta",
-        "text": "Try Aftershoot free (30-day trial) ↗",
+        "text": "Try Aftershoot free (30-day trial)",
         "href": "/go/aftershoot?to=trial",
         "ext": true
       },
@@ -29441,7 +29441,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Prices checked on narrative.so/pricing (15 Dec 2026) and imagen-ai.com/pricing (9 Dec 2026)."
+            "t": "Prices checked on narrative.so/pricing (15 Dec 2026) and imagen-ai.com/pricing (15 Dec 2026)."
           }
         ],
         "cls": ""
@@ -30003,13 +30003,13 @@
       },
       {
         "type": "cta",
-        "text": "Try Narrative Select free (Ultra trial) ↗",
+        "text": "Try Narrative Select free (Ultra trial)",
         "href": "/go/narrative-select?to=trial",
         "ext": true
       },
       {
         "type": "cta",
-        "text": "Try Imagen AI (2 free culling projects) ↗",
+        "text": "Try Imagen AI (2 free culling projects)",
         "href": "/go/imagen?to=trial",
         "ext": true
       },
