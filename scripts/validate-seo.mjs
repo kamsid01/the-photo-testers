@@ -408,7 +408,14 @@ for (const loc of locs) {
   const slug = path.replace(/^\//, '');
   const artMeta = publishedArticles.find((a) => a.slug === slug);
   if (artMeta) {
-    // I.4: One check date per page in disclosure/header
+    // I.4 + Round 6: One check date per page across header, At a glance ("Date checked"), Pricing at a glance ("Checked"), and sidebar/About ("Pricing checked")
+    const foundCheckDates = new Set();
+    for (const dm of plainText.matchAll(/\b(?:Last verified|Date checked|Pricing checked|Checked)\s+(\d{1,2}\s+[A-Z][a-z]{2}\s+202\d)\b/g)) {
+      foundCheckDates.add(dm[1]);
+    }
+    if (foundCheckDates.size > 1) {
+      failures.push(`${path}: multiple differing check dates on page (${[...foundCheckDates].join(' vs ')})`);
+    }
     const headerM = html.match(/<header[\s\S]*?<\/header>/i);
     if (headerM) {
       const headerText = stripTags(headerM[0]);

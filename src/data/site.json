@@ -289,8 +289,8 @@
       "type": "review",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
-      "updated": "2026-12-09",
-      "checked": "2026-12-09",
+      "updated": "2026-12-15",
+      "checked": "2026-12-15",
       "read": 6,
       "img": "/assets/thumbs/narrative-select-review.webp",
       "evidence": "research",
@@ -324,7 +324,7 @@
           "Top tier for high-volume culling and editing studios"
         ]
       ],
-      "pricingNote": "Verified on narrative.so/pricing on 9 Dec 2026. Note: Narrative no longer sells a \"Pro\" plan; current tiers are Lite, Standard, Premium, and Ultra."
+      "pricingNote": "Verified on narrative.so/pricing on 15 Dec 2026. Note: Narrative no longer sells a \"Pro\" plan; current tiers are Lite, Standard, Premium, and Ultra."
     },
     {
       "slug": "shootproof-alternatives",
@@ -672,7 +672,7 @@
       "img": "/assets/imagen-ai-review-home-page-1536x994.webp",
       "imgCaption": "Imagen's editing workspace, as published by the vendor.",
       "evidence": "research",
-      "checked": "2026-12-09",
+      "checked": "2026-12-15",
       "bylinePlaceholder": true,
       "alts": [
         "aftershoot-review",
@@ -697,7 +697,7 @@
         ]
       ],
       "pricingNote": "Pay-as-you-go ($7/mo min) or flat Limitless ($129/mo annual). 1,000 free test credits.",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "verdict": {
         "headline": "Imagen AI is the strongest AI editor for photographers who live in Lightroom Classic and care most about editing quality and consistency. It learns your style from your past catalogs and applies it across a whole gallery, with skin tones that reviewers single out as its standout strength.",
         "bestFor": "Wedding and portrait photographers with a consistent editing style who want automated edits that closely reflect their own signature look.",
