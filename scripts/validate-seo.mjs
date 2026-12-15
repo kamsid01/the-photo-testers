@@ -408,10 +408,25 @@ for (const loc of locs) {
   const slug = path.replace(/^\//, '');
   const artMeta = publishedArticles.find((a) => a.slug === slug);
   if (artMeta) {
-    // I.4 + Round 6: One check date per page across header, At a glance ("Date checked"), Pricing at a glance ("Checked"), and sidebar/About ("Pricing checked")
+    // I.4 + Round 6 + Follow-up: One check date per page across header, At a glance, Pricing at a glance, sidebar/About, AND in-text month-name check dates
     const foundCheckDates = new Set();
-    for (const dm of plainText.matchAll(/\b(?:Last verified|Date checked|Pricing checked|Checked)\s+(\d{1,2}\s+[A-Z][a-z]{2}\s+202\d)\b/g)) {
-      foundCheckDates.add(dm[1]);
+    const normDate = (d, mon, y) => `${Number(d)} ${mon.slice(0, 3).charAt(0).toUpperCase() + mon.slice(1, 3).toLowerCase()} ${y}`;
+    for (const dm of plainText.matchAll(/\b(?:Last verified|Date checked|Pricing checked|Checked)\s+(\d{1,2})\s+([A-Z][a-z]{2})\s+(202\d)\b/g)) {
+      foundCheckDates.add(normDate(dm[1], dm[2], dm[3]));
+    }
+    const FULL_MON = '(?:January|February|March|April|May|June|July|August|September|October|November|December)';
+    // Check in-text check dates like "verified November 12, 2026", "checked 9 December 2026", "verified November 2026"
+    for (const dm of plainText.matchAll(new RegExp(`\\b(?:verified|checked|as of)\\s+(?:on\\s+)?(?:(\\d{1,2})\\s+(${FULL_MON})\\s+(202\\d)|(${FULL_MON})\\s+(\\d{1,2}),?\\s+(202\\d)|(${FULL_MON})\\s+(202\\d))\\b`, 'gi'))) {
+      const ctx = plainText.slice(Math.max(0, dm.index - 50), dm.index + dm[0].length + 40);
+      if (/withdrawn|ProVideo Coalition|debuted|MODE|launch coverage/i.test(ctx)) continue;
+      if (dm[1] && dm[2] && dm[3]) {
+        foundCheckDates.add(normDate(dm[1], dm[2], dm[3]));
+      } else if (dm[4] && dm[5] && dm[6]) {
+        foundCheckDates.add(normDate(dm[5], dm[4], dm[6]));
+      } else if (dm[7] && dm[8]) {
+        // Month-only check date (e.g. "verified November 2026") — flag if page has an exact day date
+        foundCheckDates.add(`${dm[7].slice(0, 3)} ${dm[8]}`);
+      }
     }
     if (foundCheckDates.size > 1) {
       failures.push(`${path}: multiple differing check dates on page (${[...foundCheckDates].join(' vs ')})`);
