@@ -241,6 +241,17 @@ export const vendors: Record<string, Vendor> = {
           fetchedAt: '2026-12-15T07:46:19.000Z',
         },
       },
+      {
+        key: 'current_product_name',
+        value: 'The app is now called Narrative (Narrative Select is its earlier name; Narrative Cull and Narrative Edit were earlier feature-area names, never separate products; Narrative Publish is a separate blogging product).',
+        sourceUrl: 'https://narrative.so/pricing',
+        confirmed: true,
+        evidence: {
+          quote: 'Both names point to the same software. The app is called Narrative. Narrative Select (Select + Edit) is the earlier name ... Narrative Publish is a different product.',
+          url: 'https://narrative.so/pricing',
+          fetchedAt: '2026-12-15T07:58:22.000Z',
+        },
+      },
     ],
     processing: {
       where: 'local',
@@ -500,6 +511,17 @@ export const vendors: Record<string, Vendor> = {
           quote: 'At least 2,000 edited photos in the same style and with the same camera profile (per Imagen Help Centre, 15 Dec 2026).',
           url: 'https://support.imagen-ai.com/hc/en-us/articles/4446646190097',
           fetchedAt: '2026-12-15T07:46:19.000Z',
+        },
+      },
+      {
+        key: 'builtin_editor_and_export',
+        value: 'Includes a built-in editor and direct export/client delivery; AI Profile edits carry over to Lightroom as XMP data while manual edits in Imagen stay in Imagen.',
+        sourceUrl: 'https://imagen-ai.com/valuable-tips/narrative-select-vs-imagen/',
+        confirmed: true,
+        evidence: {
+          quote: 'Deliver: Send finished files straight to your client or export to a folder; AI Profile and AI-tool edits carry over to Lightroom as XMP data, while manual edits made inside Imagen\'s own editor stay in Imagen.',
+          url: 'https://imagen-ai.com/valuable-tips/narrative-select-vs-imagen/',
+          fetchedAt: '2026-12-15T07:58:22.000Z',
         },
       },
     ],

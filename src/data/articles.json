@@ -29251,7 +29251,7 @@
             "b": true
           },
           {
-            "t": "Choose Narrative if culling is where you lose your evenings and you want to stay in control of every pick: it runs on your own computer and costs a flat $10 to $60 a month on yearly billing. Choose Imagen AI if editing is the bottleneck and you live in Lightroom Classic: it edits in the cloud from $0.05 a photo, or $129 a month for unlimited use. Many people searching \"Narrative AI\" mean Narrative Select, the culling app; the same company's AI editing is included in its Standard plan and above."
+            "t": "Choose Narrative if culling is where you lose your evenings and you want to stay in control of every pick: it runs on your own computer and costs a flat $10 to $60 a month on yearly billing. Choose Imagen AI if editing is the bottleneck and you live in Lightroom Classic: it edits in the cloud from $0.05 a photo, or $129 a month for unlimited use. \"Narrative AI\" and \"Narrative Select\" are the same product: the app is now simply called Narrative, Narrative Select is its earlier name, and it covers both AI-assisted culling and AI editing (AI presets start on the Standard plan)."
           }
         ],
         "cls": ""
@@ -29496,7 +29496,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Each company sells two jobs under one login. Narrative Select handles the cull. Narrative's AI editing, which has its own Edit page on narrative.so and which this article calls Narrative Edit, handles the grade. Imagen has the same split: AI Culling, and editing with AI Profiles."
+            "t": "Each company sells two jobs in one app. Narrative covers AI-assisted culling and 1-click AI editing; Narrative Select is the app's earlier name, and Narrative says \"Narrative Cull\" and \"Narrative Edit\" were earlier names for those two feature areas, never separate products. Imagen has the same split: AI Culling, and editing with AI Profiles."
           }
         ],
         "cls": ""
@@ -29622,7 +29622,7 @@
             "b": true
           },
           {
-            "t": " keeps you in the driving seat. Its culling tools include the Close-ups Panel, Eye and Focus Assessments, Scenes View with Image Rank, AI First Pass and a Survey Mode for comparing frames. Narrative says culling and AI assessments run locally, and photos stay on your machine unless you use a feature that needs an upload. Selects ship to Lightroom Classic on Mac and Windows; shipping to Lightroom CC, Photoshop and Capture One is Mac-only for now. A few features, including People Filter and Key Element Detection, are also Mac-first. Our "
+            "t": " keeps you in the driving seat. Its culling tools include the Close-ups Panel, Eye and Focus Assessments, Scenes View with Image Rank, AI First Pass and a Survey Mode for comparing frames. Narrative says culling and AI assessments run locally, and photos stay on your machine unless you use a feature that needs an upload. Selects ship to Lightroom Classic on Mac and Windows; shipping to Lightroom CC, Photoshop and Capture One is Mac-only for now. Key-element Close-ups also need a Mac running macOS 14 or later. Our "
           },
           {
             "t": "Narrative Select review",
@@ -29655,7 +29655,7 @@
             "b": true
           },
           {
-            "t": " Both tools deal with near-identical frames by grouping them, then helping you pick one. Narrative calls the groups Scenes, which it describes as similar photos from the same moment, and ranks every image in a scene by sharpness. Its AI First Pass then labels each photo from best in scene to undesirable and shows the reason. Imagen groups similar images too, and lets you set the grouping criteria and how alike photos must be. Its face recognition is described as detecting subjects and duplicates. For more options, see our guide to the "
+            "t": " Both tools deal with near-identical frames by grouping them, then helping you pick one. Narrative calls the groups Scenes, which it describes as similar photos from the same moment. Its AI First Pass ranks each photo within its scene, from best in scene to undesirable, and shows the reason. Imagen groups similar images too, and lets you set the grouping criteria and how alike photos must be. Its face recognition is described as detecting subjects and duplicates. For more options, see our guide to the "
           },
           {
             "t": "best photo culling software",
@@ -29689,7 +29689,7 @@
             "b": true
           },
           {
-            "t": " includes unlimited AI editing from the Standard plan, using Narrative AI Presets and presets from its Marketplace. To edit in your own style you need Premium, which adds Personal AI Presets (one colour and one black-and-white) plus AI straightening. Ultra raises that to five of each. Applying AI preset edits requires Lightroom Classic or Lightroom CC, and training a personal preset requires Lightroom Classic and uploads your edited images."
+            "t": " includes unlimited AI editing from the Standard plan, using Narrative AI Presets and presets from its Marketplace. To edit in your own style you need Premium, which adds Personal AI Presets (one colour and one black-and-white) plus AI straightening. Ultra raises that to five of each. AI preset edits apply when you ship to Lightroom Classic, Lightroom CC or, on Mac, Photoshop, and training a personal preset uploads at least 1,500 of your edited images."
           }
         ],
         "cls": ""
@@ -29745,7 +29745,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Both tools treat Lightroom as the place where the work is finished, so neither replaces it."
+            "t": "Narrative hands your selects to Lightroom and does not replace it. Imagen is built around Lightroom Classic too, but it now also has its own built-in editor and can export or deliver straight from Imagen."
           }
         ],
         "cls": ""
@@ -29796,12 +29796,12 @@
             ],
             [
               {
-                "t": "Applied when you ship to Lightroom Classic or Lightroom CC"
+                "t": "Applied when you ship to Lightroom Classic, Lightroom CC or, on Mac, Photoshop"
               }
             ],
             [
               {
-                "t": "Written back to your Lightroom Classic catalog as slider settings, which Imagen describes as non-destructive"
+                "t": "Carried over to Lightroom as XMP data; manual edits made in Imagen's own editor stay in Imagen"
               }
             ]
           ],
@@ -29835,7 +29835,7 @@
             ],
             [
               {
-                "t": "Export and delivery tools are included on both Imagen plans"
+                "t": "Export to Lightroom or a folder, or deliver to clients directly from Imagen"
               }
             ]
           ]
@@ -29845,7 +29845,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "If your work lives in Capture One, neither is a clean fit: Narrative ships there on Mac without its AI edits, and Imagen's own material describes Capture One support as limited."
+            "t": "If your work lives in Capture One, neither is a clean fit: Narrative ships there on Mac without its AI edits, and the apps Imagen lists are Adobe's."
           }
         ],
         "cls": ""
@@ -30074,7 +30074,7 @@
             "b": true
           },
           {
-            "t": " Open the Lightroom Classic catalog in the Imagen app and run AI culling. It groups and rates the frames, and its kiss recognition exists because, as Imagen puts it, some closed eyes are still keepers. If the contract promises a set number of images, Cull to Exact Number selects to that count. Send the picks for editing with your Personal AI Profile, and the edits come back to the catalog."
+            "t": " Open the Lightroom Classic catalog in the Imagen app and run AI culling. It groups and rates the frames, and its kiss recognition exists because, as Imagen puts it, some closed eyes are still keepers. If the contract promises a set number of images, Cull to Exact Number selects to that count. Send the picks for editing with your Personal AI Profile; the AI edits carry over to Lightroom, or you can export straight from Imagen."
           }
         ],
         "cls": ""
@@ -30348,7 +30348,7 @@
           ],
           [
             {
-              "t": "People Filter, Key Element Detection and HEIC support are Mac-first; HEIC files are not supported on Windows yet."
+              "t": "Key-element Close-ups need a Mac running macOS 14 or later."
             }
           ],
           [
@@ -30551,7 +30551,7 @@
             "b": true
           },
           {
-            "t": "Narrative is the company and Narrative Select is its culling app. \"Narrative AI\" is how many photographers refer to the AI culling and AI editing features sold in the same subscription."
+            "t": "Yes. The app is now simply called Narrative, and Narrative Select is its earlier name. It is one app covering AI-assisted culling and AI editing, which is what people usually mean by \"Narrative AI\". Narrative Publish, the blogging tool, is a separate product."
           }
         ],
         "cls": ""
