@@ -119,6 +119,38 @@
   ],
   "articles": [
     {
+      "slug": "narrative-select-vs-imagen-ai",
+      "type": "comparison",
+      "cat": "ai-culling-editing",
+      "date": "2026-12-15",
+      "updated": "2026-12-15",
+      "checked": "2026-12-15",
+      "evidence": "research",
+      "draft": false,
+      "short": "Narrative AI vs Imagen AI",
+      "metaTitle": "Narrative AI vs Imagen AI (2026): Culling & Editing",
+      "metaDescription": "Narrative Select vs Imagen AI compared on 2026 prices: local assisted culling from $10/mo against cloud editing from $0.05 a photo. See which fits you.",
+      "img": "/assets/thumbs/narrative-select-vs-imagen-ai.webp",
+      "summary": "Compare Narrative Select ($10–$60/mo yearly, local assisted culling) against Imagen AI ($0.05/photo or $129/mo yearly Limitless, cloud editing) with worked annual cost crossovers.",
+      "vs": [
+        "Narrative Select",
+        "Imagen AI"
+      ],
+      "chooseIf": [
+        {
+          "name": "Narrative Select",
+          "text": "Culling is where you lose your evenings, you want to keep files local on your computer, or you edit enough volume that flat $480/yr Premium beats per-photo billing.",
+          "href": "/narrative-select-review"
+        },
+        {
+          "name": "Imagen AI",
+          "text": "Editing is the bottleneck, you live in Lightroom Classic, and your annual volume fits pay-as-you-go ($0.05/photo) or justifies Limitless ($129/mo yearly).",
+          "href": "/imagen-ai-review"
+        }
+      ],
+      "pricingAssumption": "Narrative Select USD prices checked on narrative.so/pricing (15 Dec 2026); Imagen AI USD prices checked on imagen-ai.com/pricing (15 Dec 2026)."
+    },
+    {
       "slug": "pixieset-review",
       "title": "Pixieset Review (2026): Client Galleries, Studio & Pricing",
       "metaTitle": "Pixieset Review (2026): Galleries, Storage & Pricing",
@@ -257,8 +289,8 @@
       "type": "review",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
-      "updated": "2026-12-09",
-      "checked": "2026-12-09",
+      "updated": "2026-12-15",
+      "checked": "2026-12-15",
       "read": 6,
       "img": "/assets/thumbs/narrative-select-review.webp",
       "evidence": "research",
@@ -292,7 +324,7 @@
           "Top tier for high-volume culling and editing studios"
         ]
       ],
-      "pricingNote": "Verified on narrative.so/pricing on 9 Dec 2026. Note: Narrative no longer sells a \"Pro\" plan; current tiers are Lite, Standard, Premium, and Ultra."
+      "pricingNote": "Verified on narrative.so/pricing on 15 Dec 2026. Note: Narrative no longer sells a \"Pro\" plan; current tiers are Lite, Standard, Premium, and Ultra."
     },
     {
       "slug": "shootproof-alternatives",
@@ -505,7 +537,7 @@
         "Aftershoot",
         "Evoto"
       ],
-      "summary": "Aftershoot vs Evoto compared on verified November 2026 US pricing, flat fee vs credits, retouching controls, culling, and cloud vs local processing, with worked cost examples at two volumes.",
+      "summary": "Aftershoot vs Evoto compared on verified 9 Dec 2026 US pricing, flat fee vs credits, retouching controls, culling, and cloud vs local processing, with worked cost examples at two volumes.",
       "evidence": "research",
       "pull": null,
       "chooseIf": [
@@ -640,7 +672,7 @@
       "img": "/assets/imagen-ai-review-home-page-1536x994.webp",
       "imgCaption": "Imagen's editing workspace, as published by the vendor.",
       "evidence": "research",
-      "checked": "2026-12-09",
+      "checked": "2026-12-15",
       "bylinePlaceholder": true,
       "alts": [
         "aftershoot-review",
@@ -664,8 +696,8 @@
           "Crop, Straighten, Subject Mask, Smooth Skin"
         ]
       ],
-      "pricingNote": "Pay-as-you-go ($7/mo min) or flat Limitless ($129/mo annual). 1,000 free test credits.",
-      "updated": "2026-12-09",
+      "pricingNote": "Pay-as-you-go ($7/mo min) or flat Limitless ($129/mo annual). Free trial edits (number not published) + 2 free AI culling projects.",
+      "updated": "2026-12-15",
       "verdict": {
         "headline": "Imagen AI is the strongest AI editor for photographers who live in Lightroom Classic and care most about editing quality and consistency. It learns your style from your past catalogs and applies it across a whole gallery, with skin tones that reviewers single out as its standout strength.",
         "bestFor": "Wedding and portrait photographers with a consistent editing style who want automated edits that closely reflect their own signature look.",

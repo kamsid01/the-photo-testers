@@ -23,6 +23,8 @@ const RAW_LINK_RULES: LinkRule[] = [
   { phrase: 'FilterPixel alternatives', href: '/filterpixel-alternatives' },
   { phrase: 'Narrative Select alternatives', href: '/narrative-select-alternatives' },
   { phrase: 'Narrative Select vs Aftershoot', href: '/narrative-select-vs-aftershoot' },
+  { phrase: 'Narrative Select vs Imagen AI', href: '/narrative-select-vs-imagen-ai' },
+  { phrase: 'Narrative AI vs Imagen AI', href: '/narrative-select-vs-imagen-ai' },
   { phrase: 'Narrative Select vs Photo Mechanic', href: '/narrative-select-vs-photo-mechanic' },
   { phrase: 'Photo Mechanic alternatives', href: '/photo-mechanic-alternatives' },
   { phrase: 'Imagen AI alternatives', href: '/imagen-ai-alternatives' },

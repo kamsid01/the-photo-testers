@@ -312,7 +312,7 @@ export function EditingCostComparison() {
                 ' At very low volume, Imagen’s $7/month ($84/year) minimum base fee sets the floor (unused balance rolls over as export credit).'}
             </p>
             <p className="m-0 text-[13px] text-[#60645F]">
-              Sources verified {EDITING_PRICING_CHECKED}:{' '}
+              Pricing checked {EDITING_PRICING_CHECKED}:{' '}
               <a
                 href={AFTERSHOOT_PRICING_URL}
                 target="_blank"
