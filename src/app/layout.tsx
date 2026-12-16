@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { preload } from "react-dom";
 import "./globals.css";
 import { SiteChrome } from "@/components/SiteChrome";
 import { Footer } from "@/components/Footer";
@@ -44,6 +45,17 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  preload('/fonts/2da0d432-7faf-4eac-90d8-d804fcb5ad52.woff2', {
+    as: 'font',
+    type: 'font/woff2',
+    crossOrigin: 'anonymous',
+  });
+  preload('/fonts/bd08ea00-8ed2-4ad2-adfb-39dacf0ce791.woff2', {
+    as: 'font',
+    type: 'font/woff2',
+    crossOrigin: 'anonymous',
+  });
+
   return (
     <html lang="en">
       <body

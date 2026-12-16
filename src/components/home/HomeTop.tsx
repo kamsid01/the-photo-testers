@@ -12,44 +12,45 @@ export function HomeHero() {
       style={{
         maxWidth: '1280px',
         margin: '0 auto',
-        padding: 'clamp(36px,6vw,72px) clamp(16px,4vw,40px) clamp(40px,6vw,72px)',
+        padding: 'clamp(20px,5vw,72px) clamp(16px,4vw,40px) clamp(32px,5vw,72px)',
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,420px),1fr))',
-        gap: 'clamp(32px,5vw,72px)',
+        gap: 'clamp(24px,4vw,72px)',
         alignItems: 'end',
       }}
     >
       <div style={{ maxWidth: '560px', paddingBottom: '8px' }}>
-        <p style={{ margin: '0 0 20px', fontSize: '14px', fontWeight: 600, color: '#3159D7', letterSpacing: '.02em' }}>
+        <p style={{ margin: '0 0 12px', fontSize: '14px', fontWeight: 600, color: '#3159D7', letterSpacing: '.02em' }}>
           The photographer’s software field guide
         </p>
         <h1
           id="home-title"
-          style={{ margin: '0 0 14px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(36px,4.2vw,54px)', lineHeight: 1.06, letterSpacing: '-0.02em', textWrap: 'balance' }}
+          style={{ margin: '0 0 12px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(30px,4.2vw,54px)', lineHeight: 1.06, letterSpacing: '-0.02em', textWrap: 'balance' }}
         >
           Photography software reviews and comparisons for working photographers
         </h1>
-        <p style={{ margin: '0 0 14px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(20px,1.8vw,24px)', lineHeight: 1.3, color: '#20221F' }}>
+        <p style={{ margin: '0 0 12px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(19px,1.8vw,24px)', lineHeight: 1.3, color: '#20221F' }}>
           Better software decisions. More time behind the camera.
         </p>
-        <p style={{ margin: '0 0 30px', fontSize: 'clamp(17px,1.4vw,19px)', lineHeight: 1.55, color: '#4A4E49', maxWidth: '30em', textWrap: 'pretty' }}>
+        <p style={{ margin: '0 0 22px', fontSize: 'clamp(16px,1.4vw,19px)', lineHeight: 1.55, color: '#4A4E49', maxWidth: '30em', textWrap: 'pretty' }}>
           Independent reviews, practical comparisons, and useful tools for choosing the software that fits your photography business.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
-          <Link href="/blog" className="pt-hover-btn-primary" style={btnPrimary}>Explore reviews</Link>
-          <Link href="/tools" className="pt-hover-border-ink" style={btnSecondary}>Try the free tools</Link>
+          <Link href="/blog" prefetch={false} className="pt-hover-btn-primary" style={btnPrimary}>Explore reviews</Link>
+          <Link href="/tools" prefetch={false} className="pt-hover-border-ink" style={btnSecondary}>Try the free tools</Link>
         </div>
       </div>
 
       <article style={{ minWidth: 0 }}>
-        <Link href={lead.href} style={{ display: 'block', textDecoration: 'none', color: '#20221F' }}>
+        <Link href={lead.href} prefetch={false} aria-label={`Read ${lead.title}`} style={{ display: 'block', textDecoration: 'none', color: '#20221F' }}>
           <figure style={{ margin: '0 0 18px', background: '#1B1C1A', borderRadius: '4px', overflow: 'hidden', aspectRatio: '4/3', border: '1px solid #DFE2DB', position: 'relative' }}>
             <Image
               src="/assets/hero-camera-laptop.webp"
               alt="A mirrorless camera with a large lens beside an open laptop showing a grid of landscape and still-life photos, on a sunlit desk by a window"
               width={1448}
               height={1086}
-              sizes="(max-width: 768px) 100vw, 336px"
+              sizes="(max-width: 975px) calc(100vw - 32px), (max-width: 1280px) 46vw, 565px"
+              quality={75}
               priority
               fetchPriority="high"
               style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '55% 50%', display: 'block' }}
@@ -62,7 +63,7 @@ export function HomeHero() {
           <span>Updated {lead.updatedDateLabel || lead.dateLabel}</span>
         </div>
         <h2 style={{ margin: '0 0 10px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(26px,2.4vw,32px)', lineHeight: 1.15, letterSpacing: '-0.01em' }}>
-          <Link href={lead.href} className="pt-hover-blue" style={{ color: '#20221F', textDecoration: 'none' }}>{lead.title}</Link>
+          <Link href={lead.href} prefetch={false} className="pt-hover-blue" style={{ color: '#20221F', textDecoration: 'none' }}>{lead.title}</Link>
         </h2>
         <p style={{ margin: '0 0 12px', fontSize: '16px', lineHeight: 1.55, color: '#4A4E49', maxWidth: '40em' }}>
           Flat pricing, offline processing, and the culling that makes it worth buying. Plus the human review pass it still needs, and who should look at Imagen or Narrative instead.
@@ -92,7 +93,7 @@ export function HomeInside() {
         <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,170px),1fr))', gap: '28px 20px' }}>
           {SHOTS.map((s) => (
             <li key={s.name} style={{ minWidth: 0 }}>
-              <Link href={s.href} className="pt-hover-blue" style={{ display: 'block', textDecoration: 'none', color: '#20221F' }}>
+              <Link href={s.href} prefetch={false} className="pt-hover-blue" style={{ display: 'block', textDecoration: 'none', color: '#20221F' }}>
                 <span style={{ display: 'block', aspectRatio: '4/3', borderRadius: '3px', overflow: 'hidden', border: '1px solid #DFE2DB', background: '#F3F2EE', marginBottom: '10px' }}>
                   <Image
                     src={s.src}

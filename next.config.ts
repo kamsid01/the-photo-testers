@@ -27,6 +27,16 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Cache self-hosted fonts immutably for 1 year
+        source: '/fonts/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
         // Cache raw /assets/* files for 30 days with SWR (Fix 1.3)
         source: '/assets/:path*',
         headers: [

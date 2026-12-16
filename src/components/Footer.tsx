@@ -98,7 +98,7 @@ export function Footer() {
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
               {site.navCategories.map((c) => (
                 <li key={c.slug}>
-                  <Link
+                  <Link prefetch={false}
                     href={c.href}
                     className="pt-hover-blue pt-hover-light-underline"
                     style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -108,7 +108,7 @@ export function Footer() {
                 </li>
               ))}
               <li style={{ marginTop: '6px', paddingTop: '8px', borderTop: '1px solid #DFE2DB' }}>
-                <Link
+                <Link prefetch={false}
                   href="/best-crm-wedding-photographers"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '14.5px' }}
@@ -117,7 +117,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/best-client-gallery-software"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '14.5px' }}
@@ -126,7 +126,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/best-ai-culling-editing-software"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '14.5px' }}
@@ -152,7 +152,7 @@ export function Footer() {
             </h2>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/tools/pricing-calculator"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -161,7 +161,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/tools/culling-tool-finder"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -170,7 +170,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/tools/gallery-cost-calculator"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -179,7 +179,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/tools"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -205,7 +205,7 @@ export function Footer() {
             </h2>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/blog"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -214,7 +214,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/how-we-review"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -223,7 +223,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/about"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -232,7 +232,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/contact"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -258,7 +258,7 @@ export function Footer() {
             </h2>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/privacy"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -267,7 +267,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/terms"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -276,7 +276,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/cookies"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -285,7 +285,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/legal"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -294,7 +294,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/affiliate-disclosure"
                   className="pt-hover-blue pt-hover-light-underline"
                   style={{ color: '#20221F', textDecoration: 'none', fontSize: '15px' }}
@@ -324,7 +324,7 @@ export function Footer() {
         >
           <p style={{ margin: 0, maxWidth: '60em' }}>
             © 2026 The Photo Testers. Some links on this site are affiliate links. They never decide our recommendations.{' '}
-            <Link href="/affiliate-disclosure">Read the disclosure</Link>.
+            <Link prefetch={false} href="/affiliate-disclosure">Read the disclosure</Link>.
           </p>
         </div>
       </div>

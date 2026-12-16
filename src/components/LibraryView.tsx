@@ -317,7 +317,7 @@ export function LibraryView() {
           </fieldset>
 
           <p style={{ margin: 0, fontSize: '14px', lineHeight: 1.5, color: '#60645F' }}>
-            Looking for something else? <Link href="/contact?topic=suggestion">Suggest a tool</Link>.
+            Looking for something else? <Link prefetch={false} href="/contact?topic=suggestion">Suggest a tool</Link>.
           </p>
         </div>
 
@@ -415,7 +415,7 @@ export function LibraryView() {
                         lineHeight: 1.3,
                       }}
                     >
-                      <Link
+                      <Link prefetch={false}
                         href={a.href}
                         className="pt-hover-blue"
                         style={{ color: '#20221F', textDecoration: 'none' }}
@@ -488,7 +488,7 @@ export function LibraryView() {
                 >
                   Reset filters and search
                 </button>
-                <Link
+                <Link prefetch={false}
                   href="/contact?topic=suggestion"
                   style={{
                     display: 'inline-flex',

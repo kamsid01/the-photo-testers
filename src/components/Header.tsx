@@ -175,7 +175,7 @@ export function Header() {
             gap: 'clamp(8px, 2vw, 24px)',
           }}
         >
-          <Link
+          <Link prefetch={false}
             href="/"
             aria-label="The Photo Testers home"
             style={{
@@ -230,7 +230,7 @@ export function Header() {
               height: '68px',
             }}
           >
-            <Link
+            <Link prefetch={false}
               href="/blog"
               aria-current={isBlog ? 'page' : undefined}
               className="pt-hover-blue"
@@ -334,7 +334,7 @@ export function Header() {
                   >
                     {site.navCategories.map((c) => (
                       <li key={c.slug}>
-                        <Link
+                        <Link prefetch={false}
                           href={c.href}
                           onClick={closeAll}
                           className="pt-hover-row"
@@ -378,7 +378,7 @@ export function Header() {
               )}
             </div>
 
-            <Link
+            <Link prefetch={false}
               href="/tools"
               aria-current={p === '/tools' ? 'page' : undefined}
               className="pt-hover-blue"
@@ -397,7 +397,7 @@ export function Header() {
               Free Tools
             </Link>
 
-            <Link
+            <Link prefetch={false}
               href="/how-we-review"
               aria-current={isHow ? 'page' : undefined}
               className="pt-hover-blue"
@@ -608,7 +608,7 @@ export function Header() {
                   <ul style={{ listStyle: 'none', margin: 0, padding: 0, borderTop: '1px solid #DFE2DB' }}>
                     {searchResults.map((a) => (
                       <li key={a.slug} style={{ borderBottom: '1px solid #DFE2DB' }}>
-                        <Link
+                        <Link prefetch={false}
                           href={a.href}
                           onClick={closeAll}
                           className="pt-hover-blue"
@@ -632,7 +632,7 @@ export function Header() {
                   {results.length === 0 && (
                     <div style={{ padding: '16px 0 0', fontSize: '15px', color: '#20221F' }}>
                       No article titles or summaries match. Try a product name, or{' '}
-                      <Link href="/blog" onClick={closeAll}>
+                      <Link prefetch={false} href="/blog" onClick={closeAll}>
                         browse the full library
                       </Link>
                       .
@@ -658,7 +658,7 @@ export function Header() {
             }}
           >
             <div style={{ padding: '8px clamp(16px,4vw,40px) 24px' }}>
-              <Link
+              <Link prefetch={false}
                 href="/blog"
                 onClick={closeAll}
                 style={{
@@ -686,7 +686,7 @@ export function Header() {
                 Categories
               </p>
               {site.navCategories.map((c) => (
-                <Link
+                <Link prefetch={false}
                   key={c.slug}
                   href={c.href}
                   onClick={closeAll}
@@ -705,7 +705,7 @@ export function Header() {
                   <span style={{ fontSize: '14px', color: c.statusColor }}>{c.statusLabel}</span>
                 </Link>
               ))}
-              <Link
+              <Link prefetch={false}
                 href="/tools"
                 onClick={closeAll}
                 style={{
@@ -721,7 +721,7 @@ export function Header() {
               >
                 Free Tools
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/how-we-review"
                 onClick={closeAll}
                 style={{
@@ -736,7 +736,7 @@ export function Header() {
               >
                 How We Review
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/about"
                 onClick={closeAll}
                 style={{
@@ -750,7 +750,7 @@ export function Header() {
               >
                 About
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/contact"
                 onClick={closeAll}
                 style={{

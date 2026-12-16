@@ -60,14 +60,14 @@ export function HomeCompare() {
             <h2 id="h-compare" style={{ ...h2Serif, color: '#FFFFFF' }}>Compare before you commit</h2>
             <p style={{ ...lede, color: '#C9CBC5' }}>Head-to-heads for the decisions photographers ask about most, with a quick answer up top.</p>
           </div>
-          <Link href="/blog?type=comparison" style={{ color: '#FFFFFF', fontWeight: 600, fontSize: '15px' }}>
+          <Link prefetch={false} href="/blog?type=comparison" style={{ color: '#FFFFFF', fontWeight: 600, fontSize: '15px' }}>
             All comparisons
           </Link>
         </div>
         <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,320px),1fr))', gap: '40px 32px' }}>
           {comparisons.map((c) => (
             <li key={c.slug} style={{ minWidth: 0, display: 'flex', flexDirection: 'column' }}>
-              <Link href={c.href} tabIndex={-1} aria-hidden="true" style={{ display: 'grid', gridTemplateColumns: c.cols, gap: '3px', marginBottom: '20px' }}>
+              <Link prefetch={false} href={c.href} tabIndex={-1} aria-hidden="true" style={{ display: 'grid', gridTemplateColumns: c.cols, gap: '3px', marginBottom: '20px' }}>
                 {c.shots.map((s, idx) => (
                   <Image
                     key={idx}
@@ -100,7 +100,7 @@ export function HomeCompare() {
               <p style={{ margin: '0 0 14px', fontSize: '15px', lineHeight: 1.55, color: '#C9CBC5' }}>{c.decision}</p>
               <p style={{ margin: 'auto 0 0', paddingTop: '14px', borderTop: '1px solid #3A3C38', fontSize: '14px', color: '#A7AAA3', display: 'flex', justifyContent: 'space-between', gap: '12px' }}>
                 <span>{c.catName} · Checked {c.checked}</span>
-                <Link href={c.href} style={{ color: '#FFFFFF', fontWeight: 600 }} aria-label={c.readLabel}>Read</Link>
+                <Link prefetch={false} href={c.href} style={{ color: '#FFFFFF', fontWeight: 600 }} aria-label={c.readLabel}>Read</Link>
               </p>
             </li>
           ))}
@@ -123,7 +123,7 @@ export function HomeTools() {
             <h2 id="h-tools" style={h2Serif}>Free tools for your numbers</h2>
             <p style={{ ...lede, maxWidth: '38em' }}>Enter your own workflow figures. Each tool explains its assumptions and runs entirely in your browser.</p>
           </div>
-          <Link href="/tools" style={linkStrong}>All tools</Link>
+          <Link prefetch={false} href="/tools" style={linkStrong}>All tools</Link>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,320px),1fr))', gap: '24px' }}>
           {/* Pricing Calculator card */}
@@ -141,7 +141,7 @@ export function HomeTools() {
                 <div><dt style={{ display: 'inline', fontWeight: 600 }}>You learn: </dt><dd style={{ display: 'inline', margin: 0, color: '#4A4E49' }}>the price per shoot that covers them, and your real hourly rate.</dd></div>
                 <div><dt style={{ display: 'inline', fontWeight: 600 }}>Why: </dt><dd style={{ display: 'inline', margin: 0, color: '#4A4E49' }}>editing, admin, and travel hours are easy to leave out of a price.</dd></div>
               </dl>
-              <Link href="/tools/pricing-calculator" style={{ marginTop: 'auto', fontWeight: 600, fontSize: '15px' }}>Open the calculator</Link>
+              <Link prefetch={false} href="/tools/pricing-calculator" style={{ marginTop: 'auto', fontWeight: 600, fontSize: '15px' }}>Open the calculator</Link>
             </div>
           </article>
 
@@ -164,7 +164,7 @@ export function HomeTools() {
                 <div><dt style={{ display: 'inline', fontWeight: 600 }}>You learn: </dt><dd style={{ display: 'inline', margin: 0, color: '#4A4E49' }}>a suggested starting point, a runner-up, and the main tradeoff.</dd></div>
                 <div><dt style={{ display: 'inline', fontWeight: 600 }}>Why: </dt><dd style={{ display: 'inline', margin: 0, color: '#4A4E49' }}>it narrows seven tools to the two worth trialing first.</dd></div>
               </dl>
-              <Link href="/tools/culling-tool-finder" style={{ marginTop: 'auto', fontWeight: 600, fontSize: '15px' }}>Take the five questions</Link>
+              <Link prefetch={false} href="/tools/culling-tool-finder" style={{ marginTop: 'auto', fontWeight: 600, fontSize: '15px' }}>Take the five questions</Link>
             </div>
           </article>
 
@@ -185,7 +185,7 @@ export function HomeTools() {
                 <div><dt style={{ display: 'inline', fontWeight: 600 }}>You learn: </dt><dd style={{ display: 'inline', margin: 0, color: '#4A4E49' }}>the plan you would need on six platforms, and what it costs.</dd></div>
                 <div><dt style={{ display: 'inline', fontWeight: 600 }}>Why: </dt><dd style={{ display: 'inline', margin: 0, color: '#4A4E49' }}>entry prices rarely match the plan your real volume needs.</dd></div>
               </dl>
-              <Link href="/tools/gallery-cost-calculator" style={{ marginTop: 'auto', fontWeight: 600, fontSize: '15px' }}>Compare gallery costs</Link>
+              <Link prefetch={false} href="/tools/gallery-cost-calculator" style={{ marginTop: 'auto', fontWeight: 600, fontSize: '15px' }}>Compare gallery costs</Link>
             </div>
           </article>
         </div>
@@ -210,7 +210,7 @@ export function HomeMethod() {
           <p style={{ margin: '0 0 20px', fontSize: '17px', color: '#4A4E49', maxWidth: '30em' }}>
             Every article says what its findings are based on. Some coverage comes from hands-on use of the tools; some is researched from pricing pages, documentation, and what users and independent reviewers report. We label which is which.
           </p>
-          <Link href="/how-we-review" style={linkStrong}>Read how we review</Link>
+          <Link prefetch={false} href="/how-we-review" style={linkStrong}>Read how we review</Link>
         </div>
         <ol style={{ listStyle: 'none', margin: 0, padding: 0, flex: '2 1 520px', minWidth: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,220px),1fr))', gap: '0 32px' }}>
           {STEPS.map((s) => (
@@ -241,7 +241,7 @@ export function HomeLatest() {
       <div style={{ maxWidth: '1280px', margin: '0 auto', padding: 'clamp(48px,6vw,80px) clamp(16px,4vw,40px)' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'end', gap: '16px', marginBottom: '28px' }}>
           <h2 id="h-latest" style={h2Serif}>Latest articles</h2>
-          <Link href="/blog" style={linkStrong}>All {site.articles.length} articles</Link>
+          <Link prefetch={false} href="/blog" style={linkStrong}>All {site.articles.length} articles</Link>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,340px),1fr))', gap: '40px 64px' }}>
           <div>
@@ -252,7 +252,7 @@ export function HomeLatest() {
               <article key={a.slug} style={{ padding: '22px 0', borderBottom: '1px solid #DFE2DB' }}>
                 <p style={{ margin: '0 0 8px', fontSize: '14px', color: '#60645F' }}>{a.catName} · {a.dateLabel} · {a.readLabel}</p>
                 <h4 style={{ margin: '0 0 8px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(24px,2.2vw,28px)', lineHeight: 1.18 }}>
-                  <Link href={a.href} className="pt-hover-blue" style={{ color: '#20221F', textDecoration: 'none' }}>{a.title}</Link>
+                  <Link prefetch={false} href={a.href} className="pt-hover-blue" style={{ color: '#20221F', textDecoration: 'none' }}>{a.title}</Link>
                 </h4>
                 <p style={{ margin: 0, fontSize: '16px', lineHeight: 1.55, color: '#4A4E49' }}>{a.summary}</p>
               </article>
@@ -268,7 +268,7 @@ export function HomeLatest() {
                 const thumbDims = getImageDimensions(thumb);
                 return (
                 <li key={a.slug} style={{ borderBottom: '1px solid #DFE2DB' }}>
-                  <Link
+                  <Link prefetch={false}
                     href={a.href}
                     className="pt-hover-blue"
                     style={{

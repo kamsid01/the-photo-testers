@@ -18,7 +18,7 @@ export function HomeWorkflow() {
         <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(min(100%,340px),1fr))', borderTop: '1px solid #20221F' }}>
           {cats.map((c) => (
             <li key={c.slug} style={{ borderBottom: '1px solid #DFE2DB', minWidth: 0 }}>
-              <Link href={c.href} className="pt-hover-row" style={{ display: 'grid', gridTemplateColumns: '150px 1fr', gap: '20px', padding: '22px 20px 22px 0', textDecoration: 'none', color: '#20221F', height: '100%' }}>
+              <Link prefetch={false} href={c.href} className="pt-hover-row" style={{ display: 'grid', gridTemplateColumns: '150px 1fr', gap: '20px', padding: '22px 20px 22px 0', textDecoration: 'none', color: '#20221F', height: '100%' }}>
                 <Image
                   src={c.img || '/og/default.jpg'}
                   alt=""
@@ -57,12 +57,12 @@ export function HomeGuides() {
         <div style={{ flex: '1 1 280px', maxWidth: '380px' }}>
           <h2 id="h-guides" style={{ ...h2Serif, margin: '0 0 12px' }}>Start with a buying guide</h2>
           <p style={{ margin: '0 0 20px', fontSize: '17px', color: '#60645F' }}>Each guide opens with a short list of picks by need, then explains the tradeoffs, pricing basis, and the date it was checked.</p>
-          <Link href="/blog?type=guide" style={linkStrong}>All buying guides</Link>
+          <Link prefetch={false} href="/blog?type=guide" style={linkStrong}>All buying guides</Link>
         </div>
         <ol style={{ listStyle: 'none', margin: 0, padding: 0, flex: '2 1 560px', minWidth: 0 }}>
           {guides.map((g) => (
             <li key={g.slug} style={{ borderTop: '1px solid #DFE2DB', padding: '24px 0', display: 'flex', flexWrap: 'wrap', gap: '16px 28px' }}>
-              <Link href={g.href} tabIndex={-1} aria-hidden="true" style={{ display: 'block', flex: '1 1 200px', maxWidth: '320px' }}>
+              <Link prefetch={false} href={g.href} tabIndex={-1} aria-hidden="true" style={{ display: 'block', flex: '1 1 200px', maxWidth: '320px' }}>
                 <Image
                   src={g.img || '/og/default.jpg'}
                   alt=""
@@ -78,7 +78,7 @@ export function HomeGuides() {
                   <span style={{ fontWeight: 600, color: '#20221F' }}>Buying guide</span> · {g.catName} · Pricing checked {g.checked}
                 </p>
                 <h3 style={{ margin: '0 0 8px', fontFamily: SERIF, fontWeight: 500, fontSize: 'clamp(22px,2vw,26px)', lineHeight: 1.2 }}>
-                  <Link href={g.href} className="pt-hover-blue" style={{ color: '#20221F', textDecoration: 'none' }}>{g.title}</Link>
+                  <Link prefetch={false} href={g.href} className="pt-hover-blue" style={{ color: '#20221F', textDecoration: 'none' }}>{g.title}</Link>
                 </h3>
                 <p style={{ margin: '0 0 10px', fontSize: '16px', lineHeight: 1.55, color: '#4A4E49' }}>{g.blurb}</p>
                 <p style={{ margin: 0, fontSize: '14px', color: '#60645F' }}>Covers {g.covers}</p>
