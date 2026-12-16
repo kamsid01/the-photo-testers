@@ -26,6 +26,7 @@ export interface RenderedRun {
 export interface RawBlock {
   type: string;
   id?: string;
+  aliases?: string[];
   productId?: string;
   text?: string;
   runs?: Run[];
@@ -460,11 +461,11 @@ export function buildArticlePageData(slug: string) {
         });
         toc.push({ id: b.productId, label: m ? m[2] : b.text });
       } else if (b.id && b.text) {
-        out.push({ isH2: true, id: b.id, text: b.text });
+        out.push({ isH2: true, id: b.id, aliases: b.aliases, text: b.text });
         toc.push({ id: b.id, label: b.text });
       }
     } else if (b.type === 'h3') {
-      out.push({ isH3: true, id: b.id, text: b.text });
+      out.push({ isH3: true, id: b.id, aliases: b.aliases, text: b.text });
     } else if (b.type === 'p' && b.runs) {
       const t = runsText(b.runs).trim();
       if (/^Good$|^Not so good$/.test(t)) return;

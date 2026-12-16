@@ -13,7 +13,7 @@ export const vendors: Record<string, Vendor> = {
     trialUrl: 'https://account.aftershoot.com/pricing',
     applicationCategory: 'MultimediaApplication',
     verifiedInSession: true,
-    checkedOn: TODAY,
+    checkedOn: '2026-12-16',
     plans: [
       {
         id: 'select',
@@ -120,6 +120,30 @@ export const vendors: Record<string, Vendor> = {
     },
     platforms: ['macOS', 'Windows'],
     integrations: ['Adobe Lightroom Classic', 'Capture One', 'Adobe Bridge'],
+    facts: [
+      {
+        key: 'profile_training_minimum',
+        value: 'Minimum 2,500 edited images for a Professional AI Profile (5,000 recommended); Instant AI Profile available from a Lightroom preset.',
+        sourceUrl: 'https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile',
+        confirmed: true,
+        evidence: {
+          quote: 'Aftershoot needs at least 2,500 images to create an accurate Professional AI Profile. ... We recommend starting a profile by uploading at least 5,000 images to achieve the best results.',
+          url: 'https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile',
+          fetchedAt: '2026-12-16T05:17:00.000Z',
+        },
+      },
+      {
+        key: 'hardware_gpu_limitation',
+        value: 'Official minimum 8 GB RAM and modern CPU; preview rendering and retouching may not work reliably on Intel Integrated Graphics (iGPU) or GPUs with less than 2 GB VRAM.',
+        sourceUrl: 'https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot',
+        confirmed: true,
+        evidence: {
+          quote: 'features like preview rendering and retouching may not work reliably on systems using Intel Integrated Graphics (iGPU) or GPUs with less than 2GB VRAM.',
+          url: 'https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot',
+          fetchedAt: '2026-12-16T05:17:00.000Z',
+        },
+      },
+    ],
   },
 
   'narrative-select': {
@@ -307,6 +331,30 @@ export const vendors: Record<string, Vendor> = {
     },
     platforms: ['macOS', 'Windows'],
     integrations: ['Adobe Lightroom Classic', 'Capture One', 'Adobe Bridge'],
+    facts: [
+      {
+        key: 'profile_training_minimum',
+        value: 'Minimum 2,500 edited images for a Professional AI Profile (5,000 recommended); Instant AI Profile available from a Lightroom preset.',
+        sourceUrl: 'https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile',
+        confirmed: true,
+        evidence: {
+          quote: 'Aftershoot needs at least 2,500 images to create an accurate Professional AI Profile. ... We recommend starting a profile by uploading at least 5,000 images to achieve the best results.',
+          url: 'https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile',
+          fetchedAt: '2026-12-16T05:17:00.000Z',
+        },
+      },
+      {
+        key: 'hardware_gpu_limitation',
+        value: 'Official minimum 8 GB RAM and modern CPU; preview rendering and retouching may not work reliably on Intel Integrated Graphics (iGPU) or GPUs with less than 2 GB VRAM.',
+        sourceUrl: 'https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot',
+        confirmed: true,
+        evidence: {
+          quote: 'features like preview rendering and retouching may not work reliably on systems using Intel Integrated Graphics (iGPU) or GPUs with less than 2GB VRAM.',
+          url: 'https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot',
+          fetchedAt: '2026-12-16T05:17:00.000Z',
+        },
+      },
+    ],
   },
 
   evoto: {
@@ -496,13 +544,13 @@ export const vendors: Record<string, Vendor> = {
       },
     ],
     trial: {
-      summary: 'Free trial edits (number not published) + 2 free AI culling projects.',
-      sourceUrl: 'https://support.imagen-ai.com/hc/en-us/articles/6398395326993',
+      summary: '1,000 free edits with no credit card required, plus two free AI culling projects.',
+      sourceUrl: 'https://imagen-ai.com/pricing/',
       confirmed: true,
       evidence: {
-        quote: 'Every photographer who joins gets free trial edits; the remaining number shows in the app; the trial includes two free culling projects (Imagen trial explained, updated 31 May 2026).',
-        url: 'https://support.imagen-ai.com/hc/en-us/articles/6398395326993',
-        fetchedAt: '2026-12-15T08:12:00.000Z',
+        quote: '1,000 free edits with no credit card required, plus two free AI culling projects (confirmed on official pricing page and "Get the most out of your Imagen trial" support article).',
+        url: 'https://support.imagen-ai.com/hc/en-us/articles/6114150405777-Get-the-most-out-of-your-Imagen-trial',
+        fetchedAt: '2026-12-16T05:45:00.000Z',
       },
     },
     addOnTools: [

@@ -234,21 +234,21 @@
     },
     {
       "slug": "imagen-ai-alternatives",
-      "title": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing",
-      "metaTitle": "Imagen AI Alternatives (2026): 5 Flat-Rate & Local Tools",
-      "metaDescription": "Compare the 5 best Imagen AI alternatives in 2026: Aftershoot, Narrative Select Premium, FilterPixel, Evoto, and Photon—with verified flat-rate pricing math.",
-      "summary": "Why high-volume photographers look beyond Imagen AI’s per-photo pricing and how Aftershoot, Evoto, FilterPixel, and Narrative Select compare.",
+      "title": "Best Imagen AI Alternatives: Flat-Rate and Local AI Photo Editors",
+      "metaTitle": "Best Imagen AI Alternatives (2026): Flat-Rate & Local Tools",
+      "metaDescription": "Compare the best Imagen AI alternatives for photographers: Aftershoot, Narrative, FilterPixel, Evoto and Photon—with verified flat-rate pricing and limits.",
+      "summary": "Compare flat-rate and local alternatives to Imagen AI—including Aftershoot, Narrative, FilterPixel, Evoto, and Photon—with verified annual cost math and workflow limits.",
       "type": "alternatives",
       "cat": "ai-culling-editing",
       "date": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-16",
       "checked": "2026-12-09",
       "read": 6,
       "img": "/assets/thumbs/imagen-ai-alternatives.webp",
       "evidence": "research",
-      "short": "Imagen AI Alternatives (2026): Flat-Fee & Local AI Editing",
+      "short": "Best Imagen AI Alternatives (2026)",
       "draft": false,
-      "pricingAssumption": "All prices verified 9 Dec 2026 on official vendor pricing pages (Imagen AI $0.05/photo + $7/mo base or $129/mo annual Limitless)."
+      "pricingAssumption": "Prices checked 9 Dec 2026 on official vendor pricing pages (Imagen AI $0.05/photo + $7/mo base or $129/mo annual Limitless; Aftershoot Edit $30/mo, Select + Edit $40/mo, Complete $45/mo billed yearly)."
     },
     {
       "slug": "narrative-select-vs-photo-mechanic",
@@ -606,30 +606,35 @@
       "imgPos": "100% 50%",
       "imgCaption": "Aftershoot's homepage, showing its culling grid. Captured from the vendor's site.",
       "evidence": "research",
-      "checked": "2026-12-09",
+      "checked": "2026-12-16",
       "pricing": [
         [
-          "Select (culling)",
+          "Select (AI Culling)",
           "$10/month ($120/yr)",
-          "Annual plan ($15/mo month-to-month)"
+          "Annual billing ($15/mo monthly)"
         ],
         [
-          "Edit (AI editing)",
-          "$30/month ($360/yr)",
-          "Annual plan ($35/mo month-to-month)"
-        ],
-        [
-          "Retouch (AI retouching)",
+          "Retouch (AI Retouching)",
           "$20/month ($240/yr)",
-          "Annual plan ($25/mo month-to-month)"
+          "Annual billing ($25/mo monthly)"
         ],
         [
-          "Complete (all three)",
+          "Edit (AI Editing, no culling)",
+          "$30/month ($360/yr)",
+          "Annual billing ($35/mo monthly)"
+        ],
+        [
+          "Select + Edit (Culling + Editing)",
+          "$40/month ($480/yr)",
+          "Annual billing ($50/mo monthly)"
+        ],
+        [
+          "Complete (Select + Edit + Retouch)",
           "$45/month ($540/yr)",
-          "Annual plan ($55/mo month-to-month)"
+          "Annual billing ($55/mo monthly)"
         ]
       ],
-      "pricingNote": "Flat annual or month-to-month fee, not per image. 30-day free trial, no card required. Annual equivalents require an annual commitment.",
+      "pricingNote": "Flat-rate unlimited images on all plans. 30-day free trial. Annual-billed-monthly options ($12–$50/mo) carry a $30 fee if cancelled in the first 6 months.",
       "alts": [
         "imagen-ai-review",
         "aftershoot-alternatives",
@@ -652,14 +657,15 @@
           ]
         }
       ],
-      "updated": "2026-12-09",
+      "updated": "2026-12-16",
       "verdict": {
-        "headline": "Aftershoot is the strongest all-in-one AI workflow tool for high-volume photographers, and the best value if you shoot a lot. It culls, edits, and retouches in one offline app at a flat, unlimited price, so a huge wedding costs the same to process as a small portrait session.",
-        "bestFor": "Wedding, event, and portrait photographers drowning in RAW files who want predictable costs and offline processing.",
-        "elsewhere": "If editing quality matters more than culling, Imagen edits better; if you want to keep full manual control of selections, Narrative suits you more.",
-        "bottom": "For culling at volume, it's a top pick. The editing is good and improving, but the culling is the reason to buy."
+        "headline": "Aftershoot is a practical flat-rate desktop suite for photographers who regularly sort thousands of RAW files and want predictable annual costs with offline processing.",
+        "bestFor": "Wedding, portrait, and event photographers handling high shoot volumes who want flat-fee culling (from $10/month billed annually) and local processing without per-photo bills.",
+        "elsewhere": "Photographers editing smaller galleries who prefer pay-per-photo cloud billing (Imagen AI) or shooters who prefer manual-first face panels over automated culling (Narrative).",
+        "bottom": "Automated local culling is Aftershoot’s core strength. Its AI editing and retouching modules add convenience on flat billing, though every gallery still benefits from a human review pass."
       },
-      "metaDescription": "Aftershoot review for 2026: pricing from $10 a month, how the culling, editing and retouching work, what runs offline, and who should skip it."
+      "metaDescription": "Is Aftershoot worth it? Compare AI culling, editing accuracy, offline performance, pricing from $10/month and the drawbacks photographers should know.",
+      "metaTitle": "Aftershoot Review 2026: Pricing, Culling & Is It Worth It?"
     },
     {
       "slug": "imagen-ai-review",
@@ -696,7 +702,7 @@
           "Crop, Straighten, Subject Mask, Smooth Skin"
         ]
       ],
-      "pricingNote": "Pay-as-you-go ($7/mo min) or flat Limitless ($129/mo annual). Free trial edits (number not published) + 2 free AI culling projects.",
+      "pricingNote": "Pay-as-you-go ($7/mo min) or flat Limitless ($129/mo annual). 1,000 free edits with no credit card required, plus two free AI culling projects.",
       "updated": "2026-12-15",
       "verdict": {
         "headline": "Imagen AI is the strongest AI editor for photographers who live in Lightroom Classic and care most about editing quality and consistency. It learns your style from your past catalogs and applies it across a whole gallery, with skin tones that reviewers single out as its standout strength.",
@@ -815,21 +821,21 @@
         "Imagen"
       ],
       "evidence": "research",
-      "checked": "2026-12-09",
+      "checked": "2026-12-15",
       "chooseIf": [
         {
           "name": "Aftershoot",
-          "text": "you deliver more than ~7,200 edited photos/year (or ~5,143/year with AI crop & straighten), want flat unlimited pricing ($360/yr Edit or $540/yr Complete), and need routine culling and editing to run locally.",
+          "text": "You regularly process large wedding or event galleries, want flat annual pricing with unlimited images, or need routine culling and editing to run offline on your own computer.",
           "href": "/aftershoot-review"
         },
         {
-          "name": "Imagen",
-          "text": "you edit in Lightroom Classic at lower/seasonal volume on Pay-As-You-Go ($0.05–$0.09/photo, $7/mo min), or you are an eligible solo shooter choosing Limitless ($129/mo annual; multi-shooter studios cannot use Limitless).",
+          "name": "Imagen AI",
+          "text": "You prefer cloud-based editing without local hardware strain, edit smaller annual volumes on pay-as-you-go ($0.05/photo), or want a Personal AI Profile trained in Lightroom Classic.",
           "href": "/imagen-ai-review"
         }
       ],
-      "pricingAssumption": "Aftershoot Edit is a flat $360/year ($30/mo annual). Imagen offers Pay-As-You-Go ($0.05/photo base editing, or $0.07–$0.09 with modular AI tools) and a flat Limitless subscription ($1,548/year, or $129/mo annual) for eligible solo photographers. On base editing ($0.05/photo), Aftershoot Edit breaks even with Imagen PAYG at 7,200 edited photos a year (600/month); with AI crop and straighten ($0.07/photo), the break-even is 5,143 photos a year (~428/month). Solo photographers delivering higher volume can choose Imagen Limitless or Aftershoot's flat tiers.",
-      "updated": "2026-12-09",
+      "pricingAssumption": "Aftershoot USD prices checked 16 Dec 2026 on account.aftershoot.com/pricing; Imagen AI USD prices checked 15 Dec 2026 on imagen-ai.com/pricing. Editing-only break-even compares annual Aftershoot Edit ($360/yr) against Imagen PAYG base editing ($0.05/photo).",
+      "updated": "2026-12-16",
       "alts": [
         "aftershoot-vs-evoto"
       ],

@@ -642,92 +642,35 @@
   },
   "aftershoot-review": {
     "title": "Aftershoot Review 2026: Is It Worth It for Photographers?",
-    "meta": "By The Photo Testers team · Published September 28, 2026 · Updated November 24, 2026 · 8 min read",
-    "disclosure": "How we assess tools: We track each tool’s current pricing, features, and documentation, and weigh what verified users and independent reviewers report. Where we cite an accuracy or speed figure, we say who measured it. Some links below are affiliate links, which means we earn a commission if you sign up through them. It does not change what we write. Always confirm current pricing on the vendor’s own page.",
+    "meta": "Research-based Aftershoot review covering AI culling, editing, retouching, offline hardware requirements, and flat-rate 2026 pricing.",
+    "disclosure": "We track each tool’s current pricing, official technical documentation, and documented user feedback. Pricing verified 16 Dec 2026 on official Aftershoot pages; feature and hardware details come from vendor documentation. We have not run timed hands-on benchmarks. Some links are affiliate links, which may earn a commission without affecting what we write.",
     "blocks": [
-      {
-        "type": "box",
-        "blocks": [
-          {
-            "type": "p",
-            "runs": [
-              {
-                "t": "Aftershoot is the strongest all-in-one AI workflow tool for high-volume photographers, and the best value if you shoot a lot. It culls, edits, and retouches in one offline app at a flat, unlimited price, so a huge wedding costs the same to process as a small portrait session."
-              }
-            ],
-            "cls": ""
-          },
-          {
-            "type": "p",
-            "runs": [
-              {
-                "t": "Who it's for: ",
-                "b": 1
-              },
-              {
-                "t": "Wedding, event, and portrait photographers drowning in RAW files who want predictable costs and offline processing."
-              }
-            ],
-            "cls": ""
-          },
-          {
-            "type": "p",
-            "runs": [
-              {
-                "t": "Who should look elsewhere: ",
-                "b": 1
-              },
-              {
-                "t": "If editing quality matters more than culling, Imagen edits better; if you want to keep full manual control of selections, Narrative suits you more."
-              }
-            ],
-            "cls": ""
-          },
-          {
-            "type": "p",
-            "runs": [
-              {
-                "t": "Bottom line: ",
-                "b": 1
-              },
-              {
-                "t": "For culling at volume, it's a top pick. The editing is good and improving, but the culling is the reason to buy."
-              }
-            ],
-            "cls": ""
-          }
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "What is Aftershoot?",
-        "id": "what-aftershoot-is"
-      },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Aftershoot is AI-powered software that automates the two most tedious parts of post-production: culling (selecting keepers from thousands of shots) and base editing (applying your look across a gallery). It also offers AI retouching. Routine culling, editing, and retouching run locally on your computer (with uploads required only when training custom editing profiles or if you enable the optional album-level AI learning toggle during culling)."
+            "t": "Aftershoot is worth considering if you regularly sort thousands of wedding, portrait, or event photos and want predictable editing costs. Its strongest feature is automated culling, while its local processing makes it especially practical when working away from reliable internet. Photographers who edit smaller galleries or prefer cloud-based pay-per-photo billing may find "
           },
           {
-            "t": " Photographers comparing local flat-rate editing against cloud per-photo billing should read our "
-          },
-          {
-            "t": "Imagen AI review",
+            "t": "Imagen AI",
             "href": "/imagen-ai-review"
           },
           {
-            "t": " alongside this breakdown."
-          },
+            "t": " a better fit."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "what-aftershoot-is",
+        "text": "What is Aftershoot?"
+      },
+      {
+        "type": "p",
+        "runs": [
           {
-            "t": " Photographers who only want a free manual RAW editor with guided coaching can read our "
-          },
-          {
-            "t": "Photon by Aftershoot review",
-            "href": "/photon-by-aftershoot-review"
-          },
-          {
-            "t": "."
+            "t": "Aftershoot is desktop photography software for macOS and Windows that uses AI to help photographers select, edit, and retouch large photo collections. Its routine processing runs locally on your computer, and its subscription plans charge a flat fee instead of a separate fee for every image."
           }
         ],
         "cls": ""
@@ -736,21 +679,20 @@
         "type": "p",
         "runs": [
           {
-            "t": "Its defining trait, and the reason photographers stick with it, is that it "
+            "t": "The app splits post-production into three modules that you can buy individually or together. AI culling groups near-duplicate bursts, flags closed eyes and soft focus, and marks suggested keepers. AI editing applies a personal editing profile trained on your past catalogs (or a ready-made Marketplace or Instant AI Profile) across a full gallery. AI retouching handles batch portrait tasks such as skin smoothing, blemish cleanup, and stray-hair removal."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Aftershoot does not replace your RAW converter or catalog archive. Most photographers export star ratings, color labels, and slider adjustments straight into Adobe Lightroom Classic or Capture One for final tweaks and JPEG export. If you are deciding which Adobe catalog handles local XMP ratings cleanly, see our "
           },
           {
-            "t": "learns from you",
-            "i": 1
-          },
-          {
-            "t": ". Rather than applying fixed rules, it studies your past selections and edits and gradually adapts to your judgment. The pitch is simple: let the AI handle the boring 90 percent so you spend your time on the creative 10 percent."
-          },
-          {
-            "t": " For a full matrix of every annual, monthly, and annual-billed-monthly bundle, see our "
-          },
-          {
-            "t": "Aftershoot pricing guide",
-            "href": "/aftershoot-pricing"
+            "t": "Lightroom vs Lightroom Classic guide",
+            "href": "/lightroom-vs-lightroom-classic"
           },
           {
             "t": "."
@@ -760,94 +702,246 @@
       },
       {
         "type": "h2",
-        "text": "How much does Aftershoot cost?",
-        "id": "pricing"
+        "id": "pricing",
+        "text": "How much does Aftershoot cost?"
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Aftershoot costs $10 a month for culling (Select), $30 a month for editing (Edit), $20 a month for retouching (Retouch), or $45 a month for all three modules (Complete) on annual billing, with no per-image fees and a 30-day free trial. If you want a free manual RAW editor instead of batch automation, see our "
+            "t": "Aftershoot charges flat-rate subscriptions with unlimited images across five tiers, verified on 16 Dec 2026 on "
           },
           {
-            "t": "Photon by Aftershoot review"
+            "t": "Aftershoot Pricing",
+            "href": "https://account.aftershoot.com/pricing",
+            "ext": true
           },
           {
-            "t": " or our "
+            "t": " and "
           },
           {
-            "t": "Aftershoot pricing breakdown"
+            "t": "Aftershoot Pricing Tiers",
+            "href": "https://aftershoot.com/blog/aftershoot-pricing-tiers/",
+            "ext": true
           },
           {
-            "t": "."
-          },
-          {
-            "t": " If you are still weighing whether to keep culling manual or offload it to the cloud, our guide to "
-          },
-          {
-            "t": "Aftershoot alternatives",
-            "href": "/aftershoot-alternatives"
-          },
-          {
-            "t": " maps every competing workflow."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Aftershoot uses a modular, flat-fee structure, you pay for the pieces you need, and pricing does not scale with how many photos you process. Billed annually, the modules are roughly:"
+            "t": ". Every tier is offered on yearly upfront billing, true month-to-month billing, or an annual commitment billed monthly (which adds a $30 fee if cancelled within the first 6 months). All plans start with a 30-day free trial."
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "table",
+        "caption": "Aftershoot plans, annual rates, and monthly billing options, checked 16 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "Modules included"
+            }
+          ],
+          [
+            {
+              "t": "Annual equivalent"
+            }
+          ],
+          [
+            {
+              "t": "Annual total"
+            }
+          ],
+          [
+            {
+              "t": "Monthly billing"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Select"
+              }
+            ],
+            [
+              {
+                "t": "AI Culling only"
+              }
+            ],
+            [
+              {
+                "t": "$10/mo"
+              }
+            ],
+            [
+              {
+                "t": "$120/yr"
+              }
+            ],
+            [
+              {
+                "t": "$15/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Retouch"
+              }
+            ],
+            [
+              {
+                "t": "AI Retouching only"
+              }
+            ],
+            [
+              {
+                "t": "$20/mo"
+              }
+            ],
+            [
+              {
+                "t": "$240/yr"
+              }
+            ],
+            [
+              {
+                "t": "$25/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Edit"
+              }
+            ],
+            [
+              {
+                "t": "AI Editing only (no culling)"
+              }
+            ],
+            [
+              {
+                "t": "$30/mo"
+              }
+            ],
+            [
+              {
+                "t": "$360/yr"
+              }
+            ],
+            [
+              {
+                "t": "$35/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Select + Edit"
+              }
+            ],
+            [
+              {
+                "t": "AI Culling + AI Editing"
+              }
+            ],
+            [
+              {
+                "t": "$40/mo"
+              }
+            ],
+            [
+              {
+                "t": "$480/yr"
+              }
+            ],
+            [
+              {
+                "t": "$50/mo"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Complete"
+              }
+            ],
+            [
+              {
+                "t": "Select + Edit + Retouch"
+              }
+            ],
+            [
+              {
+                "t": "$45/mo"
+              }
+            ],
+            [
+              {
+                "t": "$540/yr"
+              }
+            ],
+            [
+              {
+                "t": "$55/mo"
+              }
+            ]
+          ]
+        ]
       },
       {
         "type": "ul",
         "items": [
           [
             {
-              "t": "Select (AI Culling):",
-              "b": 1
+              "t": "Only need help selecting photos? ",
+              "b": true
             },
             {
-              "t": " $10/month billed annually ($120/year) or $15/month month-to-month. Unlimited image culling, duplicate clustering, and face sharpness scoring."
+              "t": "Consider Select ($120/year). It covers unlimited local AI culling while you continue editing in Lightroom Classic or Capture One."
             }
           ],
           [
             {
-              "t": "Edit (AI Editing):",
-              "b": 1
+              "t": "Already cull manually but want batch editing? ",
+              "b": true
             },
             {
-              "t": " $30/month billed annually ($360/year) or $35/month month-to-month. Unlimited image editing via personal custom AI profiles or curated marketplace artist profiles."
+              "t": "Consider Edit ($360/year). Note that Edit alone does not include culling."
             }
           ],
           [
             {
-              "t": "Retouch (AI Retouching):",
-              "b": 1
+              "t": "Need AI culling and editing? ",
+              "b": true
             },
             {
-              "t": " $20/month billed annually ($240/year) or $25/month month-to-month. Standalone AI portrait retouching (skin smoothing, blemish removal, stray hair cleanup, and object removal)."
+              "t": "Compare Select + Edit ($480/year) against Complete ($540/year), which adds portrait retouching for $60/year more."
             }
           ],
           [
             {
-              "t": "Complete (Culling + Editing + Retouching):",
-              "b": 1
+              "t": "Regularly retouch portraits? ",
+              "b": true
             },
             {
-              "t": " $45/month billed annually ($540/year) or $55/month month-to-month. Includes AI culling, editing, and portrait retouching (skin smoothing, blemish removal, hair cleanup)."
-            }
-          ],
-          [
-            {
-              "t": "Free Trial:",
-              "b": 1
+              "t": "Check whether Complete ($540/year) costs less than stacking Edit ($360/year) plus Retouch ($240/year = $600/year total), or compare credit-based retouching in "
             },
             {
-              "t": " 30-day free trial with full access and no image limits, no credit card required."
+              "t": "Aftershoot vs Evoto",
+              "href": "/aftershoot-vs-evoto"
+            },
+            {
+              "t": "."
             }
           ]
         ]
@@ -856,21 +950,17 @@
         "type": "p",
         "runs": [
           {
-            "t": "Official pricing verified at "
+            "t": "For the full breakdown of annual-billed-monthly rates ($12, $22, $32, $44, and $50/month), cancellation terms, and seasonal pausing math, see our "
           },
           {
-            "t": "Aftershoot Pricing",
-            "href": "https://aftershoot.com/pricing",
-            "ext": 1
+            "t": "Aftershoot pricing guide",
+            "href": "/aftershoot-pricing"
           },
           {
-            "t": ". Volume never increases your price, and routine processing executes locally on your machine (uploads only occur when training personal editing profiles or if album-level learning is enabled during culling)."
+            "t": ". To compare Aftershoot’s flat annual fee against Imagen’s per-photo billing at your own volume, use our "
           },
           {
-            "t": " Want to see how Aftershoot’s flat annual fee compares against Imagen’s per-photo pricing at your volume? Use our "
-          },
-          {
-            "t": "interactive Aftershoot vs Imagen editing cost calculator",
+            "t": "Aftershoot vs Imagen editing cost calculator",
             "href": "/aftershoot-vs-imagen#compare-editing-costs"
           },
           {
@@ -881,91 +971,14 @@
       },
       {
         "type": "h2",
-        "text": "Culling: the reason to buy",
-        "id": "culling-the-reason-to-buy"
+        "id": "culling-the-reason-to-buy",
+        "text": "Culling: the reason to buy"
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Culling is Aftershoot's home turf and where it earns its reputation. You import a shoot and the AI analyzes sharpness, expressions, closed eyes, duplicates, and composition, then makes the selections. What reviewers highlight is that it isn't just checking technical sharpness; it weighs intention, grouping similar frames and picking the strongest."
-          },
-          {
-            "t": " Studios that pair wedding culling with dedicated skin and stray-hair cleanup can also compare "
-          },
-          {
-            "t": "Aftershoot vs Evoto",
-            "href": "/aftershoot-vs-evoto"
-          },
-          {
-            "t": " before choosing a retouching module."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "On accuracy, Aftershoot reports its AI identifies roughly 90 percent of technical flaws; that figure is the company's own, so treat it as a vendor claim rather than an independent result. In one third-party benchmark published by a competitor (FilterPixel), Aftershoot culled 1,000 images in about 9 minutes on an M3 Mac, read that with the source in mind, but the direction (fast, local, hardware-dependent) is consistent across reviews."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "The honest caveat every credible reviewer and real user agrees on: it still needs a human review pass. Users consistently report the AI requires manual checking on certain shots, particularly in low light and fast action, to make sure nothing great slips through. It's a large time-saver, not a hands-off replacement for your eye."
-          },
-          {
-            "t": " Most Aftershoot exports land directly in Adobe catalogs, so our "
-          },
-          {
-            "t": "Lightroom vs Lightroom Classic guide",
-            "href": "/lightroom-vs-lightroom-classic"
-          },
-          {
-            "t": " explains which desktop catalog handles local XMP ratings cleanly."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "img",
-        "src": "/assets/aftershoot-homepage.webp",
-        "alt": "Aftershoot's AI culling interface",
-        "cap": "Aftershoot's AI culling interface"
-      },
-      {
-        "type": "h2",
-        "text": "Editing: good, and improving",
-        "id": "editing-good-and-improving"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Aftershoot's editing applies your style across a gallery via an AI profile. Trained well, it effectively clones your editing decisions across thousands of images. If you're still finding your style, you can buy marketplace profiles built by established photographers for a head start."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "The honest limitation: to train a genuinely accurate "
-          },
-          {
-            "t": "personal",
-            "i": 1
-          },
-          {
-            "t": " profile, Aftershoot wants a large back catalogue of your past edits (thousands of consistently edited images). Without that, you lean on marketplace styles rather than a profile tuned to you. And while the editing is capable, most reviewers still consider Imagen the stronger pure editor. Aftershoot's editing is a strong bonus; its culling is the star."
-          },
-          {
-            "t": " For the broader shift away from weekend culling backlogs, see "
+            "t": "Automated culling is the primary reason most wedding and event photographers adopt Aftershoot. You point the desktop app at a RAW folder, choose a culling strictness level, and let the local models group bursts and surface suggested keepers. For the wider industry shift away from late-night sorting, see "
           },
           {
             "t": "how AI culling changed wedding post-production",
@@ -978,213 +991,360 @@
         "cls": ""
       },
       {
-        "type": "h2",
-        "text": "The offline advantage",
-        "id": "the-offline-advantage"
+        "type": "h3",
+        "id": "how-accurate-is-aftershoot-ai-culling",
+        "text": "How accurate is Aftershoot AI culling?"
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "One of Aftershoot’s biggest practical strengths is that routine culling, editing, and retouching run locally on your computer with no internet required. With album-level AI learning enabled, Aftershoot uploads low-resolution copies to build a personalized model. Custom profile training uploads the selected training images to encrypted servers. Once built, profiles work offline, and your high-resolution RAWs remain on your hard drive. Cloud competitors like Imagen cannot offer this local processing model."
+            "t": "Detecting technical flaws and choosing the strongest storytelling frame are two different jobs. AI culling reliably narrows down mechanical defects—closed eyes, missed focus, duplicate frames, and long burst sequences—faster than manual clicking. Where automated selection needs human oversight is editorial judgment: dimly lit wedding receptions, fast-moving dance floors, intentional motion blur, or an emotionally strong candid that is slightly soft."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Aftershoot states in its own material that its AI identifies roughly 90% of technical flaws; because that figure is vendor-reported rather than an independent lab measurement, treat it as a vendor claim about defect detection—not a 90% keeper-selection accuracy guarantee. Independent reviews and studio feedback consistently note that Aftershoot works best as a fast first pass followed by a human review of both keepers and rejected frames."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "img",
+        "src": "/assets/aftershoot-homepage.webp",
+        "alt": "Aftershoot desktop workspace showing AI culling, editing, and retouching modules",
+        "cap": "Aftershoot desktop workspace overview (vendor promotional image)"
+      },
+      {
+        "type": "h2",
+        "id": "editing-good-and-improving",
+        "text": "Editing: personal profiles, Instant profiles, and Marketplace looks"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Aftershoot Edit applies color, exposure, and tone adjustments across a gallery using three profile paths documented in "
+          },
+          {
+            "t": "Aftershoot’s profile documentation",
+            "href": "https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile",
+            "ext": true
+          },
+          {
+            "t": ". A Professional AI Profile learns from your own previously edited Lightroom or Capture One catalogs: Aftershoot requires a minimum of 2,500 edited images to build one and recommends starting with at least 5,000 images for stronger consistency."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "If you do not yet have 2,500+ consistently edited photos, Aftershoot also offers Instant AI Profiles (built from an existing Lightroom preset) and pre-built Marketplace profiles created by other photographers. As an editorial trade-off, photographers whose top priority is cloud-trained Lightroom Classic style matching at lower annual volume often compare Aftershoot against Imagen AI before committing—see our "
+          },
+          {
+            "t": "Aftershoot vs Imagen AI comparison",
+            "href": "/aftershoot-vs-imagen"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "the-offline-advantage",
+        "text": "Offline processing, privacy, and hardware requirements"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "After initial sign-in and license activation, routine culling, editing, and retouching run locally on your computer without requiring an active internet connection. That is a practical advantage on flights, in rural wedding venues, or on slow studio broadband."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Routine local execution does not mean zero data ever leaves your computer. Two documented workflows upload images to Aftershoot’s servers: (1) low-resolution copies when the \"Help improve Aftershoot’s AI\" learning toggle is left on—which is enabled by default and can be turned off in settings—and (2) the catalog images you explicitly select when training a custom Professional AI Profile. Check your privacy toggle before processing client shoots under non-disclosure agreements."
           }
         ],
         "cls": ""
       },
       {
         "type": "h3",
-        "text": "Can Aftershoot run on an older laptop?",
-        "id": "can-aftershoot-run-on-an-older-laptop"
+        "id": "can-aftershoot-run-on-an-older-laptop",
+        "text": "Can Aftershoot run on an older laptop?"
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Yes, in many cases—provided your Windows or macOS laptop meets Aftershoot’s documented minimum of "
+            "t": "Yes, provided your macOS or Windows computer meets Aftershoot’s official minimum of 8 GB of RAM and a relatively recent CPU. However, "
           },
           {
-            "t": "8 GB of RAM and a relatively recent CPU",
-            "b": 1
-          },
-          {
-            "t": " ("
-          },
-          {
-            "t": "Aftershoot technical FAQ",
+            "t": "Aftershoot’s technical documentation",
             "href": "https://support.aftershoot.com/en/articles/10601968-technical-answers-about-aftershoot",
             "ext": true
           },
           {
-            "t": "). Because routine culling and editing run locally on your machine, older hardware may run slower on large galleries, and Aftershoot specifically warns that "
-          },
-          {
-            "t": "preview rendering and retouching may not work reliably on systems using Intel Integrated Graphics (iGPU) or GPUs with less than 2 GB of VRAM",
-            "b": 1
-          },
-          {
-            "t": ". Aftershoot’s technical FAQ lists those minimum requirements rather than publishing a separate 16 GB recommended tier, and lets you adjust how much processing power the app uses—so testing a real shoot during the 30-day free trial is the most reliable way to check how your laptop handles previews and retouching."
-          },
-          {
-            "t": " Once galleries are culled and edited, our "
-          },
-          {
-            "t": "best client gallery software guide",
-            "href": "/best-client-gallery-software"
-          },
-          {
-            "t": " compares delivery costs across Pic-Time, Pixieset, and ShootProof."
+            "t": " specifically warns that features such as preview rendering and retouching may not work reliably on systems using Intel Integrated Graphics (iGPU) or GPUs with less than 2 GB of VRAM. Separately from Aftershoot’s official minimum, our practical editorial recommendation is 16 GB of RAM if you routinely process 3,000-RAW wedding batches. Use the 30-day free trial on a real shoot to check speed on your exact machine before paying."
           }
         ],
         "cls": ""
       },
       {
         "type": "h2",
-        "text": "Pros and cons",
-        "id": "pros-and-cons"
+        "id": "is-aftershoot-worth-it",
+        "text": "Is Aftershoot worth it?",
+        "aliases": [
+          "so-is-aftershoot-worth-it"
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Whether Aftershoot pays for itself depends on your annual shoot volume and how you value your editing hours. Because pricing is flat-rate, high-volume wedding, event, and school photographers see the clearest return, while occasional shooters delivering a few hundred photos a year rarely recover a $360–$540 annual editing subscription."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h3",
+        "id": "time-saved-break-even",
+        "text": "How much time would Aftershoot need to save to pay for itself?"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "The table below is an illustrative break-even calculation—not a measured time-saving benchmark, guaranteed result, or promised income. It assumes annual billing (verified 16 Dec 2026) and values your working time at $30/hour using the formula: Annual subscription cost ÷ hourly value of time = annual hours needed to recover the subscription cost."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "table",
+        "caption": "Illustrative Aftershoot break-even time table at $30/hour, checked 16 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "Annual price"
+            }
+          ],
+          [
+            {
+              "t": "Hours saved per year to break even"
+            }
+          ],
+          [
+            {
+              "t": "Minutes saved per wedding (20 weddings/yr)"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Select"
+              }
+            ],
+            [
+              {
+                "t": "$120"
+              }
+            ],
+            [
+              {
+                "t": "4 hours/year"
+              }
+            ],
+            [
+              {
+                "t": "12 minutes/wedding"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Edit"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "12 hours/year"
+              }
+            ],
+            [
+              {
+                "t": "36 minutes/wedding"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Select + Edit"
+              }
+            ],
+            [
+              {
+                "t": "$480"
+              }
+            ],
+            [
+              {
+                "t": "16 hours/year"
+              }
+            ],
+            [
+              {
+                "t": "48 minutes/wedding"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Complete"
+              }
+            ],
+            [
+              {
+                "t": "$540"
+              }
+            ],
+            [
+              {
+                "t": "18 hours/year"
+              }
+            ],
+            [
+              {
+                "t": "54 minutes/wedding"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "To calculate your own true hourly rate after taxes, business overhead, and hidden editing hours, run your studio numbers through our "
+          },
+          {
+            "t": "Photography Pricing Calculator",
+            "href": "/tools/pricing-calculator"
+          },
+          {
+            "t": ". If you are unsure which culling tool fits your hardware and volume best, try our "
+          },
+          {
+            "t": "AI Culling Tool Finder",
+            "href": "/tools/culling-tool-finder"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "pros-and-cons",
+        "text": "Pros and cons"
       },
       {
         "type": "proscons",
         "pros": [
           [
             {
-              "t": "Culling, editing, and retouching in one app"
+              "t": "Flat-rate unlimited pricing from $10/month annual (Select) to $45/month annual (Complete) with zero per-photo fees."
             }
           ],
           [
             {
-              "t": "Flat, unlimited pricing, no per-image cost"
+              "t": "Routine culling, editing, and retouching run locally on macOS and Windows without needing studio broadband."
             }
           ],
           [
             {
-              "t": "Routine processing runs locally; the AI-learning upload can be switched off"
+              "t": "30-day free trial lets you test hardware speed and culling behavior on real RAW galleries before paying."
             }
           ],
           [
             {
-              "t": "AI learns and improves from your selections over time"
-            }
-          ],
-          [
-            {
-              "t": "30-day free trial, no card required"
+              "t": "Exports ratings and edits cleanly into Adobe Lightroom Classic and Capture One."
             }
           ]
         ],
         "cons": [
           [
             {
-              "t": "Culling still needs a human review pass (especially low light/action)"
+              "t": "AI culling still requires a human review pass, especially in low light, fast action, and candid storytelling frames."
             }
           ],
           [
             {
-              "t": "Personal editing profile needs thousands of your past edits to shine"
+              "t": "Building a custom Professional AI Profile requires uploading at least 2,500 edited images (5,000 recommended)."
             }
           ],
           [
             {
-              "t": "Editing is good but not as strong as Imagen's"
+              "t": "Preview rendering and retouching may not run reliably on Intel Integrated Graphics or GPUs with under 2 GB VRAM."
             }
           ],
           [
             {
-              "t": "Runs on your hardware, so it wants a capable machine"
+              "t": "Not economical for occasional photographers editing only a few hundred photos per year."
             }
           ]
         ]
       },
       {
         "type": "h2",
-        "text": "Who Aftershoot is right for",
-        "id": "who-aftershoot-is-right-for"
+        "id": "who-aftershoot-is-right-for",
+        "text": "Who Aftershoot is right for—and who should skip it"
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Consider it if",
-            "b": 1
+            "t": "Choose Aftershoot if you shoot weddings, events, or high-volume portraits, want one predictable bill regardless of image count, and value offline local processing. If you are weighing competing local or cloud culling suites, see our "
           },
           {
-            "t": " you shoot weddings, events, or high-volume portraits, want one predictable bill regardless of volume, value offline processing, and want culling, editing, and retouching in one place."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Look elsewhere if",
-            "b": 1
+            "t": "Aftershoot alternatives guide",
+            "href": "/aftershoot-alternatives"
           },
           {
-            "t": " editing quality is your single biggest priority (Imagen edits better), you want full manual control over every selection (Narrative Select), or you shoot low volume and want to pay only for what you use (Imagen's per-photo model)."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "h2",
-        "text": "Is Aftershoot worth it?",
-        "id": "so-is-aftershoot-worth-it"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "For high-volume photographers, it's one of the strongest options for culling specifically. The flat pricing, offline processing, and time-saving culling make it easy to recommend for anyone processing thousands of images. Go in with realistic expectations: it turns a long cull into a quick review, it doesn't remove your judgment entirely."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "The honest way to decide is the 30-day free trial. Run it on a real, recent shoot you've already culled yourself, and compare its picks to yours. That test on your own work tells you more than any review, including this one."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "cta",
-        "text": "Try Aftershoot free",
-        "href": "https://aftershoot.com",
-        "ext": 1
-      },
-      {
-        "type": "h2",
-        "text": "FAQ",
-        "id": "faq"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "How much does Aftershoot cost?",
-            "b": 1
+            "t": " and our "
           },
           {
-            "t": "\nModular, flat-fee pricing (billed annually): roughly $10/month for culling (Select), $30/month for AI editing (Edit), and $20/month for retouching (Retouch), with bundles available. Pricing does not scale with photo volume, and there's a 30-day free trial with no card required."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Is Aftershoot better than Imagen?",
-            "b": 1
-          },
-          {
-            "t": "\nAftershoot is the better all-in-one and better value at high volume thanks to flat pricing, and its culling is stronger. Imagen is the better pure editor. Many photographers cull in Aftershoot and edit in Imagen. See our full "
-          },
-          {
-            "t": "Aftershoot vs Imagen comparison",
-            "href": "/aftershoot-vs-imagen"
+            "t": "best photo culling software guide",
+            "href": "/best-photo-culling-software"
           },
           {
             "t": "."
@@ -1196,82 +1356,29 @@
         "type": "p",
         "runs": [
           {
-            "t": "Does Aftershoot work offline?\n",
-            "b": true
+            "t": "Look elsewhere if you edit low annual volume where pay-per-photo pricing costs less, if you want a free manual RAW editor with guided coaching (see our "
           },
           {
-            "t": "Routine culling, editing, and retouching run locally on your computer with no internet required. With album-level AI learning enabled, Aftershoot uploads low-resolution copies. Custom profile training uploads the selected training images. Once built, profiles work offline."
+            "t": "Photon by Aftershoot review",
+            "href": "/photon-by-aftershoot-review"
+          },
+          {
+            "t": "), or once your galleries are edited and ready to deliver, compare hosting costs in our "
+          },
+          {
+            "t": "best client gallery software guide",
+            "href": "/best-client-gallery-software"
+          },
+          {
+            "t": "."
           }
         ],
         "cls": ""
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Does Aftershoot replace manual culling entirely?",
-            "b": 1
-          },
-          {
-            "t": "\nNo. It does the heavy sorting quickly, but credible reviews and its own users recommend a human review pass afterward, especially for low-light and fast-action shots."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Is Aftershoot worth it for low-volume photographers?",
-            "b": 1
-          },
-          {
-            "t": "\nIt can be, but if you shoot few images per month, a per-photo tool like Imagen may cost less. Aftershoot's flat pricing pays off most at high volume."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "hr"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Related: ",
-            "i": 1
-          },
-          {
-            "t": "Aftershoot vs Imagen",
-            "i": 1,
-            "href": "/aftershoot-vs-imagen"
-          },
-          {
-            "t": " · ",
-            "i": 1
-          },
-          {
-            "t": "Best AI culling and editing software",
-            "i": 1,
-            "href": "/best-ai-culling-editing-software"
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "· ",
-            "i": 1
-          },
-          {
-            "t": "Best Aftershoot alternatives",
-            "i": 1,
-            "href": "/aftershoot-alternatives"
-          }
-        ],
-        "cls": ""
+        "type": "h2",
+        "id": "faq",
+        "text": "Frequently asked questions"
       },
       {
         "type": "p",
@@ -1281,9 +1388,36 @@
             "b": true
           },
           {
-            "t": "Aftershoot is a desktop AI photo culling, editing, and retouching application for macOS and Windows that uses flat-fee modular subscriptions (Select $10/month, Edit $30/month, Retouch $20/month, Complete $45/month billed yearly) with no per-image charges."
+            "t": "Aftershoot is desktop AI software for macOS and Windows that helps photographers cull, edit, and retouch large RAW and JPEG shoots locally for a flat subscription fee rather than per-photo charges."
           }
-        ]
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Aftershoot worth it? ",
+            "b": true
+          },
+          {
+            "t": "For photographers sorting thousands of photos a year, flat-rate pricing often pays for itself quickly—at an illustrative $30/hour rate, Select ($120/year) breaks even at 4 saved hours per year, while Complete ($540/year) breaks even at 18 hours per year. Occasional shooters editing a few hundred photos a year may pay less on pay-per-photo tools."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "How much does Aftershoot cost? ",
+            "b": true
+          },
+          {
+            "t": "On annual upfront billing, Select is $10/month ($120/year), Retouch is $20/month ($240/year), Edit is $30/month ($360/year, editing only), Select + Edit is $40/month ($480/year), and Complete is $45/month ($540/year). Month-to-month plans run $15 to $55/month."
+          }
+        ],
+        "cls": ""
       },
       {
         "type": "p",
@@ -1293,37 +1427,89 @@
             "b": true
           },
           {
-            "t": "No. Aftershoot is paid software with a 30-day free trial and no free ongoing tier. Paid plans start at $10/month billed yearly ($15/month monthly) for Select culling."
+            "t": "Aftershoot’s main culling, editing, and retouching suite is paid, with a 30-day free trial. Aftershoot separately released Photon, a free manual desktop RAW and JPEG editor with an AI Coach."
           }
-        ]
+        ],
+        "cls": ""
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Can Aftershoot run on an older computer? ",
+            "t": "Does Aftershoot work offline? ",
             "b": true
           },
           {
-            "t": "Aftershoot documents a minimum of 8 GB RAM and a relatively recent CPU on macOS or Windows, though 16 GB RAM is much more comfortable for large wedding RAW sets because routine processing runs locally."
+            "t": "Yes for routine culling, editing, and retouching after initial sign-in. Internet uploads occur only when you train a custom Professional AI Profile or if the default \"Help improve Aftershoot’s AI\" toggle is left enabled in settings."
           }
-        ]
+        ],
+        "cls": ""
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Does Aftershoot retouch on local hardware only? ",
+            "t": "Can Aftershoot run on an older laptop? ",
             "b": true
           },
           {
-            "t": "Routine culling, editing, and retouching run locally on your computer. Two things upload: low-resolution copies while the default ‘Help improve Aftershoot’s AI’ toggle is on, and images selected to train a custom profile."
+            "t": "Aftershoot’s documented minimum is 8 GB of RAM and a relatively recent CPU, though Aftershoot warns that preview rendering and retouching may not run reliably on Intel Integrated Graphics or GPUs with under 2 GB VRAM. Editorially, we recommend 16 GB of RAM for smoother large RAW wedding batches."
           }
-        ]
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "How accurate is Aftershoot AI culling? ",
+            "b": true
+          },
+          {
+            "t": "Aftershoot reports that its AI flags roughly 90% of technical flaws such as blinks and soft focus (a vendor-reported figure, not an independent test). Because technical defect detection is different from artistic storytelling, you should still run a human review pass over every shoot."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Aftershoot replace manual photo selection? ",
+            "b": true
+          },
+          {
+            "t": "No. It automates the repetitive first pass by grouping bursts and flagging blinks or blur, while leaving final creative and emotional keeper decisions to you."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Aftershoot better than Imagen? ",
+            "b": true
+          },
+          {
+            "t": "Neither wins for everyone. Aftershoot generally costs less at higher annual volumes (above roughly 7,200 base edited photos/year against Aftershoot Edit) and runs locally offline; Imagen AI suits lower-volume or cloud-first Lightroom Classic workflows."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Aftershoot worth it for occasional photographers? ",
+            "b": true
+          },
+          {
+            "t": "Usually only for Select ($120/year) if you still shoot heavy bursts. If you edit fewer than 5,000–6,000 photos per year, pay-as-you-go cloud editing or manual editing in Lightroom Classic often costs less than Aftershoot Edit ($360/year) or Complete ($540/year)."
+          }
+        ],
+        "cls": ""
       }
-    ],
-    "images": [
-      "/assets/aftershoot-homepage.webp"
     ]
   },
   "imagen-ai-review": {
@@ -1563,7 +1749,7 @@
             "ext": true
           },
           {
-            "t": ". Imagen gives new accounts free trial edits and two free AI culling projects; it does not publish the number of free edits."
+            "t": ". Imagen gives new accounts 1,000 free edits with no credit card required, plus two free AI culling projects."
           }
         ]
       },
@@ -8300,128 +8486,46 @@
   },
   "aftershoot-vs-imagen": {
     "title": "Aftershoot vs Imagen for Wedding Photographers: Pricing and Offline Editing",
-    "meta": "By The Photo Testers team · Published July 2026 · Updated December 3, 2026 · 10 min read",
-    "disclosure": "We evaluate tools through structured research, published vendor benchmarks, and verified user feedback. Some links below are affiliate links.",
+    "meta": "By The Photo Testers team · Published July 20, 2026 · Updated December 16, 2026 · 10 min read",
+    "disclosure": "Research-based comparison built from official vendor pricing and product documentation checked on 15 Dec 2026. We have not run a hands-on head-to-head benchmark; edit-quality notes summarize published features rather than lab tests. Some links are affiliate links.",
     "blocks": [
       {
-        "type": "box",
-        "blocks": [
+        "type": "p",
+        "runs": [
           {
-            "type": "p",
-            "runs": [
-              {
-                "t": "Short answer: ",
-                "b": true
-              },
-              {
-                "t": "Choose Aftershoot for high-volume workflows above the cost crossover (~7,200 base edits/year, or ~5,143/year with AI crop and straighten) where flat pricing ($360/yr Edit, $540/yr Complete) and local routine processing win. Choose Imagen for Lightroom Classic style matching at lower volume on Pay-As-You-Go ($0.05/photo base, $0.09/photo with all four AI add-ons, $7/mo minimum) or if you qualify as a solo photographer for Limitless ($129/mo billed annually; studios and teams must use PAYG or Business plans)."
-              }
-            ]
+            "t": "Choose Aftershoot if you regularly process large wedding or event galleries, want predictable flat subscription costs, or need to work offline. Choose Imagen AI if you prefer cloud-based editing and want to pay according to how many photos you edit. In an editing-only comparison (annual Aftershoot Edit at $360/year vs Imagen pay-as-you-go base editing at $0.05/photo), the two reach the same annual cost at 7,200 edited photos per year."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Want to test your own annual volume with optional AI tools and culling? "
           },
           {
-            "type": "p",
-            "runs": [
-              {
-                "t": "Key tradeoffs (offline & eligibility): ",
-                "b": true
-              },
-              {
-                "t": "Aftershoot runs routine culling, editing, and retouching locally on your GPU (uploads occur only for custom profile training or if the optional album-level learning toggle is enabled). Imagen processes in the cloud and requires an active internet connection, and its Limitless tier is restricted to solo photographers editing their own work."
-              }
-            ]
+            "t": "Compare your annual editing cost",
+            "href": "/aftershoot-vs-imagen#compare-editing-costs"
+          },
+          {
+            "t": " using the interactive calculator below."
           }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "at-a-glance-comparison",
+        "text": "Aftershoot vs Imagen AI at a glance",
+        "aliases": [
+          "one-thing-to-know-before-you-read-any-comparison",
+          "the-comparison"
         ]
       },
       {
-        "type": "h2",
-        "text": "One thing to know before you read any comparison",
-        "id": "one-thing-to-know-before-you-read-any-comparison"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Search \"Aftershoot vs Imagen\" and most of what comes back is published by Aftershoot or Imagen."
-          },
-          {
-            "t": " If neither flat-rate local editing nor cloud per-photo pricing fits your volume, see our full list of "
-          },
-          {
-            "t": "Aftershoot alternatives",
-            "href": "/aftershoot-alternatives"
-          },
-          {
-            "t": "."
-          },
-          {
-            "t": " For a complete breakdown of all five Aftershoot tiers and cancellation terms, read our "
-          },
-          {
-            "t": "Aftershoot pricing guide",
-            "href": "/aftershoot-pricing"
-          },
-          {
-            "t": "."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Imagen's blog concludes Imagen is the superior choice. Aftershoot's blog concludes Aftershoot handles more of your workflow. Both are well written. Both are marketing."
-          },
-          {
-            "t": " If Imagen’s per-photo totals push you to explore other flat-rate editors, see our "
-          },
-          {
-            "t": "Imagen AI alternatives",
-            "href": "/imagen-ai-alternatives"
-          },
-          {
-            "t": " roundup."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "The accuracy numbers show the problem clearly. Aftershoot reports a 90 percent accuracy rate in spotting technical flaws. Imagen reports 99.2 percent for detecting things like closed eyes and soft focus. Those are self-reported figures, measured different ways on different image sets. You cannot compare them directly, and neither company is going to publish a number that makes it look worse."
-          },
-          {
-            "t": " Studios comparing Narrative’s face panels against Aftershoot’s local automation can also read "
-          },
-          {
-            "t": "Narrative Select vs Aftershoot",
-            "href": "/narrative-select-vs-aftershoot"
-          },
-          {
-            "t": "."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "So treat the vendor stats as marketing and judge these tools on what you can actually verify: what they cost at your volume, where they run, and what they do to your workflow. That is what the rest of this covers."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "h2",
-        "text": "The comparison",
-        "id": "the-comparison"
-      },
-      {
         "type": "table",
-        "label": "Comparison of Aftershoot and Imagen AI features, plans, and requirements",
-        "minW": "680px",
+        "caption": "Aftershoot vs Imagen AI core specs, billing models, and trial allowances, checked 15 Dec 2026",
         "head": [
           [
             {
@@ -8443,148 +8547,274 @@
           [
             [
               {
-                "t": "Processing environment",
-                "b": true
+                "t": "Processing environment"
               }
             ],
             [
               {
-                "t": "On-device local processing for routine work (profile training & optional album learning upload)"
+                "t": "Local on macOS & Windows for routine work (uploads for profile training or if AI-improvement toggle stays on)"
               }
             ],
             [
               {
-                "t": "Cloud-based servers"
+                "t": "Cloud-based; requires an internet connection"
               }
             ]
           ],
           [
             [
               {
-                "t": "Offline capability",
-                "b": true
+                "t": "Pricing model"
               }
             ],
             [
               {
-                "t": "Routine culling, editing, and retouching run offline after sign-in; initial Personal AI Profile training and optional album learning uploads require internet ("
-              },
-              {
-                "t": "Aftershoot Help",
-                "href": "https://help.aftershoot.com/",
-                "ext": true
-              },
-              {
-                "t": ")"
+                "t": "Flat-rate subscription, unlimited images"
               }
             ],
             [
               {
-                "t": "Requires active internet connection for cloud uploads and downloads ("
-              },
-              {
-                "t": "Imagen AI",
-                "href": "https://imagen-ai.com/pricing",
-                "ext": true
-              },
-              {
-                "t": ")"
+                "t": "Pay-as-you-go ($0.05/photo, $7/mo base fee) or flat Limitless ($129/mo annual)"
               }
             ]
           ],
           [
             [
               {
-                "t": "Supported host software",
-                "b": true
+                "t": "Editing-only annual cost"
               }
             ],
             [
               {
-                "t": "Lightroom Classic & Capture One"
+                "t": "Edit: $360/yr ($30/mo annual; $35/mo monthly)"
               }
             ],
             [
               {
-                "t": "Lightroom Classic catalog integration, plus folder-based edit review in Lightroom, Lightroom Classic, Photoshop, or Adobe Bridge ("
-              },
-              {
-                "t": "Imagen folder review docs",
-                "href": "https://support.imagen-ai.com/hc/en-us/articles/35248088848157-Review-edits-in-the-folder-where-your-original-photos-are",
-                "ext": true
-              },
-              {
-                "t": ")"
+                "t": "Pay-as-you-go: $0.05/photo (+ $0.01/photo per selected AI tool)"
               }
             ]
           ],
           [
             [
               {
-                "t": "Core strengths",
-                "b": true
+                "t": "AI culling cost"
               }
             ],
             [
               {
-                "t": "Automated culling, editing, and retouching in one tool"
+                "t": "Select: $120/yr ($10/mo annual; $15/mo monthly)"
               }
             ],
             [
               {
-                "t": "Precise style matching, skin tones, and Lightroom catalog sync"
+                "t": "Add-on: $144/yr ($12/mo annual; $18/mo monthly); included in Limitless"
               }
             ]
           ],
           [
             [
               {
-                "t": "Pricing structure",
-                "b": true
+                "t": "Free trial"
               }
             ],
             [
               {
-                "t": "Flat USD subscription: Select ($120/yr), Retouch ($240/yr), Edit ($360/yr), Select + Edit ($480/yr), Complete ($540/yr) billed annually; monthly $15/$25/$35/$50/$55 ("
-              },
-              {
-                "t": "Aftershoot pricing",
-                "href": "https://aftershoot.com/aftershoot-pricing-tiers/",
-                "ext": true
-              },
-              {
-                "t": ")"
+                "t": "30-day free trial (unlimited images)"
               }
             ],
             [
               {
-                "t": "USD Pay-As-You-Go ($0.05/photo + $0.01/add-on; $7/mo minimum credit) or Limitless ($1,548/yr annual / $165/mo monthly — solo photographers only; multi-shooter studios ineligible) ("
-              },
-              {
-                "t": "Imagen pricing",
-                "href": "https://imagen-ai.com/pricing",
-                "ext": true
-              },
-              {
-                "t": ")"
+                "t": "1,000 free edits with no credit card required, plus two free AI culling projects."
               }
             ]
           ],
           [
             [
               {
-                "t": "Free trial",
-                "b": true
+                "t": "Personal profile training"
               }
             ],
             [
               {
-                "t": "30-day trial with full access"
+                "t": "Min 2,500 edited images (5,000 recommended); Instant AI Profile from a Lightroom preset"
               }
             ],
             [
               {
-                "t": "Free trial edits (number not published) + 2 free culling projects"
+                "t": "Min 2,000 edited photos in one style; Lite Personal AI Profile from a Lightroom Classic preset + survey"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Lightroom & Capture One"
+              }
+            ],
+            [
+              {
+                "t": "Native export to Lightroom Classic, Capture One, and Bridge"
+              }
+            ],
+            [
+              {
+                "t": "Built around Lightroom Classic (plus Photoshop/Bridge via ACR XMP and built-in editor/export; no native Capture One catalog integration)"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "which-is-cheaper-for-wedding-photographers",
+        "text": "Which is cheaper for wedding photographers?",
+        "aliases": [
+          "the-cost-math-nobody-runs-for-you"
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "The interactive calculator above models custom volumes and add-ons. For a quick static reference, the table below compares editing-only annual estimates in USD—Aftershoot Edit ($360/year) against Imagen pay-as-you-go base editing ($0.05/photo) and Imagen pay-as-you-go with two selected AI add-ons (Crop + Straighten, $0.07/photo total). These are illustrative estimates assuming consistent monthly editing volume with no culling subscription or extra premium tools."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "table",
+        "caption": "Estimated editing-only annual cost: Aftershoot Edit vs Imagen PAYG (base vs Crop + Straighten), checked 15 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Annual edited photos"
+            }
+          ],
+          [
+            {
+              "t": "Aftershoot Edit (annual)"
+            }
+          ],
+          [
+            {
+              "t": "Imagen PAYG Base ($0.05/photo)"
+            }
+          ],
+          [
+            {
+              "t": "Imagen PAYG Crop + Straighten ($0.07/photo)"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "2,000"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "$100"
+              }
+            ],
+            [
+              {
+                "t": "$140"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "6,000"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "$300"
+              }
+            ],
+            [
+              {
+                "t": "$420"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "7,200"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "$504"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "14,000"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "$700"
+              }
+            ],
+            [
+              {
+                "t": "$980"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "35,000"
+              }
+            ],
+            [
+              {
+                "t": "$360"
+              }
+            ],
+            [
+              {
+                "t": "$1,750"
+              }
+            ],
+            [
+              {
+                "t": "$2,450"
               }
             ]
           ]
@@ -8594,43 +8824,227 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing checked 9 Dec 2026 on official vendor pages; plan specifications come from vendor documentation ("
-          },
-          {
-            "t": "Aftershoot pricing tiers",
-            "href": "https://aftershoot.com/aftershoot-pricing-tiers/",
-            "ext": true
-          },
-          {
-            "t": " and "
-          },
-          {
-            "t": "Imagen AI pricing",
-            "href": "https://imagen-ai.com/pricing",
-            "ext": true
-          },
-          {
-            "t": ")."
+            "t": "That table reveals two distinct editing-only break-even points: on base editing alone, $360 ÷ $0.05 = 7,200 edited photos per year. Turn on Crop and Straighten ($0.07/photo total), and the crossover drops to $360 ÷ $0.07 ≈ 5,143 edited photos per year. Notice what happens at 6,000 edited photos/year: Imagen base editing ($300) is $60 cheaper than Aftershoot Edit ($360), yet adding Crop and Straighten pushes Imagen to $420—making Aftershoot Edit $60 cheaper."
           }
-        ]
+        ],
+        "cls": ""
       },
       {
-        "type": "h2",
-        "text": "The cost math nobody runs for you",
-        "id": "the-cost-math-nobody-runs-for-you"
+        "type": "h3",
+        "id": "imagen-addons-and-limitless-eligibility",
+        "text": "Imagen AI add-ons and Limitless eligibility"
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "This is the decision for most photographers, so let us do it properly."
+            "t": "The calculator models four selected AI add-ons—Crop, Straighten, Subject Mask, and Smooth Skin—at $0.01/photo each. Imagen also lists additional paid AI tools on its pricing page, so $0.09/photo is not the ceiling if you stack more tools on pay-as-you-go. On Imagen Limitless ($129/month billed annually = $1,548/year, or $165/month monthly), editing, AI culling, and included AI tools are bundled."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Limitless eligibility is nuanced. An individual photographer who personally shoots and edits their own work can still qualify even when assisted by an occasional second shooter, subject to Imagen’s published terms. By contrast, studios employing independent associate shooters or multi-photographer teams where several photographers shoot and edit independently are directed to Pay-As-You-Go or custom Business plans."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h3",
+        "id": "how-imagen-monthly-minimum-works",
+        "text": "How Imagen’s $7 monthly minimum actually works"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Imagen’s $7/month base fee is a minimum monthly spend—not an extra $7 surcharge stacked on top of normal editing bills. If you edit $30 worth of photos in a month, you pay $30 total. If you edit $0 in a quiet month, you still pay $7, and that unused $7 rolls over as export credit for future months while your account remains active (confirm current rollover and cancellation forfeiture rules in Imagen’s terms, as unused credits do not survive account cancellation)."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Consider a seasonal wedding photographer who edits 0 photos from November through March (5 quiet months × $7 = $35 in rollover credits) and then edits 3,000 photos during peak summer ($150 worth of base edits). Because those $35 of rollover credits offset summer exports while the subscription stays active, total annual spend tracks closer to $150 than $185—though subscribing to Imagen’s own AI Culling add-on ($12/month annual, $144/year) waives the $7 monthly minimum altogether."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "can-aftershoot-and-imagen-work-together",
+        "text": "Can Aftershoot and Imagen work together?"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Yes. Many photographers cull locally in Aftershoot Select and export keepers to Lightroom Classic for Imagen AI editing. To see how a hybrid stack compares, consider a photographer delivering 6,000 edited images per year consistently across 12 months (500 edits/month = $25/month on Imagen base editing, so the $7 monthly minimum is already met every month):"
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "table",
+        "caption": "Illustrative combined workflow annual cost at 6,000 edited photos/year (steady monthly volume), checked 15 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Workflow option"
+            }
+          ],
+          [
+            {
+              "t": "Included capabilities"
+            }
+          ],
+          [
+            {
+              "t": "Estimated annual cost"
+            }
+          ],
+          [
+            {
+              "t": "Important billing caveat"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Option A: Aftershoot Select + Imagen PAYG base"
+              }
+            ],
+            [
+              {
+                "t": "Local unlimited culling + cloud base editing"
+              }
+            ],
+            [
+              {
+                "t": "$420/yr ($120 + $300)"
+              }
+            ],
+            [
+              {
+                "t": "Aftershoot Select does not waive Imagen’s $7/mo minimum during zero-edit months"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Option B: Aftershoot Select + Edit"
+              }
+            ],
+            [
+              {
+                "t": "Local unlimited culling + local AI editing"
+              }
+            ],
+            [
+              {
+                "t": "$480/yr"
+              }
+            ],
+            [
+              {
+                "t": "Flat annual billing; no portrait retouching included"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Option C: Imagen Culling + Imagen PAYG base"
+              }
+            ],
+            [
+              {
+                "t": "Cloud culling + cloud base editing"
+              }
+            ],
+            [
+              {
+                "t": "$444/yr ($144 + $300)"
+              }
+            ],
+            [
+              {
+                "t": "Imagen Culling ($12/mo annual) waives Imagen’s $7/mo PAYG minimum"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Option D: Aftershoot Complete"
+              }
+            ],
+            [
+              {
+                "t": "Local culling + editing + portrait retouching"
+              }
+            ],
+            [
+              {
+                "t": "$540/yr"
+              }
+            ],
+            [
+              {
+                "t": "Includes full portrait retouching module (not identical scope to base editing)"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Remember that these four stacks do not deliver identical feature sets—Option D adds portrait retouching, while Options A and C omit Imagen’s $0.01/photo add-ons. For a detailed look at every Aftershoot bundle and cancellation rule, see our "
           },
           {
-            "t": " Photographers running older laptops who want cloud-assisted culling should also compare "
+            "t": "Aftershoot pricing guide",
+            "href": "/aftershoot-pricing"
           },
           {
-            "t": "FilterPixel alternatives",
-            "href": "/filterpixel-alternatives"
+            "t": ", or explore competing flat-rate suites in "
+          },
+          {
+            "t": "Imagen AI alternatives",
+            "href": "/imagen-ai-alternatives"
+          },
+          {
+            "t": "."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "which-is-better-for-ai-culling",
+        "text": "Which is better for AI photo culling?",
+        "aliases": [
+          "culling-aftershoot-s-home-turf"
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Aftershoot was built around culling first. Select ($10/month annual, $120/year) runs locally on your computer with unlimited images, grouping burst sequences and flagging blinks or soft focus. Because culling is local, speed depends on your machine—see hardware details in our "
+          },
+          {
+            "t": "Aftershoot review",
+            "href": "/aftershoot-review"
           },
           {
             "t": "."
@@ -8642,498 +9056,192 @@
         "type": "p",
         "runs": [
           {
-            "t": "Imagen offers two distinct pricing models: ",
-            "b": true
-          },
-          {
-            "t": "Pay-as-you-go (PAYG) and Limitless. On PAYG, base editing costs $0.05 per photo (subject to a $7 monthly minimum spend), with optional AI tools (crop, straighten, subject mask, smooth skin) costing $0.01 per photo each. Alternatively, solo photographers can opt for a flat Limitless subscription ($129/month billed annually [$1,548/year], or $165/month billed monthly). Crucially, Limitless is restricted to solo shooters editing their own work; multi-photographer studios and associate shooters must use PAYG or custom enterprise billing."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Aftershoot uses a modular flat-fee subscription. ",
-            "b": true
-          },
-          {
-            "t": "Select (AI culling only) is $120/year billed annually ($10/month equivalent) or $15/month billed monthly. Edit (AI editing with personal or marketplace profiles) is $360/year billed annually ($30/month equivalent) or $35/month billed monthly. Complete (bundling culling, editing, and portrait retouching) is $540/year billed annually ($45/month equivalent) or $55/month billed monthly. Volume never increases your price, and routine processing runs locally on your computer (uploads occur only for custom profile training or if album-level learning is enabled)."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Now compare real workflow numbers based on delivered edits. ",
-            "b": true
-          },
-          {
-            "t": "A common misconception is pricing an entire RAW shoot as though every frame is edited. In reality, a wedding producing 2,500 RAW images is typically culled down to approximately 600 to 800 delivered photos, and only those selected frames are edited. Consider a wedding photographer shooting 20 weddings a year and delivering 700 edited photos per wedding (14,000 edited photos annually):"
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "• On Imagen PAYG: ",
-            "b": true
-          },
-          {
-            "t": "14,000 photos at $0.05 base editing equals $700/year. Adding AI crop and straighten ($0.07/photo) brings the total to $980/year. With all four AI add-ons ($0.09/photo), it reaches $1,260/year.\n"
-          },
-          {
-            "t": "• On Imagen Limitless: ",
-            "b": true
-          },
-          {
-            "t": "If eligible as a solo photographer, the flat subscription costs $129/month billed annually ($1,548/year) or $165/month billed monthly.\n"
-          },
-          {
-            "t": "• On Aftershoot Edit: ",
-            "b": true
-          },
-          {
-            "t": "The flat annual plan is $360/year ($30/month equivalent), or $540/year for Aftershoot Complete (including culling and retouching).\n"
-          },
-          {
-            "t": "In this 14,000-image wedding workflow, Aftershoot Edit ($360/year) saves $340 to $900/year compared to Imagen PAYG ($700 to $1,260/year), and saves $1,188/year compared to Imagen Limitless ($1,548/year)."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "At lower volume, however, the math flips. ",
-            "b": true
-          },
-          {
-            "t": "If you shoot portrait or family sessions delivering 2,000 photos across an entire year, Imagen PAYG base editing costs $100/year (or $140/year with crop and straighten; well above the $84/year minimum spend). In that low-volume scenario, Imagen PAYG is less than half the cost of Aftershoot Edit ($360/year), making pay-as-you-go genuinely economical for part-time, seasonal, or portrait-focused photographers."
-          },
-          {
-            "t": " For editors who prefer assisted face-and-eye panels over automated selection, our "
-          },
-          {
-            "t": "Narrative Select alternatives guide",
-            "href": "/narrative-select-alternatives"
-          },
-          {
-            "t": " covers the closest options."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "The studio boundary case: ",
-            "b": true
-          },
-          {
-            "t": "For studios shooting 50 weddings with associate photographers (35,000 delivered edits annually), Imagen Limitless is not available (it is strictly for individual solo shooters editing their own work). At $0.05/photo base, Imagen PAYG costs $1,750/year (or $2,450/year with crop and straighten, reaching $3,150/year with all four tools). Here, Aftershoot's flat workstation license ($360/year for Edit, $540/year for Complete) delivers massive savings of over $1,200 to $2,600 per year."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Reproducible solo-photographer example (500 edited photos per month × 12 months = 6,000 edited photos/year, USD, checked 9 Dec 2026): ",
-            "b": true
-          },
-          {
-            "t": "On base editing alone ($0.05/photo on Imagen PAYG, easily clearing the $7/month [$84/year] minimum base fee), Imagen totals $300/year vs. Aftershoot Edit at $360/year ($30/month billed annually; $35/month month-to-month)—so Imagen saves $60/year below the 7,200-photo break-even. Add AI Crop and AI Straighten ($0.07/photo total on Imagen PAYG), and Imagen rises to $420/year vs. Aftershoot Edit at $360/year—flipping the math so Aftershoot saves $60/year (break-even: 5,143 edited photos/year). Reproduce both totals in the "
-          },
-          {
-            "t": "annual editing cost calculator above",
-            "href": "#compare-editing-costs"
-          },
-          {
-            "t": "."
+            "t": "Imagen added AI culling as a cloud-based add-on ($12/month billed annually = $144/year, or $18/month monthly; included in Limitless) with 2 free culling projects to try. Because culling runs in the cloud, it offloads work from older laptops and adds features such as Cull to Exact Number and Cull Edited Previews, at the cost of requiring steady internet."
           }
         ],
         "cls": ""
       },
       {
         "type": "h2",
-        "text": "Culling: Aftershoot's home turf",
-        "id": "culling-aftershoot-s-home-turf"
+        "id": "which-is-better-for-ai-editing",
+        "text": "Which is better for AI photo editing?",
+        "aliases": [
+          "editing-imagen-s-home-turf"
+        ]
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "Aftershoot built its reputation here. You import a shoot and it analyses sharpness, expressions, open eyes, duplicates, pose variations, and overall quality, then makes the selections for you. It is the more automated of the two, and the company reports it cuts manual selection time by up to 80 percent."
+            "t": "Both tools train custom editing profiles from your past catalogs, and both offer fast on-ramps if you do not have thousands of past edits ready:"
           }
         ],
         "cls": ""
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Imagen culls too, but it is a secondary feature rather than the main event. It does have one genuinely clever twist: it uses a \"cull in\" approach that focuses on picking keepers, and it can show you edited previews while you are still culling. Seeing roughly what the final edit will look like while choosing keepers is useful, and no other tool really does it."
-          }
-        ],
-        "cls": ""
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Imagen AI profiles: ",
+              "b": true
+            },
+            {
+              "t": "Requires at least 2,000 suitable edited photos in one consistent style for a Personal AI Profile. Newer shooters can start immediately with a Lite Personal AI Profile (built from a Lightroom Classic preset and a short survey) or ready-made Talent AI Profiles. See our "
+            },
+            {
+              "t": "Imagen AI review",
+              "href": "/imagen-ai-review"
+            },
+            {
+              "t": "."
+            }
+          ],
+          [
+            {
+              "t": "Aftershoot profiles: ",
+              "b": true
+            },
+            {
+              "t": "Requires at least 2,500 edited images for a Professional AI Profile (5,000 recommended by Aftershoot for best consistency). Photographers without a large back catalog can start immediately using Instant AI Profiles (created from a Lightroom preset) or Marketplace creator profiles."
+            }
+          ]
+        ]
       },
       {
         "type": "p",
         "runs": [
           {
-            "t": "The honest caveat on both: neither is hands-off. Photographers consistently report needing a review pass, particularly in low light and fast-moving scenes. Budget for that regardless of which you pick."
-          },
+            "t": "Because we have not run controlled head-to-head accuracy tests across identical RAW catalogs, we do not declare one tool objectively more accurate on editing quality. Run the same finished wedding through Aftershoot’s 30-day free trial and Imagen’s 1,000 free edits to compare skin tones and white balance on your own camera files."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "which-works-better-without-internet",
+        "text": "Which works better without internet?",
+        "aliases": [
+          "where-they-run-and-why-it-matters"
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
           {
-            "t": " Both tools integrate tightly with Adobe catalogs, which we break down in "
+            "t": "Aftershoot has the clear advantage for travel and low-bandwidth venues: after initial sign-in, routine culling, editing, and retouching run locally on macOS and Windows. Two documented actions still upload data—training a custom Professional AI Profile and low-resolution copies if the default \"Help improve Aftershoot’s AI\" toggle remains on (you can disable it in settings). Imagen AI is cloud-based for both culling and editing, so it requires an internet connection whenever you process a project."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "h2",
+        "id": "lightroom-classic-and-capture-one",
+        "text": "Which works better with Lightroom Classic and Capture One?",
+        "aliases": [
+          "what-each-one-misses"
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Both tools integrate smoothly with Adobe Lightroom Classic—which remains the standard desktop catalog for high-volume wedding workflows (see "
           },
           {
             "t": "Lightroom vs Lightroom Classic",
             "href": "/lightroom-vs-lightroom-classic"
           },
           {
-            "t": "."
+            "t": "). The divergence is Capture One and standalone export:"
           }
         ],
         "cls": ""
       },
       {
-        "type": "img",
-        "src": "/assets/aftershoot-homepage.webp",
-        "alt": "Aftershoot culling",
-        "cap": "Aftershoot culling"
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Aftershoot: ",
+              "b": true
+            },
+            {
+              "t": "Integrates natively with Adobe Lightroom Classic, Capture One catalogs/sessions, and Adobe Bridge, exporting ratings and edits back to your editing app for final JPEG export."
+            }
+          ],
+          [
+            {
+              "t": "Imagen AI: ",
+              "b": true
+            },
+            {
+              "t": "Built primarily around Adobe Lightroom Classic catalogs, with Adobe Photoshop and Adobe Bridge supported via Adobe Camera Raw (XMP metadata), plus a built-in editor and direct export/delivery. Imagen does not offer native Capture One catalog integration—Capture One users would be limited to folder-based XMP workflows rather than native catalog sync."
+            }
+          ]
+        ]
       },
       {
         "type": "h2",
-        "text": "Editing: Imagen's home turf",
-        "id": "editing-imagen-s-home-turf"
+        "id": "other-options-and-final-pick",
+        "text": "Other alternatives to consider before choosing",
+        "aliases": [
+          "so-which-one"
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Imagen is the stronger editor, and its reputation for skin tones on weddings and portraits is well earned. It delivers clean, consistent edits directly inside Lightroom Classic."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Its edge comes from two things. First, personal profiles: Imagen's personal AI profile learns from over 2,000 of your edited photos to replicate your style. Second, and this matters if you are newer, it offers Talent profiles built by well-known photographers, so you can get a strong look immediately without a big back catalogue of your own edits."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Aftershoot's editing is capable but asks more of you. Its personal profiles want 2,500 or more of your previously edited RAW files, with 5,000 plus recommended for best accuracy. If you do not have thousands of consistently edited photos already, you are leaning on its marketplace styles rather than a profile trained on you."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "So if you are early in your career, Imagen's borrowed-style approach gets you a good result faster.",
-            "b": 1
+            "t": "Comparing other flat-rate or local options? Read "
           },
           {
-            "t": " If you have years of consistent edits behind you, either tool can learn from them."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "img",
-        "src": "/assets/imagen-ai-review-home-page-1536x994.webp",
-        "alt": "Imagen editing in Lightroom",
-        "cap": "Imagen editing in Lightroom"
-      },
-      {
-        "type": "h2",
-        "text": "Where they run, and why it matters",
-        "id": "where-they-run-and-why-it-matters"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "This is the difference people underrate until it bites them."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Aftershoot runs locally.",
-            "b": 1
+            "t": "Narrative AI vs Imagen AI",
+            "href": "/narrative-select-vs-imagen-ai"
           },
           {
-            "t": " Your images remain on your computer for routine work (uploads occur only if you enable album-level learning or train a custom editing profile), you can work on a plane or at a venue with bad wifi, and there is no upload wait. The trade-off is that your machine does the work: Aftershoot lists 8 GB of RAM and a relatively recent CPU as its minimum, and warns that some integrated or low-memory GPUs can limit previews and retouching."
+            "t": " or our full "
           },
           {
-            "t": " To see how studios reclaimed full editing days with these tools, read "
+            "t": "Aftershoot alternatives",
+            "href": "/aftershoot-alternatives"
           },
           {
-            "t": "how AI culling changed wedding post-production",
-            "href": "/how-ai-culling-changed-wedding-post-production"
-          },
-          {
-            "t": "."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Imagen processes in the cloud.",
-            "b": 1
-          },
-          {
-            "t": " That makes it far lighter on your computer, it runs fine on 8GB of RAM, but it needs a stable, fast internet connection. On an older laptop that is an advantage. On a slow connection with a 4,000 image wedding, it is a real bottleneck."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "One more workflow point. Aftershoot exports to Lightroom Classic, Capture One, Photoshop, or straight to a folder. Imagen is built around Lightroom Classic. Imagen’s documentation lists Lightroom Classic, Lightroom, Photoshop and Bridge. Capture One is not listed."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "h2",
-        "text": "What each one misses",
-        "id": "what-each-one-misses"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Aftershoot's weak spots.",
-            "b": 1
-          },
-          {
-            "t": " Editing profiles need a large back catalogue to shine. Culling needs review in difficult light. Extra editing profiles and some tools cost add-on fees on top of the plan."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Imagen’s weak spots. ",
-            "b": true
-          },
-          {
-            "t": "Pay-as-you-go pricing scales directly with volume, and Limitless is restricted to solo shooters editing their own work. Cloud processing requires an active internet connection and substantial upload bandwidth for large catalogs. Culling is a secondary feature rather than a dedicated tool. Finally, optional AI add-ons ($0.01 each for crop, straighten, subject mask, and smooth skin) increase base editing from $0.05 to $0.09 per photo."
+            "t": " guide."
           }
         ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Neither replaces your judgment. The realistic gain from either is time, not a hands-off pipeline."
+            "t": "For the complete category ranking across culling, editing, and retouching, see "
           },
           {
-            "t": " For film-look color grading outside standard Lightroom profiles, see our "
-          },
-          {
-            "t": "fylm.ai alternatives",
-            "href": "/fylm-ai-alternatives"
-          },
-          {
-            "t": " roundup."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "h2",
-        "text": "So, which one?",
-        "id": "so-which-one"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Choose Aftershoot if",
-            "b": 1
-          },
-          {
-            "t": " you shoot weddings or events at volume, you want predictable costs, you work where the internet is unreliable, or you want culling, editing, and retouching in one place."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Choose Imagen if",
-            "b": 1
-          },
-          {
-            "t": " you edit in Lightroom Classic, your volume is moderate or seasonal, editing quality and style matching matter more to you than culling, or you are newer and want to borrow a professional look immediately."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "A lot of photographers use both.",
-            "b": 1
-          },
-          {
-            "t": " Cull in Aftershoot, edit in Imagen. It costs more, but it puts each tool on the job it is actually best at."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Both let you try before paying. Aftershoot offers a 30-day free trial with full access and no credit card required. Run each on the same real shoot and compare the output yourself. That test tells you more than any comparison article, including this one."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "cta",
-        "text": "Try Aftershoot free",
-        "href": "https://aftershoot.com",
-        "ext": 1
-      },
-      {
-        "type": "cta",
-        "text": "Try Imagen AI",
-        "href": "https://imagen-ai.com",
-        "ext": 1
-      },
-      {
-        "type": "h2",
-        "text": "FAQ",
-        "id": "faq"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Is Aftershoot or Imagen cheaper?\n",
-            "b": true
-          },
-          {
-            "t": "It depends on your volume and business structure. Aftershoot charges a flat fee ($360/yr for Edit, $540/yr for Complete) with unlimited local processing, making it significantly cheaper at high wedding volume. Imagen charges $0.05 per photo on pay-as-you-go (winning at low portrait volume under 7,200 edited photos/year (or about 5,143 with crop and straighten), but also offers a flat Limitless subscription ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo photographers."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Which has better AI culling?",
-            "b": 1
-          },
-          {
-            "t": "\nAftershoot, and it is the tool's core strength. Imagen culls too, and its ability to preview edits while culling is genuinely useful, but culling is not its main focus. Both companies publish accuracy figures measured in different ways, so treat those numbers with caution."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Which has better AI editing?",
-            "b": 1
-          },
-          {
-            "t": "\nImagen generally, particularly for skin tones in weddings and portraits, and its Talent profiles let newer photographers borrow a professional look immediately. Aftershoot's editing is solid but its personal profiles need thousands of your past edits to shine."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Does Aftershoot work offline?",
-            "b": 1
-          },
-          {
-            "t": "\nYes. Aftershoot processes locally on your computer, so routine culling, editing, and retouching run locally with no internet needed, with uploads occurring only for custom profile training or if album-level learning is enabled. Imagen requires an internet connection because it processes in the cloud."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Can I use both together?",
-            "b": 1
-          },
-          {
-            "t": "\nYes, and many photographers do. A common setup is culling in Aftershoot and editing in Imagen. You pay for both, but each handles the job it is strongest at."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Do these tools work with Capture One?",
-            "b": 1
-          },
-          {
-            "t": "\nAftershoot exports to Capture One. Imagen is built around Lightroom Classic and sources conflict on its Capture One support, so confirm directly with Imagen before subscribing."
-          }
-        ],
-        "cls": ""
-      },
-      {
-        "type": "hr"
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "t": "Related: ",
-            "i": 1
-          },
-          {
-            "t": "Best FilterPixel alternatives",
-            "i": 1,
-            "href": "/filterpixel-alternatives"
-          },
-          {
-            "t": " · ",
-            "i": 1
-          },
-          {
-            "t": "Best AI culling and editing software",
-            "i": 1,
+            "t": "best AI culling and editing software",
             "href": "/best-ai-culling-editing-software"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "faq",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Is Aftershoot or Imagen AI cheaper? ",
+            "b": true
+          },
+          {
+            "t": "For editing only on annual billing, Imagen pay-as-you-go base editing ($0.05/photo) is cheaper below 7,200 edited photos per year, while Aftershoot Edit ($360/year) is cheaper above 7,200 photos. Adding Crop and Straighten on Imagen ($0.07/photo) lowers the crossover to about 5,143 photos per year."
           }
         ],
         "cls": ""
@@ -9142,21 +9250,67 @@
         "type": "p",
         "runs": [
           {
-            "t": "· ",
-            "i": 1
+            "t": "Can I use Aftershoot for culling and Imagen for editing? ",
+            "b": true
           },
           {
-            "t": "Best CRM for wedding photographers",
-            "i": 1,
-            "href": "/best-crm-wedding-photographers"
+            "t": "Yes. At 6,000 edited photos/year on steady monthly volume, Aftershoot Select ($120/year) plus Imagen PAYG base editing ($300/year) totals $420/year—less than Aftershoot Select + Edit ($480/year). Note that Aftershoot Select does not waive Imagen’s $7/month minimum during zero-edit months."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Imagen AI work with Capture One? ",
+            "b": true
+          },
+          {
+            "t": "Imagen AI is built primarily for Adobe Lightroom Classic (with Photoshop and Bridge supported via Adobe Camera Raw XMP) and does not provide native Capture One catalog integration. Aftershoot supports Capture One natively alongside Lightroom Classic."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Who qualifies for Imagen AI Limitless? ",
+            "b": true
+          },
+          {
+            "t": "Individual photographers who personally shoot and edit their own work—including those assisted by an occasional second shooter under Imagen’s terms—can qualify for Limitless ($129/month billed annually). Multi-photographer studios and independent associate teams use Pay-As-You-Go or Business plans."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "How many photos are needed to train a personal AI profile? ",
+            "b": true
+          },
+          {
+            "t": "Imagen AI requires at least 2,000 edited photos in one consistent style (or offers a Lite Personal AI Profile and Talent AI Profiles). Aftershoot requires at least 2,500 edited images for a Professional AI Profile (5,000 recommended), and also offers Instant AI Profiles from Lightroom presets and Marketplace profiles."
+          }
+        ],
+        "cls": ""
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "t": "Does Imagen AI offer a free trial? ",
+            "b": true
+          },
+          {
+            "t": "Imagen offers 1,000 free edits with no credit card required, plus two free AI culling projects. Aftershoot offers a 30-day free trial with unlimited images."
           }
         ],
         "cls": ""
       }
-    ],
-    "images": [
-      "/assets/aftershoot-homepage.webp",
-      "/assets/imagen-ai-review-home-page-1536x994.webp"
     ]
   },
   "best-ai-culling-editing-software": {
@@ -10065,7 +10219,7 @@
             "b": true
           },
           {
-            "t": "Pay-as-you-go from $0.05/photo (min $7/mo); flat Limitless plan ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo shooters; free trial edits (number not published) plus 2 free AI culling projects."
+            "t": "Pay-as-you-go from $0.05/photo (min $7/mo); flat Limitless plan ($129/mo annual [$1,548/yr] or $165/mo monthly) for eligible solo shooters; 1,000 free edits with no credit card required, plus two free AI culling projects."
           }
         ]
       },
@@ -20218,7 +20372,7 @@
               "b": true
             },
             {
-              "t": "Imagen gives new accounts free trial edits and two free AI culling projects; it does not publish the number of free edits."
+              "t": "Imagen gives new accounts 1,000 free edits with no credit card required, plus two free AI culling projects."
             }
           ]
         ]
@@ -27651,17 +27805,28 @@
   },
   "imagen-ai-alternatives": {
     "title": "Best Imagen AI Alternatives: Flat-Rate and Local AI Photo Editors",
-    "meta": "Research-based guide to the best Imagen AI alternatives.",
-    "disclosure": "We compare Imagen AI against five verified editing and culling alternatives using current pricing checked on 9 Dec 2026.",
+    "meta": "Research-based guide to the best Imagen AI alternatives for professional photographers.",
+    "disclosure": "Research-based comparison built from official vendor pricing and product pages checked on 9 Dec 2026. We have not run a hands-on side-by-side speed or edit-quality benchmark across all five tools. Some links are affiliate links.",
     "blocks": [
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "The best Imagen AI alternatives in 2026 are Aftershoot Edit ($30/mo yearly) or Complete ($45/mo yearly) for unlimited local editing without per-photo fees, Narrative Select Premium ($40/mo yearly) for combined assisted culling and style-trained editing, FilterPixel Standard ($14.99/mo yearly, $180/yr) for hybrid culling and editing, Evoto (credits from $89/yr) for dedicated portrait retouching, and Photon by Aftershoot (free) for guided manual RAW editing."
+            "t": "Quick answer: ",
+            "b": true
+          },
+          {
+            "t": "The best alternatives to Imagen AI for professional photographers depend on why you are switching. For unlimited local AI culling and editing with zero per-photo fees, choose "
+          },
+          {
+            "t": "Aftershoot",
+            "href": "/aftershoot-review"
+          },
+          {
+            "t": " (Edit $30/month, Select + Edit $40/month, or Complete $45/month billed annually). For fast local face-panel culling plus style-trained AI editing, choose Narrative Premium ($40/month billed annually). For a lower-cost hybrid plan, choose FilterPixel Standard ($14.99/month billed annually). For dedicated commercial skin and stray-hair retouching, choose Evoto (credits from $89/year). Photon by Aftershoot ($0) is a free manual RAW editor with an AI Coach—not an automated batch editor."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -27670,12 +27835,19 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Imagen AI charges $0.05/photo with a $7/month base fee (plus $0.01/photo for extra AI tools like Crop, Straighten, Subject Mask, and Smooth Skin, and $12/month for AI culling), or $129/month billed annually ($1,548/yr) for Limitless. That pay-as-you-go model works well for seasonal studios, but high-volume wedding photographers often look for flat-rate or local alternatives once annual editing bills climb past $500–$800."
+            "t": "Imagen AI charges $0.05/photo with a $7/month base fee (plus $0.01/photo for extra AI tools such as Crop, Straighten, Subject Mask, and Smooth Skin, and $12/month billed annually for AI culling), or $129/month billed annually ($1,548/year) for Limitless. Pay-as-you-go works well for low-volume or seasonal photographers, but high-volume wedding and event studios often look for flat-rate or local alternatives once annual editing bills pass $500 to $800. You can model your own photo volume in our "
+          },
+          {
+            "t": "Aftershoot vs Imagen AI cost calculator",
+            "href": "/aftershoot-vs-imagen#compare-editing-costs"
+          },
+          {
+            "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "table",
@@ -27721,7 +27893,7 @@
             ],
             [
               {
-                "t": "Unlimited local edits with zero per-photo fees; Complete adds culling & retouching"
+                "t": "Unlimited local edits with zero per-photo fees; Complete adds culling and retouching"
               }
             ],
             [
@@ -27746,12 +27918,12 @@
             ],
             [
               {
-                "t": "Narrative Select Premium"
+                "t": "Narrative Premium"
               }
             ],
             [
               {
-                "t": "Combines Close-ups Panel culling with style-trained AI editing at a flat annual fee"
+                "t": "Combines Close-ups Panel local culling with style-trained AI editing at a flat annual fee"
               }
             ],
             [
@@ -27761,7 +27933,7 @@
             ],
             [
               {
-                "t": "Visit Narrative Select",
+                "t": "Visit Narrative",
                 "href": "/go/narrative-select?to=pricing",
                 "ext": 1,
                 "sponsored": true
@@ -27831,7 +28003,7 @@
           [
             [
               {
-                "t": "Free learning-focused RAW editor"
+                "t": "Free manual RAW editor (not batch AI)"
               }
             ],
             [
@@ -27841,7 +28013,7 @@
             ],
             [
               {
-                "t": "Zero-subscription desktop RAW & JPEG editor with interactive AI Coach"
+                "t": "Zero-subscription desktop RAW & JPEG editor with an AI Coach for manual learning"
               }
             ],
             [
@@ -27862,17 +28034,319 @@
       },
       {
         "type": "h2",
+        "id": "side-by-side-comparison",
+        "text": "Side-by-side comparison: pricing, processing, and limits"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Not every alternative replaces the same parts of Imagen AI. The table below compares published annual pricing, per-photo charges, local versus cloud processing, workflow coverage, and the primary limitation of each option."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "Imagen AI alternatives compared by pricing, processing, features and limitations, checked 9 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Tool"
+            }
+          ],
+          [
+            {
+              "t": "Primary use case"
+            }
+          ],
+          [
+            {
+              "t": "Annual pricing"
+            }
+          ],
+          [
+            {
+              "t": "Per-photo pricing"
+            }
+          ],
+          [
+            {
+              "t": "Local vs cloud"
+            }
+          ],
+          [
+            {
+              "t": "Culling"
+            }
+          ],
+          [
+            {
+              "t": "Editing"
+            }
+          ],
+          [
+            {
+              "t": "Retouching"
+            }
+          ],
+          [
+            {
+              "t": "Main limitation"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Aftershoot"
+              }
+            ],
+            [
+              {
+                "t": "High-volume flat-rate local batch workflow"
+              }
+            ],
+            [
+              {
+                "t": "Edit $360/yr; Select + Edit $480/yr; Complete $540/yr"
+              }
+            ],
+            [
+              {
+                "t": "None ($0/photo)"
+              }
+            ],
+            [
+              {
+                "t": "Local routine processing (cloud only for profile training or optional AI toggle)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (Select, Select + Edit, Complete)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (Edit, Select + Edit, Complete)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (Retouch, Complete)"
+              }
+            ],
+            [
+              {
+                "t": "Needs local RAM/GPU headroom; 2,500-photo min for Professional profile"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Narrative"
+              }
+            ],
+            [
+              {
+                "t": "Photographer-guided local culling + AI presets"
+              }
+            ],
+            [
+              {
+                "t": "Lite $120/yr; Standard $240/yr; Premium $480/yr; Ultra $720/yr"
+              }
+            ],
+            [
+              {
+                "t": "None ($0/photo)"
+              }
+            ],
+            [
+              {
+                "t": "Local culling & pre-edit; cloud upload for Personal AI Preset training"
+              }
+            ],
+            [
+              {
+                "t": "Yes (all tiers; AI First Pass from Standard)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (Standard+; personal presets on Premium+)"
+              }
+            ],
+            [
+              {
+                "t": "No dedicated portrait retouching suite"
+              }
+            ],
+            [
+              {
+                "t": "Personal AI Presets require Premium ($480/yr); Capture One receives no AI edits"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "FilterPixel"
+              }
+            ],
+            [
+              {
+                "t": "Budget flat-rate hybrid culling & editing"
+              }
+            ],
+            [
+              {
+                "t": "Standard $180/yr; Pro $419.88/yr; Studio $779.88/yr"
+              }
+            ],
+            [
+              {
+                "t": "None ($0/photo)"
+              }
+            ],
+            [
+              {
+                "t": "Hybrid (local basic culling + cloud DeepCull)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (unlimited basic; 20 DeepCull/yr on Standard)"
+              }
+            ],
+            [
+              {
+                "t": "Yes (included on Standard+)"
+              }
+            ],
+            [
+              {
+                "t": "No dedicated pixel-level retouching"
+              }
+            ],
+            [
+              {
+                "t": "DeepCull cloud shoots are capped on Standard (20/yr)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Evoto"
+              }
+            ],
+            [
+              {
+                "t": "Commercial portrait & headshot retouching"
+              }
+            ],
+            [
+              {
+                "t": "From $89/yr (Starter, 800 credits); Basic $149/yr (1,600 credits)"
+              }
+            ],
+            [
+              {
+                "t": "Credit-based on retouched exports (color-only exports unlimited)"
+              }
+            ],
+            [
+              {
+                "t": "Cloud-connected desktop app"
+              }
+            ],
+            [
+              {
+                "t": "No dedicated high-volume wedding culling"
+              }
+            ],
+            [
+              {
+                "t": "Color adjustments included"
+              }
+            ],
+            [
+              {
+                "t": "Yes (skin, stray hair, glare, clothing)"
+              }
+            ],
+            [
+              {
+                "t": "Credit cost adds up on large retouched wedding deliveries"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Photon by Aftershoot"
+              }
+            ],
+            [
+              {
+                "t": "Free manual RAW & JPEG editing with AI Coach"
+              }
+            ],
+            [
+              {
+                "t": "Free ($0)"
+              }
+            ],
+            [
+              {
+                "t": "None ($0/photo)"
+              }
+            ],
+            [
+              {
+                "t": "Desktop app"
+              }
+            ],
+            [
+              {
+                "t": "No automated batch culling"
+              }
+            ],
+            [
+              {
+                "t": "Manual RAW/JPEG adjustments only"
+              }
+            ],
+            [
+              {
+                "t": "No automated batch retouching"
+              }
+            ],
+            [
+              {
+                "t": "Not an automated batch AI editor like Imagen AI"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h2",
         "id": "worked-break-even-math",
         "text": "Worked break-even math: when Imagen AI costs more than flat-rate alternatives"
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "To see whether switching saves money, multiply your annual edited image count by Imagen’s per-photo rate. Suppose you shoot 25 weddings a year and edit 800 keepers per wedding (20,000 edited photos/year):"
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "ul",
@@ -27883,34 +28357,35 @@
               "b": true
             },
             {
-              "t": "20,000 photos × $0.05 = $1,000/year. Adding two extra AI tools (Crop + Straighten at $0.01 each) raises that to $1,400/year, and adding AI culling ($12/mo = $144/yr) brings the total to $1,544/year—virtually identical to Imagen Limitless ($1,548/yr annual)."
+              "t": "20,000 photos × $0.05 = $1,000/year. Adding two extra AI tools (such as Crop + Straighten at $0.01/photo each) raises that to $1,400/year, and adding AI culling ($12/month billed annually = $144/year) brings the total to $1,544/year—almost identical to Imagen Limitless ($1,548/year billed annually)."
             }
           ],
           [
             {
-              "t": "Aftershoot Complete: ",
+              "t": "Aftershoot Edit / Select + Edit / Complete: ",
               "b": true
             },
             {
-              "t": "$540/year flat ($45/mo billed yearly) for unlimited culling, editing, and retouching—saving roughly $1,000/year at 20,000 photos."
+              "t": "Edit is $360/year (saving $640/year versus Imagen base editing alone), Select + Edit is $480/year (saving $664/year versus Imagen base + culling, or $1,064/year versus Imagen base + two tools + culling), and Complete is $540/year (saving $1,004/year versus Imagen’s $1,544/year stack while adding local portrait retouching)."
             }
           ],
           [
             {
-              "t": "Narrative Select Premium: ",
+              "t": "Narrative Premium: ",
               "b": true
             },
             {
-              "t": "$480/year flat ($40/mo billed yearly) for assisted culling plus style-trained AI editing—saving roughly $920–$1,064/year."
+              "t": "$480/year flat ($40/month billed annually) for assisted local culling plus Personal AI Presets—saving $664/year versus Imagen base + culling ($1,144/year), or $1,064/year versus Imagen with two extra tools + culling ($1,544/year)."
             }
           ]
         ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Conversely, if you edit only 4,000 photos/year (about 5 weddings or 40 mini-sessions), Imagen pay-as-you-go costs roughly $200/year for base edits—making it cheaper than both Aftershoot Edit ($360/yr) and Narrative Premium ($480/yr). For the full head-to-head breakdown, read "
+            "t": "Conversely, if you edit only 4,000 photos/year (about 5 weddings or 40 mini-sessions), Imagen pay-as-you-go costs roughly $200/year for base edits (assuming steady usage or active $7/month rollover credit)—making it cheaper than Aftershoot Edit ($360/year) and Narrative Premium ($480/year). For the full head-to-head breakdown, read "
           },
           {
             "t": "Aftershoot vs Imagen AI",
@@ -27926,8 +28401,7 @@
           {
             "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -27936,30 +28410,38 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Aftershoot is the most direct replacement for photographers leaving Imagen AI because of per-photo bills or cloud-upload delays. Edit alone costs $30/month billed yearly ($360/yr), Select + Edit is $40/month ($480/yr), and Complete is $45/month ($540/yr) with portrait retouching included. Routine editing runs locally on macOS and Windows with a 30-day free trial. See "
+            "t": "Aftershoot is the most direct replacement for photographers leaving Imagen AI because of per-photo bills or cloud-upload delays. Edit alone costs $30/month billed annually ($360/year), Select + Edit is $40/month ($480/year), and Complete is $45/month ($540/year) with portrait retouching included. Routine editing runs locally on macOS and Windows with a 30-day free trial. See "
           },
           {
             "t": "Aftershoot pricing",
             "href": "/aftershoot-pricing"
           },
           {
-            "t": " for all three billing cycles."
+            "t": " for all billing cycles, or read our full "
+          },
+          {
+            "t": "Aftershoot review",
+            "href": "/aftershoot-review"
+          },
+          {
+            "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
         "id": "2-narrative-select-premium",
-        "text": "2. Narrative Select Premium: best if you want assisted culling plus editing"
+        "text": "2. Narrative Premium: best if you want assisted culling plus editing"
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Narrative Select Premium ($40/month billed yearly, $480/yr, or $59/month monthly) pairs Narrative’s fast local RAW viewer and Close-ups Panel with AI editing trained in your style. Like Aftershoot, it charges zero per-photo fees and exports straight into Lightroom Classic and Capture One. Read our "
+            "t": "Narrative Premium ($40/month billed annually, $480/year, or $59/month monthly) pairs Narrative’s fast local RAW viewer and Close-ups Panel with Personal AI Presets trained in your style. Like Aftershoot, it charges zero per-photo fees; AI preset edits apply when you ship to Lightroom Classic, Lightroom CC, or Photoshop on Mac (Capture One on Mac receives photos without AI preset edits). Read our "
           },
           {
             "t": "Narrative Select review",
@@ -27968,8 +28450,7 @@
           {
             "t": " for full tier details."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -27978,9 +28459,10 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "FilterPixel Standard ($14.99/month billed annually, $180/year) bundles unlimited basic culling and editing with 20 DeepCull shoots per year and no per-photo fees. It is particularly appealing if you edit on an older laptop and want a free 3-shoot trial before paying. See our "
+            "t": "FilterPixel Standard ($14.99/month billed annually, $180/year) bundles unlimited basic culling and editing with 20 DeepCull cloud shoots per year and no per-photo fees. It is worth considering if you want a lower annual subscription and a free 3-shoot trial before paying. See our "
           },
           {
             "t": "FilterPixel review",
@@ -27989,8 +28471,7 @@
           {
             "t": " for details."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -27999,9 +28480,10 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Imagen AI excels at Lightroom slider consistency, not pixel-level skin or stray-hair cleanup. Evoto (credits from $89/yr on Starter Plan-800 or $149/yr on Basic Plan-1600, with a 7-day 50-credit trial and unlimited color-only exports) handles commercial portrait retouching far beyond Lightroom sliders. Compare Evoto’s credit model against flat-rate retouching in "
+            "t": "Imagen AI focuses on Lightroom slider consistency rather than pixel-level skin or stray-hair cleanup. Evoto (credits from $89/year on Starter Plan-800 or $149/year on Basic Plan-1600, with a 7-day 50-credit trial and unlimited color-only exports) handles commercial portrait retouching beyond standard Lightroom sliders. Compare Evoto’s credit model against flat-rate retouching in "
           },
           {
             "t": "Aftershoot vs Evoto",
@@ -28010,19 +28492,26 @@
           {
             "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
         "id": "5-photon",
-        "text": "5. Photon by Aftershoot: best $0 alternative for manual RAW learning"
+        "text": "5. Photon by Aftershoot: free manual RAW editor (not a batch AI replacement)"
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "If you do not shoot high enough volume to justify any AI editing subscription, Photon by Aftershoot is a free desktop RAW and JPEG editor for macOS and Windows with a built-in AI Coach that teaches manual adjustments. Read our "
+            "t": "Photon by Aftershoot is a free ($0) desktop RAW and JPEG editor for macOS and Windows with an interactive AI Coach that guides manual adjustments. To be clear, Photon is "
+          },
+          {
+            "t": "not",
+            "b": true
+          },
+          {
+            "t": " an automated batch AI editing replacement for Imagen AI—it is meant for photographers who shoot lower volume or want to edit manually without a subscription. Read our "
           },
           {
             "t": "Photon by Aftershoot review",
@@ -28034,25 +28523,34 @@
           {
             "t": "best AI culling and editing software guide",
             "href": "/best-ai-culling-editing-software"
+          },
+          {
+            "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "and "
+            "t": "If you are looking specifically for film-emulation color grading rather than batch wedding AI, see "
           },
           {
             "t": "fylm.ai alternatives",
             "href": "/fylm-ai-alternatives"
           },
           {
-            "t": " for film-emulation grading."
+            "t": ". To match your shoot volume to a culling stack first, try our "
+          },
+          {
+            "t": "culling tool finder",
+            "href": "/tools/culling-tool-finder"
+          },
+          {
+            "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -28061,21 +28559,21 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "The biggest hesitation photographers have when leaving Imagen AI is losing a tuned Personal AI Profile that already matches their Lightroom Classic catalog. The safest way to switch is to export a clean training set of 3,000 to 5,000 of your best, most consistently edited Lightroom Classic photos from the last 12 months—excluding experimental black-and-white tests or heavily backlit anomalies—and build your replacement profile in parallel during a free trial."
+            "t": "The biggest hesitation photographers have when leaving Imagen AI is rebuilding a Personal AI Profile that already matches their Lightroom Classic catalog. The safest way to switch is to export a clean training set of 3,000 to 5,000 of your most consistently edited Lightroom Classic photos from the last 12 months—excluding experimental black-and-white tests or heavily mixed lighting outliers—and train your replacement profile in parallel during a free trial."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Run the same test wedding through both your existing Imagen profile and your new flat-rate profile (for example, Aftershoot Edit’s 30-day trial or Narrative Select Premium’s free trial). Compare skin tones, white balance across tungsten receptions, and highlight recovery side by side in Lightroom Classic’s Survey View before cancelling Imagen’s $7/month base plan. That parallel pass removes guesswork and confirms whether your flat-rate savings come with zero extra manual tweaking."
+            "t": "Run the same test wedding through both your existing Imagen profile and your new flat-rate profile (for example, Aftershoot’s 30-day trial or Narrative’s 30-day Ultra trial). Compare skin tones, white balance across tungsten receptions, and highlight recovery side by side in Lightroom Classic’s Survey View before cancelling Imagen’s $7/month base plan."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -28084,15 +28582,16 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Stay on Imagen AI if you shoot fewer than 6,000 to 7,000 edited photos a year, prefer zero local CPU load on a thin laptop, and value per-photo billing that drops to the $7/month base fee (rolling over as export credit) during quiet months. Switch to Aftershoot Complete ($540/year) or Narrative Select Premium ($480/year) once your annual volume crosses 10,000+ edited frames or when per-photo add-on fees ($0.01/photo for Crop, Straighten, Subject Mask, and Smooth Skin) push your yearly total above $600."
+            "t": "Stay on Imagen AI if you edit fewer than 6,000 to 7,000 photos a year, prefer zero local CPU load on an older laptop, and want per-photo billing that drops to the $7/month base fee (rolling over as export credit while active) during quiet months. Switch to Aftershoot Complete ($540/year) or Narrative Premium ($480/year) once your annual volume crosses 7,200 to 10,000+ edited frames or when per-photo add-ons ($0.01/photo each) push your yearly total above $500 to $600."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "For culling-only comparisons before you pick an editing stack, see "
@@ -28107,15 +28606,18 @@
           {
             "t": "Narrative Select vs Aftershoot",
             "href": "/narrative-select-vs-aftershoot"
+          },
+          {
+            "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": ". Once your editing pipeline is locked in, make sure your delivery costs scale just as cleanly by checking our "
+            "t": "Once your editing pipeline is locked in, make sure your client gallery delivery costs scale just as cleanly by checking our "
           },
           {
             "t": "Pixieset review",
@@ -28124,8 +28626,7 @@
           {
             "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -28134,21 +28635,21 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Whether you move to Aftershoot Edit ($30/month yearly), Aftershoot Complete ($45/month yearly), Narrative Select Premium ($40/month yearly), or FilterPixel Standard ($14.99/month yearly), AI editing quality depends heavily on the consistency of your training catalog and your in-camera exposure discipline. Avoid feeding heavily mixed lighting experiments, extreme sepia presets, or inconsistent white-balance tests into a fresh profile."
+            "t": "Whether you move to Aftershoot Edit ($30/month billed annually), Aftershoot Complete ($45/month billed annually), Narrative Premium ($40/month billed annually), or FilterPixel Standard ($14.99/month billed annually), AI editing consistency depends heavily on training-catalog hygiene and steady in-camera exposure. Avoid feeding mixed lighting experiments, heavy stylized presets, or inconsistent white-balance tests into a fresh profile."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Start with 3,000 to 5,000 cohesive, client-delivered Lightroom Classic edits that represent the exact color palette you want for the coming season. After each wedding or portrait batch, spend 15 to 20 minutes checking skin tones under mixed tungsten/daylight venues and fine-tuning tricky backlit frames manually. Pairing disciplined profile hygiene with a flat-rate local subscription gives high-volume studios both predictable editing quality and substantial annual savings compared to per-photo billing."
+            "t": "Start with 3,000 to 5,000 cohesive, client-delivered Lightroom Classic edits that represent the color palette you want for the coming season. After each wedding or portrait batch, budget time to verify skin tones under mixed tungsten/daylight venues and fine-tune tricky backlit frames manually."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "cta",
@@ -28158,6 +28659,7 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "For a dedicated side-by-side look at local assisted culling versus cloud profiles—including the 6,720-photo annual crossover—read "
@@ -28169,8 +28671,7 @@
           {
             "t": "."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -28179,68 +28680,81 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "What is the cheapest flat-rate alternative to Imagen AI? ",
             "b": true
           },
           {
-            "t": "FilterPixel Standard ($180/yr) is the lowest-cost flat-rate hybrid plan; for purely local unlimited editing, Aftershoot Edit is $360/yr ($30/mo yearly) and Aftershoot Complete is $540/yr ($45/mo yearly)."
+            "t": "FilterPixel Standard ($180/year) is the lowest-cost flat-rate hybrid plan; for purely local unlimited editing, Aftershoot Edit is $360/year ($30/month billed annually) and Aftershoot Complete is $540/year ($45/month billed annually)."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "At what photo volume does Aftershoot become cheaper than Imagen AI? ",
             "b": true
           },
           {
-            "t": "At $0.05/photo base editing, 7,200 photos/year equals Aftershoot Edit ($360/yr). Once you include culling and add-on tools ($0.01/photo each), Aftershoot Complete ($540/yr) typically wins above roughly 7,000–9,000 photos/year."
+            "t": "At $0.05/photo base editing, 7,200 photos/year equals Aftershoot Edit ($360/year). With two $0.01/photo add-ons ($0.07/photo total), the break-even drops to roughly 5,143 photos/year. Once you include AI culling ($144/year) and add-ons, Aftershoot Select + Edit ($480/year) or Complete ($540/year) pulls ahead even earlier."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "Does Imagen AI offer an unlimited plan? ",
             "b": true
           },
           {
-            "t": "Yes. Imagen Limitless costs $129/month billed annually ($1,548/yr) or $165/month billed monthly, with AI culling included."
+            "t": "Yes. Imagen Limitless costs $129/month billed annually ($1,548/year) or $165/month billed monthly, with AI culling included. It is designed for individual photographers (including occasional second-shooter coverage on their own shoots), not multi-photographer studios."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "Which Imagen AI alternative works offline on a laptop? ",
             "b": true
           },
           {
-            "t": "Aftershoot runs routine culling, editing, and retouching locally on your computer (with optional cloud uploads only for custom profile training or if the AI-improvement toggle is enabled)."
+            "t": "Aftershoot runs routine culling, editing, and retouching locally on your computer (uploading only when training a custom profile or if the default-on \"Help improve Aftershoot’s AI\" toggle is left enabled). Narrative also runs culling and pre-edits locally."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Is Photon by Aftershoot a batch replacement for Imagen AI? ",
+            "b": true
+          },
+          {
+            "t": "No. Photon by Aftershoot is a free manual RAW and JPEG editor with an AI Coach for learning adjustments, not an automated high-volume batch AI editor."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "Can I keep using Lightroom Classic with these alternatives? ",
             "b": true
           },
           {
-            "t": "Yes. Aftershoot, Narrative Select, and FilterPixel all export edits and ratings directly back into Adobe Lightroom Classic catalogs."
+            "t": "Yes. Aftershoot, Narrative, and FilterPixel all export edits and ratings directly back into Adobe Lightroom Classic catalogs."
           }
-        ],
-        "cls": ""
+        ]
       }
     ]
   },

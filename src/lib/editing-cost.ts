@@ -36,7 +36,7 @@ export interface EditingCostResult {
   annualSavings: number;
 }
 
-export const EDITING_PRICING_CHECKED = '9 Dec 2026';
+export const EDITING_PRICING_CHECKED = '15 Dec 2026';
 export const AFTERSHOOT_PRICING_URL = 'https://aftershoot.com/aftershoot-pricing-tiers/';
 export const IMAGEN_PRICING_URL = 'https://imagen-ai.com/pricing';
 

@@ -94,13 +94,18 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
       {blocks.map((b, idx) => {
         if (b.isH2) {
           return (
-            <h2
-              key={idx}
-              id={b.id}
-              className="mt-[1.9em] mb-[0.6em] font-serif font-medium text-[clamp(26px,2.5vw,32px)] leading-[1.15] tracking-[-0.01em] text-[#20221F] scroll-mt-24"
-            >
-              {b.text}
-            </h2>
+            <React.Fragment key={idx}>
+              {Array.isArray(b.aliases) &&
+                b.aliases.map((alias: string) => (
+                  <span key={alias} id={alias} aria-hidden="true" className="block h-0 scroll-mt-24" />
+                ))}
+              <h2
+                id={b.id}
+                className="mt-[1.9em] mb-[0.6em] font-serif font-medium text-[clamp(26px,2.5vw,32px)] leading-[1.15] tracking-[-0.01em] text-[#20221F] scroll-mt-24"
+              >
+                {b.text}
+              </h2>
+            </React.Fragment>
           );
         }
 
@@ -133,13 +138,18 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
 
         if (b.isH3) {
           return (
-            <h3
-              key={idx}
-              id={b.id}
-              className="mt-[1.6em] mb-[0.4em] font-sans text-[19px] font-semibold leading-[1.3] text-[#20221F] scroll-mt-24"
-            >
-              {b.text}
-            </h3>
+            <React.Fragment key={idx}>
+              {Array.isArray(b.aliases) &&
+                b.aliases.map((alias: string) => (
+                  <span key={alias} id={alias} aria-hidden="true" className="block h-0 scroll-mt-24" />
+                ))}
+              <h3
+                id={b.id}
+                className="mt-[1.6em] mb-[0.4em] font-sans text-[19px] font-semibold leading-[1.3] text-[#20221F] scroll-mt-24"
+              >
+                {b.text}
+              </h3>
+            </React.Fragment>
           );
         }
 

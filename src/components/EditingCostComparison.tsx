@@ -211,7 +211,7 @@ export function EditingCostComparison() {
             Imagen Limitless eligibility (affects your available plan at this volume)
           </legend>
           <p className="m-0 mb-2.5 text-[14px] text-[#4F3A12]">
-            At {result.editedPhotosPerYear.toLocaleString('en-US')} edited photos/year, Imagen Pay-As-You-Go ({fmtUSD(result.imagenPaygAnnual)}/yr) exceeds Imagen’s solo Limitless tier ($1,548/yr). Do you shoot and edit only your own work?
+            At {result.editedPhotosPerYear.toLocaleString('en-US')} edited photos/year, Imagen Pay-As-You-Go ({fmtUSD(result.imagenPaygAnnual)}/yr) exceeds Imagen’s Limitless tier ($1,548/yr). Do you personally shoot and edit your own work (an occasional second shooter is permitted under Imagen’s terms)?
           </p>
           <div className="flex flex-wrap gap-4 text-[14px] text-[#20221F]">
             <label className="flex items-center gap-2 cursor-pointer">
@@ -222,7 +222,7 @@ export function EditingCostComparison() {
                 onChange={() => handleSoloChange(true)}
                 className="w-4 h-4 accent-[#3159D7]"
               />
-              <span>Yes — solo photographer (eligible for Limitless)</span>
+              <span>Yes — individual photographer (including occasional second shooter)</span>
             </label>
             <label className="flex items-center gap-2 cursor-pointer">
               <input
@@ -232,7 +232,7 @@ export function EditingCostComparison() {
                 onChange={() => handleSoloChange(false)}
                 className="w-4 h-4 accent-[#3159D7]"
               />
-              <span>No — multi-shooter studio / team (ineligible for solo Limitless)</span>
+              <span>No — multi-photographer studio or independent associates</span>
             </label>
           </div>
         </fieldset>
@@ -330,7 +330,7 @@ export function EditingCostComparison() {
               >
                 Imagen AI pricing
               </a>
-              . Estimates use published USD annual list rates; your inputs stay in your browser and are not logged.
+              . Estimates use published USD annual list rates and assume steady annual volume (monthly seasonality is not collected; quiet months with zero edits can still trigger Imagen’s $7/mo minimum, which rolls over as export credit while active). Feature scope differs when retouching is selected (Aftershoot Complete includes full portrait retouching). Your inputs stay in your browser and are not logged.
             </p>
           </div>
         </div>
