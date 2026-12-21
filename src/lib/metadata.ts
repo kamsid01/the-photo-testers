@@ -9,6 +9,8 @@ export interface BuildMetadataInput {
   path: string;
   title: string;
   description: string;
+  ogTitle?: string;
+  ogDescription?: string;
   article?: {
     published: string;
     modified: string;
@@ -57,8 +59,8 @@ export function buildMetadata(p: BuildMetadataInput): Metadata {
       type: p.article ? 'article' : 'website',
       siteName: SITE_NAME,
       url,
-      title: p.title,
-      description: p.description,
+      title: p.ogTitle || p.title,
+      description: p.ogDescription || p.description,
       ...(defaultOgImages ? { images: defaultOgImages } : {}),
       ...(p.article
         ? {
@@ -70,8 +72,8 @@ export function buildMetadata(p: BuildMetadataInput): Metadata {
     },
     twitter: {
       card: 'summary_large_image',
-      title: p.title,
-      description: p.description,
+      title: p.ogTitle || p.title,
+      description: p.ogDescription || p.description,
       ...(p.useGeneratedOgImage ? {} : { images: [`${SITE_URL}/og/default.jpg`] }),
     },
   };

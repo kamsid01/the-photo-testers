@@ -15,6 +15,10 @@ export interface VendorPlan {
   monthly?: number;
   annualPerMonth?: number;
   annualTotal?: number;
+  advertisedAnnualPerMonth?: number;
+  advertisedAnnualTotal?: number;
+  advertisedSourceUrl?: string;
+  country?: string;
   annualBilledMonthly?: number;
   twoYearTotal?: number;
   perpetual?: number;

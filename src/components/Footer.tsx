@@ -324,7 +324,7 @@ export function Footer() {
         >
           <p style={{ margin: 0, maxWidth: '60em' }}>
             © 2026 The Photo Testers. Some links on this site are affiliate links. They never decide our recommendations.{' '}
-            <Link prefetch={false} href="/affiliate-disclosure">Read the disclosure</Link>.
+            <Link prefetch={false} href="/affiliate-disclosure" style={{ color: '#2A4EC2', textDecoration: 'underline', textUnderlineOffset: '2px' }}>Read the disclosure</Link>.
           </p>
         </div>
       </div>

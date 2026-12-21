@@ -6,6 +6,7 @@ import { getImageDimensions } from '@/lib/image-dimensions';
 import { ScrollableTable } from './ScrollableTable';
 import { vendors } from '@/data/vendors';
 import { VendorLink } from '@/components/VendorLink';
+import { HoneyBookMonthlyVsAnnualChart, HoneyBookAnnualCostChart } from './HoneyBookCharts';
 
 function resolveVendorId(href?: string): string | null {
   if (!href) return null;
@@ -309,6 +310,12 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
 
         if (b.isImg) {
           if (b.src.startsWith('/assets/thumbs/')) return null;
+          if (b.src === '/assets/charts/honeybook-monthly-vs-annual.webp') {
+            return <HoneyBookMonthlyVsAnnualChart key={idx} />;
+          }
+          if (b.src === '/assets/charts/honeybook-annual-cost-comparison.webp') {
+            return <HoneyBookAnnualCostChart key={idx} />;
+          }
           const imgDims = getImageDimensions(b.src);
           return (
             <figure key={idx} className="my-5">
@@ -321,7 +328,7 @@ export function ArticleBlocks({ blocks }: { blocks: any[] }) {
                   alt={b.alt || b.cap || 'Software interface screenshot'}
                   width={imgDims.width}
                   height={imgDims.height}
-                  sizes="(max-width: 768px) 100vw, 440px"
+                  sizes={b.src.startsWith('/assets/charts/') ? '(max-width: 768px) 100vw, 760px' : '(max-width: 768px) 100vw, 440px'}
                   loading="lazy"
                   style={{
                     width: '100%',

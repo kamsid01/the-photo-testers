@@ -10835,7 +10835,7 @@
             "type": "p",
             "runs": [
               {
-                "t": "Among larger international tools: Studio Ninja Registered in Australia (Studio Ninja Pty Ltd), bills in USD/local tiers, and serves UK and global photographers with GBP billing and custom VAT rates. Dubsado supports custom named tax items and signs a standard Data Processing Addendum (DPA) on request, while hosting in the US. HoneyBook Payments remains limited to US and Canadian bank accounts."
+                "t": "Among larger international tools: Studio Ninja Registered in Australia (Studio Ninja Pty Ltd), bills in USD/local tiers, and serves UK and global photographers with GBP billing and custom VAT rates. Dubsado supports custom named tax items and signs a standard Data Processing Addendum (DPA) on request, while hosting in the US. HoneyBook operates in the US, Canada, UK, and Australia (following its May 2026 UK and Australia expansion), though it remains US-hosted and is not built for EU-wide VAT regimes."
               }
             ],
             "cls": ""
@@ -11241,7 +11241,7 @@
             ],
             [
               {
-                "t": "Starter $16/mo ($160/yr) / £13/mo (£130/yr); Pro $27/mo ($270/yr) / Starter $16/mo ($160/yr; £13/mo or £130/yr) / Pro $27/mo ($270/yr; £20/mo or £200/yr)"
+                "t": "Starter $16/mo ($160/yr; £13/mo or £130/yr); Pro $27/mo ($270/yr; £20/mo or £200/yr)"
               }
             ],
             [
@@ -11320,12 +11320,12 @@
             ],
             [
               {
-                "t": "Basic sales tax (US/CA bank required)"
+                "t": "Basic sales tax (US, Canada, UK & Australia; not EU VAT)"
               }
             ],
             [
               {
-                "t": "$30/mo ($360/yr) / $36/mo"
+                "t": "US: {{hb:compact_starter}} / {{hb:starter_mo}}/mo (UK billed in GBP)"
               }
             ],
             [
@@ -11468,7 +11468,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "On VAT, it markets EU-compliant electronic invoicing on all plans, with multiple VAT rates and proper invoice numbering and archiving. Plans run from €18/mo (Lancement) / €28/mo (Pro) (€18/mo on Lancement, €28/mo on Pro, and €41/mo on Business tier."
+            "t": "On VAT, it markets EU-compliant electronic invoicing on all plans, with multiple VAT rates and proper invoice numbering and archiving. Plans run from €18/mo on Lancement, €28/mo on Pro, and €41/mo on Business."
           }
         ],
         "cls": ""
@@ -11806,12 +11806,12 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "HoneyBook launched officially in the UK in 2025, and it's a polished tool. But two things matter for this guide. Its pricing rose sharply in 2025 (the Starter plan went from $19 to $36/mo), and it hosts data in the US, relying on standard contractual clauses. It can add tax and do the math, but its tax handling is basic sales-tax style rather than built for EU VAT."
+            "t": "HoneyBook announced its official UK and Australia expansion in May 2026 (with localized GBP pricing for UK photographers), and it’s a polished tool. Two things still matter for this guide: HoneyBook hosts data in the US, relying on Standard Contractual Clauses, and while it can add tax and calculate totals, its tax handling is basic sales-tax style rather than built for multi-rate EU VAT."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
@@ -11863,10 +11863,26 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $30/mo annual ($360/yr) or $36/mo monthly; Essentials $38/mo annual ($456/yr) or $59/mo monthly; Premium $109/mo annual ($1,308/yr) or $129/mo monthly. Offers DPA with Standard Contractual Clauses for UK/EU photographers."
+            "t": "Pricing: US documented standard annual rates are {{hb:starter_std_mo}}/mo ({{hb:starter_std_yr}}/yr) for Starter, {{hb:essentials_std_mo}}/mo ({{hb:essentials_std_yr}}/yr) for Essentials, and {{hb:premium_std_mo}}/mo ({{hb:premium_std_yr}}/yr) for Premium (advertised US annual equivalents: {{hb:starter_adv_mo}}/{{hb:essentials_adv_mo}}/{{hb:premium_adv_mo}}/mo; monthly: {{hb:starter_mo}}/{{hb:essentials_mo}}/{{hb:premium_mo}}). UK photographers are billed in GBP on honeybook.com/uk/pricing rather than USD. Offers DPA with Standard Contractual Clauses."
           }
         ],
         "cls": ""
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "For a full US breakdown of "
+          },
+          {
+            "t": "HoneyBook plans and fees",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": ", including transaction charges and native gallery storage, see our dedicated pricing guide."
+          }
+        ]
       },
       {
         "type": "cta",
@@ -12035,16 +12051,16 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "Does HoneyBook work for UK photographers?",
             "b": 1
           },
           {
-            "t": "\nYes, HoneyBook launched in the UK in 2025 and can handle invoicing, but it hosts data in the US and its VAT handling is basic. Request a DPA and pair it with accounting software if you use it."
+            "t": "\nYes. HoneyBook announced its official UK and Australia expansion in May 2026 with localized GBP pricing on honeybook.com/uk/pricing. However, it hosts data in the US and its tax handling is basic rather than built for multi-rate EU VAT regimes. Request a DPA and pair it with UK or EU accounting software if you use it."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
@@ -12143,7 +12159,7 @@
                 "b": 1
               },
               {
-                "t": " The smoothest all-in-one inquiry-to-booking client experience, starting at $30/mo annual ($360/yr) or $38/mo annual for automations."
+                "t": " The smoothest all-in-one inquiry-to-booking client experience, starting at {{hb:starter_std_mo}}/mo annual ({{hb:starter_std_yr}}/yr standard; advertised {{hb:starter_adv_mo}}/mo) or {{hb:essentials_std_mo}}/mo annual ({{hb:essentials_std_yr}}/yr standard; advertised {{hb:essentials_adv_mo}}/mo) for automations."
               }
             ],
             "cls": ""
@@ -12238,12 +12254,12 @@
             ],
             [
               {
-                "t": "Polished interactive Smart Files, native Pic-Time sync, and online scheduler on Essentials+"
+                "t": "Polished interactive Smart Files, native Pic-Time sync, 1 scheduling session type on Starter, and workflows + unlimited scheduling on Essentials+"
               }
             ],
             [
               {
-                "t": "$30/mo annual (Starter) / $38/mo (Essentials)"
+                "t": "{{hb:starter_std_mo}}/mo annual ({{hb:starter_std_yr}}/yr) [adv. {{hb:starter_adv_mo}}/mo] Starter / {{hb:compact_essentials}} Essentials"
               }
             ],
             [
@@ -12559,12 +12575,12 @@
             ],
             [
               {
-                "t": "Free trial (length not stated)"
+                "t": "30-day free trial (no card)"
               }
             ],
             [
               {
-                "t": "$30/mo ($360/yr) / $36/mo"
+                "t": "{{hb:compact_starter}} / {{hb:starter_mo}}/mo"
               }
             ],
             [
@@ -12671,7 +12687,7 @@
             ],
             [
               {
-                "t": "Free trial (length not stated)"
+                "t": "30-day free trial (no card)"
               }
             ],
             [
@@ -12766,12 +12782,12 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials (with automated workflows, scheduler, and reports) $38/mo billed annually ($456/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr) or $129/mo monthly. free trial (length not stated); payments support US and Canada bank accounts."
+            "t": "Pricing: Starter $29/mo billed annually ($348/yr standard; advertised $30/mo or $360/yr) or $36/mo monthly; Essentials (adding automated workflows, unlimited scheduling session types, and reports) $49/mo billed annually ($588/yr standard; advertised $38/mo or $456/yr) or $59/mo monthly; Premium $109/mo billed annually ($1,308/yr standard; advertised $83/mo or $996/yr) or $129/mo monthly. Includes a 30-day free trial (no card required) and a separate 60-day money-back guarantee; available in the US, Canada, UK, and Australia."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "cta",
@@ -12854,7 +12870,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is $27/mo (Pro) monthly or $270/yr (Pro) billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Features a native Pic-Time integration to link jobs and sync print orders."
+            "t": "Pricing: Studio Ninja Pro costs $27/month or $270/year billed annually. Master supports three brands and costs $40/month or $400/year billed annually. 7-day free trial without credit card. Features a native Pic-Time integration to link jobs and sync print orders."
           }
         ],
         "cls": ""
@@ -13084,7 +13100,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Solo $41.67/mo ($499.99/yr via VSCO One) billed annually ($499.99/yr) or $41.67/mo billed annually ($499.99/yr via VSCO One) monthly for 2 users; Prime $31.99/mo billed annually; free trial (length not stated)."
+            "t": "Pricing: Solo $41.67/mo ($499.99/yr via VSCO One) billed annually ($499.99/yr) or $41.67/mo billed annually ($499.99/yr via VSCO One) monthly for 2 users; Prime $31.99/mo billed annually; 30-day free trial (no card)."
           }
         ],
         "cls": ""
@@ -13568,6 +13584,22 @@
         "cls": ""
       },
       {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Wedding photographers can explore our "
+          },
+          {
+            "t": "HoneyBook pricing analysis",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": " to understand how subscription and transaction costs affect each booking."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -13727,23 +13759,23 @@
             "type": "p",
             "runs": [
               {
-                "t": "Short version: HoneyBook if you want an intuitive, guided client experience with polished mobile apps (US & Canada). Dubsado if you need intricate conditional automations, multi-brand capabilities, or operate outside North America using international Stripe/PayPal accounts."
+                "t": "Short version: HoneyBook if you want an intuitive, guided client experience with polished mobile apps (available in the US, Canada, UK, and Australia). Dubsado if you need intricate conditional automations, multi-brand capabilities, or operate outside HoneyBook’s supported countries using international Stripe/PayPal accounts."
               }
             ],
             "cls": ""
           },
           {
             "type": "p",
+            "cls": "",
             "runs": [
               {
                 "t": "The workflow & tier catch:",
                 "b": 1
               },
               {
-                "t": " To get automated workflows and a public client scheduler, you must compare HoneyBook Essentials ($38/mo annual / $456/yr) against Dubsado Premier ($55/mo monthly / $525/yr annual). On annual billing, Dubsado Premier is $63/year cheaper than HoneyBook Essentials; on monthly billing, Dubsado Premier is $4/month cheaper. Dubsado Starter lacks automations and public scheduling."
+                "t": " To get automated workflows and unlimited scheduling session types, compare HoneyBook Essentials ({{hb:essentials_std_mo}}/mo [{{hb:essentials_std_yr}}/yr] standard; advertised {{hb:essentials_adv_mo}}/mo [{{hb:essentials_adv_yr}}/yr]) against Dubsado Premier ($525/yr annual or $55/mo monthly). On documented standard annual billing, {{hb:cmp_dvh_qa_std}}; at HoneyBook’s advertised {{hb:essentials_adv_yr}}/year rate, {{hb:cmp_dvh_qa_adv}}. On monthly billing, {{hb:cmp_dvh_qa_mo}}. HoneyBook Starter includes 1 scheduling session type (no workflows), while Dubsado Starter excludes both automations and public scheduling."
               }
-            ],
-            "cls": ""
+            ]
           }
         ]
       },
@@ -13777,7 +13809,7 @@
             ],
             [
               {
-                "t": "Ease, guided client flow, US/CA"
+                "t": "Ease, guided client flow, US/CA/UK/AU"
               }
             ],
             [
@@ -13813,7 +13845,7 @@
             ],
             [
               {
-                "t": "Essentials ($38/mo annual [$456/yr])"
+                "t": "Essentials ({{hb:essentials_std_mo}}/mo [{{hb:essentials_std_yr}}/yr] standard; adv. {{hb:essentials_adv_mo}}/mo [{{hb:essentials_adv_yr}}/yr])"
               }
             ],
             [
@@ -13831,7 +13863,7 @@
             ],
             [
               {
-                "t": "Starter ($30/mo) & Essentials"
+                "t": "Starter (1 session type) & Essentials/Premium (unlimited)"
               }
             ],
             [
@@ -13849,7 +13881,7 @@
             ],
             [
               {
-                "t": "HoneyBook Payments (US & Canada)"
+                "t": "HoneyBook Payments (US, Canada, UK, Australia)"
               }
             ],
             [
@@ -13867,7 +13899,7 @@
             ],
             [
               {
-                "t": "Free trial (60-day money-back guarantee)"
+                "t": "30-day free trial (no card); separate 60-day money-back guarantee"
               }
             ],
             [
@@ -13885,7 +13917,7 @@
             ],
             [
               {
-                "t": "$30/mo ($360/yr) Starter / $38/mo Essentials"
+                "t": "{{hb:compact_starter}} Starter / {{hb:compact_essentials}} Essentials"
               }
             ],
             [
@@ -13971,7 +14003,7 @@
             "t": "This is the clearest difference. HoneyBook is easier to set up and start using. The templates are ready to go, the interface is intuitive, and you can have a working booking flow running quickly."
           },
           {
-            "t": " If HoneyBook pricing or US/Canada bank limits rule it out, our "
+            "t": " If HoneyBook pricing or regional payment limits rule it out, our "
           },
           {
             "t": "HoneyBook alternatives for photographers",
@@ -14055,7 +14087,7 @@
             "t": "HoneyBook is customizable too, but within more defined limits. For photographers who have a specific process they want the tool to match exactly, Dubsado is the more flexible choice."
           },
           {
-            "t": " Because both platforms gate online booking behind higher tiers, our "
+            "t": " Because HoneyBook Starter limits scheduling to 1 session type (with unlimited session types on Essentials and Premium) and Dubsado gates public scheduling behind Premier, our "
           },
           {
             "t": "photography CRM with a built-in scheduler guide",
@@ -14074,21 +14106,21 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "A frequent mistake in CRM comparisons is matching entry prices without checking what features they unlock. HoneyBook Starter is $30/month billed annually ($360/year) or $36/month billed monthly, but it excludes automated workflows. HoneyBook Essentials costs $38/month billed annually ($456/year) or $59/month monthly and includes full workflow automations, public scheduling, standard reports, and QuickBooks sync."
+            "t": "A frequent mistake in CRM comparisons is matching entry prices without checking what features they unlock. HoneyBook Starter costs {{hb:starter_std_mo}}/month billed annually ({{hb:starter_std_yr}}/year standard; advertised {{hb:starter_adv_mo}}/month or {{hb:starter_adv_yr}}/year) or {{hb:starter_mo}}/month billed monthly; it includes 1 scheduling session type but excludes automated workflows. HoneyBook Essentials costs {{hb:essentials_std_mo}}/month billed annually ({{hb:essentials_std_yr}}/year standard; advertised {{hb:essentials_adv_mo}}/month or {{hb:essentials_adv_yr}}/year) or {{hb:essentials_mo}}/month monthly and adds automated workflows, unlimited scheduling session types, standard reports, and QuickBooks Online sync."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "By contrast, Dubsado Starter is $35/month billed monthly or $335/year billed annually, but it excludes public scheduling and automated workflow recipes entirely. To unlock automations and built-in client scheduling in Dubsado, photographers must subscribe to the Premier tier at $55/month billed monthly or $525/year billed annually. Comparing the actual automated tiers: Dubsado Premier ($525/year) is $63/year more affordable than HoneyBook Essentials ($456/year) on annual billing. On monthly billing, Dubsado Premier is $55/month compared to HoneyBook Essentials at $59/month ($4/month cheaper). For evaluation, Dubsado provides a 21-day free trial with unlimited clients and projects (no credit card required; replacing its legacy 3-client trial), while HoneyBook provides a free trial."
+            "t": "By contrast, Dubsado Starter is $35/month billed monthly or $335/year billed annually, but it excludes public scheduling and automated workflow recipes entirely. To unlock automations and built-in client scheduling in Dubsado, photographers must subscribe to the Premier tier at $55/month billed monthly or $525/year billed annually. At documented standard annual pricing, {{hb:cmp_dvh_body_std}}. However, HoneyBook has also advertised Essentials at {{hb:essentials_adv_yr}} per year, {{hb:cmp_dvh_body_adv}}. On monthly billing, Dubsado Premier costs $55 compared with HoneyBook Essentials at {{hb:essentials_mo}}."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "h2",
@@ -14298,22 +14330,22 @@
             ],
             [
               {
-                "t": "$36/mo"
+                "t": "{{hb:starter_mo}}/mo"
               }
             ],
             [
               {
-                "t": "$30/mo billed annually"
-              }
-            ],
-            [
-              {
-                "t": "No"
+                "t": "{{hb:compact_starter}}"
               }
             ],
             [
               {
                 "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "Yes (1 session type)"
               }
             ],
             [
@@ -14323,7 +14355,7 @@
             ],
             [
               {
-                "t": "Free trial (60-day money-back guarantee)"
+                "t": "30-day free trial (no card); 60-day money-back guarantee"
               }
             ]
           ],
@@ -14335,22 +14367,22 @@
             ],
             [
               {
-                "t": "$59/mo"
+                "t": "{{hb:essentials_mo}}/mo"
               }
             ],
             [
               {
-                "t": "$38/mo billed annually"
-              }
-            ],
-            [
-              {
-                "t": "Yes"
+                "t": "{{hb:compact_essentials}}"
               }
             ],
             [
               {
                 "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes (unlimited)"
               }
             ],
             [
@@ -14360,7 +14392,7 @@
             ],
             [
               {
-                "t": "Free trial (60-day money-back guarantee)"
+                "t": "30-day free trial (no card); 60-day money-back guarantee"
               }
             ]
           ]
@@ -14373,9 +14405,10 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "For a photographer who needs automated email workflows and a public booking scheduler, Dubsado Premier costs $525/year billed annually ($55/month monthly), while HoneyBook Essentials starts at $38/month billed annually ($456/year promotional annual rate on honeybook.com/pricing) before payment processing fees."
+            "t": "At documented standard annual pricing, {{hb:cmp_dvh_body_std}}. However, HoneyBook has also advertised Essentials at {{hb:essentials_adv_yr}} per year, {{hb:cmp_dvh_body_adv}}. On monthly billing, Dubsado Premier costs $55 compared with HoneyBook Essentials at {{hb:essentials_mo}}."
           }
         ]
       },
@@ -14417,6 +14450,22 @@
         ]
       },
       {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Our detailed "
+          },
+          {
+            "t": "HoneyBook pricing breakdown",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": " includes annual subscription costs and worked payment-processing examples for photographers."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "text": "FAQ",
         "id": "faq"
@@ -14442,7 +14491,7 @@
             "b": 1
           },
           {
-            "t": "\nWhen comparing fully automated tiers on annual billing, Dubsado Premier ($525/year) is $63/year cheaper than HoneyBook Essentials ($456/year). At the entry tier without automations, HoneyBook Starter ($360/year) is slightly more expensive than Dubsado Starter ($335/year). On monthly billing, Dubsado Premier is $55/month versus $59/month for HoneyBook Essentials."
+            "t": "\nWhen comparing fully automated tiers on documented standard annual billing, {{hb:cmp_dvh_faq_std}}. If HoneyBook Essentials is available at its advertised annual rate of {{hb:essentials_adv_yr}}/year, {{hb:cmp_dvh_qa_adv}}. At the entry tier, {{hb:cmp_dvh_faq_starter}} ({{hb:cmp_dvh_faq_starter_adv}}). On monthly billing, Dubsado Premier is $55/month versus {{hb:essentials_mo}}/month for HoneyBook Essentials."
           }
         ],
         "cls": ""
@@ -14468,7 +14517,7 @@
             "b": 1
           },
           {
-            "t": "\nYes. HoneyBook offers a free trial (with a 60-day money-back guarantee), and Dubsado offers a 21-day free trial with unlimited clients and projects without requiring a credit card, allowing you to thoroughly test client workflows before paying."
+            "t": "\nYes. HoneyBook offers a 30-day free trial without requiring a credit card (plus a separate 60-day money-back guarantee on paid memberships), and Dubsado offers a 21-day free trial with unlimited clients and projects without requiring a credit card, allowing you to thoroughly test client workflows before paying."
           }
         ],
         "cls": ""
@@ -14560,7 +14609,7 @@
                 "b": 1
               },
               {
-                "t": " Built specifically for photographers, clean and affordable ($27/mo (Pro) monthly or $270/yr (Pro) annual), with native Pic-Time integration."
+                "t": " Built specifically for photographers, clean and affordable ($27/month Pro monthly or $270/year Pro annual), with native Pic-Time integration."
               }
             ],
             "cls": ""
@@ -15045,7 +15094,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is $27/mo (Pro) monthly or $270/yr (Pro) billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. 7-day free trial without credit card. Includes native Pic-Time integration to link jobs and sync print orders."
+            "t": "Pricing: Studio Ninja Pro costs $27/month or $270/year billed annually. Master supports three brands and costs $40/month or $400/year billed annually. 7-day free trial without credit card. Includes native Pic-Time integration to link jobs and sync print orders."
           }
         ],
         "cls": ""
@@ -15203,16 +15252,16 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "Pricing:",
             "b": 1
           },
           {
-            "t": " From $30/mo billed annually ($360/yr)."
+            "t": " From {{hb:starter_std_mo}}/month billed annually ({{hb:starter_std_yr}}/year standard) for Starter and {{hb:essentials_std_mo}}/month billed annually ({{hb:essentials_std_yr}}/year standard) for Essentials. HoneyBook has also advertised annual equivalents of {{hb:starter_adv_mo}}/month ({{hb:starter_adv_yr}}/year) for Starter and {{hb:essentials_adv_mo}}/month ({{hb:essentials_adv_yr}}/year) for Essentials."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "cta",
@@ -15399,6 +15448,22 @@
             "t": "17hats",
             "href": "https://www.17hats.com/pricing",
             "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "For a complete breakdown of subscription costs and payment processing charges, see our "
+          },
+          {
+            "t": "HoneyBook pricing guide",
+            "href": "/honeybook-pricing"
           },
           {
             "t": "."
@@ -15688,12 +15753,12 @@
             ],
             [
               {
-                "t": "US/Canada studios wanting smooth booking, contracts & invoicing"
+                "t": "US, Canada, UK & Australia studios wanting smooth booking, contracts & invoicing"
               }
             ],
             [
               {
-                "t": "$30/mo billed annually ($360/yr) or $36/mo monthly"
+                "t": "{{hb:starter_std_mo}}/mo billed annually ({{hb:starter_std_yr}}/yr standard; advertised {{hb:starter_adv_mo}}/mo) or {{hb:starter_mo}}/mo monthly"
               }
             ]
           ],
@@ -15896,7 +15961,23 @@
             "ext": true
           },
           {
-            "t": ". Pricing: HoneyBook Starter starts at $30/month billed annually ($360/year) or $36/month monthly; Essentials is $38/month billed annually ($456/year) or $59/month monthly. Pic-Time plans start from Free (15% commission) to $21/month Professional (0% commission with own processor)."
+            "t": ". Pricing: HoneyBook Starter starts at {{hb:starter_std_mo}}/month billed annually ({{hb:starter_std_yr}}/year standard; advertised {{hb:starter_adv_mo}}/month or {{hb:starter_adv_yr}}/year) or {{hb:starter_mo}}/month monthly; Essentials is {{hb:essentials_std_mo}}/month billed annually ({{hb:essentials_std_yr}}/year standard; advertised {{hb:essentials_adv_mo}}/month or {{hb:essentials_adv_yr}}/year) or {{hb:essentials_mo}}/month monthly. Pic-Time plans start from Free (15% commission) to $21/month Professional (0% commission with own processor)."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "To budget for your full CRM and payment processing spend alongside Pic-Time, review our complete "
+          },
+          {
+            "t": "HoneyBook subscription costs guide",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": ", including annual versus monthly billing and US payment processing fees."
           }
         ]
       },
@@ -16258,7 +16339,7 @@
                 "b": 1
               },
               {
-                "t": " The scheduler is tightly woven into booking proposals, contracts, and payments, available on Starter ($30/mo annual) and automated on Essentials ($38/mo annual / $456/yr)."
+                "t": " The scheduler is tightly woven into booking proposals, contracts, and payments, including one session type on Starter ({{hb:starter_std_mo}}/mo annual [{{hb:starter_std_yr}}/yr standard; advertised {{hb:starter_adv_mo}}/mo]) and unlimited session types plus workflow automations on Essentials ({{hb:essentials_std_mo}}/mo annual [{{hb:essentials_std_yr}}/yr standard; advertised {{hb:essentials_adv_mo}}/mo])."
               }
             ],
             "cls": ""
@@ -16325,7 +16406,7 @@
           [
             [
               {
-                "t": "Fastest call-to-contract booking flow (US/CA)"
+                "t": "Fastest call-to-contract booking flow (US/CA/UK/AU)"
               }
             ],
             [
@@ -16340,7 +16421,7 @@
             ],
             [
               {
-                "t": "$38/mo annual ($456/yr) or $59/mo"
+                "t": "Essentials {{hb:compact_essentials}} or {{hb:essentials_mo}}/mo (Starter {{hb:starter_std_mo}}/mo [{{hb:starter_std_yr}}/yr] includes 1 session type)"
               }
             ]
           ],
@@ -16456,7 +16537,7 @@
             ],
             [
               {
-                "t": "✓ Starter & Essentials"
+                "t": "✓ Starter (1 session type) & Essentials/Premium (unlimited)"
               }
             ],
             [
@@ -16466,7 +16547,7 @@
             ],
             [
               {
-                "t": "$30/mo ($360/yr) / $36/mo"
+                "t": "{{hb:compact_starter}} / {{hb:starter_mo}}/mo"
               }
             ],
             [
@@ -16769,7 +16850,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Starter $30/mo billed annually ($360/yr) or $36/mo monthly; Essentials $38/mo billed annually ($456/yr) or $59/mo monthly for automated workflow scheduling; free trial (length not stated)."
+            "t": "Pricing: Starter costs $29/month billed annually ($348/year standard; advertised $30/month [$360/year]) or $36/month monthly (1 session type); Essentials costs $49/month billed annually ($588/year standard; advertised $38/month [$456/year]) or $59/month monthly for unlimited session types and automated workflows; 30-day free trial, no credit card required (separate 60-day money-back guarantee)."
           }
         ],
         "cls": ""
@@ -17117,7 +17198,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Pricing: Pro is $27/mo (Pro) monthly or $270/yr (Pro) billed annually (approx. $260/yr, £16.67/mo equivalent); Master (3 brands) is £29/mo monthly or £290/yr annual. Includes native Online Booking, unlimited jobs, and two-way calendar sync with a 7-day free trial."
+            "t": "Pricing: Studio Ninja Pro costs $27/month or $270/year billed annually. Master supports three brands and costs $40/month or $400/year billed annually. Includes native Online Booking, unlimited jobs, and two-way calendar sync with a 7-day free trial."
           }
         ],
         "cls": ""
@@ -17177,6 +17258,22 @@
         "text": "Try HoneyBook free",
         "href": "https://honeybook.com",
         "ext": 1
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Our "
+          },
+          {
+            "t": "HoneyBook plan comparison",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": " explains which subscription includes the scheduling and automation features photographers may need."
+          }
+        ]
       },
       {
         "type": "h2",
@@ -23887,7 +23984,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "The best CRM for photographers in 2026 depends on your geography and workflow complexity: HoneyBook ($30/mo annual Starter; $38/mo annual Essentials) is fastest to set up for US and Canadian studios, Dubsado ($335/yr Starter; $525/yr Premier) offers the deepest custom workflow automations globally, Studio Ninja ($16/mo Starter; $27/mo Pro) fits international wedding studios with native Pic-Time sync, Pixieset Studio Manager suits solo photographers already on Pixieset galleries, VSCO Workspace ($41.67/mo annual via VSCO One) serves complex multi-shooter studios, and Fotostudio (€18–€41/mo) or Octoa (€210/yr) handle European VAT and GDPR natively."
+            "t": "The best CRM for photographers in 2026 depends on your geography and workflow complexity: HoneyBook (Starter {{hb:starter_std_mo}}/mo annual [{{hb:starter_std_yr}}/yr standard; advertised {{hb:starter_adv_mo}}/mo]; Essentials {{hb:essentials_std_mo}}/mo annual [{{hb:essentials_std_yr}}/yr standard; advertised {{hb:essentials_adv_mo}}/mo]) is fastest to set up for US, Canada, UK, and Australia studios, Dubsado ($335/yr Starter; $525/yr Premier) offers the deepest custom workflow automations globally, Studio Ninja ($16/mo Starter; $27/mo Pro) fits international wedding studios with native Pic-Time sync, Pixieset Studio Manager suits solo photographers already on Pixieset galleries, VSCO Workspace ($41.67/mo annual via VSCO One) serves complex multi-shooter studios, and Fotostudio (€18–€41/mo) or Octoa (€210/yr) handle European VAT and GDPR natively."
           }
         ],
         "cls": ""
@@ -23940,7 +24037,7 @@
           [
             [
               {
-                "t": "Fastest setup for US/Canada solo studios"
+                "t": "Fastest setup for US, Canada, UK & Australia studios"
               }
             ],
             [
@@ -23950,12 +24047,12 @@
             ],
             [
               {
-                "t": "Guided proposals, contracts, payments, and 60-day money-back guarantee (Essentials unlocks Scheduler & workflows)"
+                "t": "Guided proposals, contracts, payments, 30-day free trial (no card), and separate 60-day money-back guarantee (Starter includes 1 session type; Essentials adds workflows & unlimited scheduling)"
               }
             ],
             [
               {
-                "t": "Starter $30/mo ($360/yr); Essentials $38/mo ($456/yr)"
+                "t": "Starter {{hb:compact_starter}}; Essentials {{hb:compact_essentials}}"
               }
             ],
             [
@@ -24172,22 +24269,22 @@
             ],
             [
               {
-                "t": "Starter: $30/mo annual ($360/yr) or $36/mo"
+                "t": "Starter: {{hb:starter_std_mo}}/mo annual ({{hb:starter_std_yr}}/yr) [advertised {{hb:starter_adv_mo}}/mo] or {{hb:starter_mo}}/mo"
               }
             ],
             [
               {
-                "t": "Essentials: $38/mo annual ($456/yr) or $59/mo"
+                "t": "Essentials: {{hb:essentials_std_mo}}/mo annual ({{hb:essentials_std_yr}}/yr) [advertised {{hb:essentials_adv_mo}}/mo] or {{hb:essentials_mo}}/mo"
               }
             ],
             [
               {
-                "t": "Free trial (60-day money-back guarantee)"
+                "t": "30-day free trial (no card); separate 60-day money-back guarantee"
               }
             ],
             [
               {
-                "t": "US & Canada"
+                "t": "US, Canada, UK & Australia"
               }
             ]
           ],
@@ -24383,11 +24480,11 @@
           ],
           [
             {
-              "t": "US/Canada head-to-head: ",
+              "t": "US, Canada, UK & Australia head-to-head: ",
               "b": true
             },
             {
-              "t": "On annual billing, Dubsado Starter ($335/yr) is $25/yr cheaper than HoneyBook Starter ($360/yr). Once you step up to automation and scheduling, HoneyBook Essentials ($456/yr) is $69/yr cheaper than Dubsado Premier ($525/yr)—whereas on monthly billing Dubsado Premier ($55/mo) is $4/mo cheaper than HoneyBook Essentials ($59/mo). See our full "
+              "t": "On documented standard annual billing, {{hb:cmp_bcfp_starter}}; {{hb:cmp_bcfp_b9_starter_adv}}). Once you step up to automation and unlimited scheduling, {{hb:cmp_bcfp_b9_essentials_std}}—while at HoneyBook’s advertised {{hb:essentials_adv_yr}}/yr rate, {{hb:cmp_bcfp_b9_essentials_adv}}. On monthly billing, {{hb:cmp_bcfp_mo}}. See our full "
             },
             {
               "t": "Dubsado vs HoneyBook comparison",
@@ -24518,7 +24615,7 @@
             "href": "/pixieset-review"
           },
           {
-            "t": "), check whether Pixieset Studio Manager covers your booking needs before adding a standalone CRM such as HoneyBook Essentials ($456/year) or Dubsado Premier ($525/year). Conversely, if you deliver on Pic-Time or ShootProof (see "
+            "t": "), check whether Pixieset Studio Manager covers your booking needs before adding a standalone CRM such as HoneyBook Essentials ({{hb:essentials_std_yr}}/year standard; advertised {{hb:essentials_adv_yr}}/year) or Dubsado Premier ($525/year). Conversely, if you deliver on Pic-Time or ShootProof (see "
           },
           {
             "t": "ShootProof alternatives",
@@ -24538,7 +24635,7 @@
             "href": "/online-proofing-software-photographers"
           },
           {
-            "t": "), pairing a dedicated CRM like Studio Ninja Pro ($270/yr), HoneyBook Essentials ($456/yr), or Dubsado Premier ($525/yr) with automated post-production keeps every stage connected."
+            "t": "), pairing a dedicated CRM like Studio Ninja Pro ($270/yr), HoneyBook Essentials ({{hb:essentials_std_yr}}/yr standard; advertised {{hb:essentials_adv_yr}}/yr), or Dubsado Premier ($525/yr) with automated post-production keeps every stage connected."
           }
         ],
         "cls": ""
@@ -24552,7 +24649,7 @@
         "type": "p",
         "runs": [
           {
-            "t": "Before locking into an annual CRM plan—whether HoneyBook Essentials ($456/year), Dubsado Premier ($525/year), Studio Ninja Pro ($270/year), VSCO Workspace inside VSCO One ($499.99/year), 17hats ($600/year), Fotostudio Pro (€28/month), or Octoa (€210/year)—confirm five practical details during your trial window. First, verify that your country’s bank account, currency, and VAT/sales-tax rules are supported natively (especially outside the US and Canada). Second, check whether online discovery-call scheduling and workflow automations are included in the tier you priced, not gated behind an upgrade."
+            "t": "Before locking into an annual CRM plan—whether HoneyBook Essentials ({{hb:essentials_std_yr}}/year standard; advertised {{hb:essentials_adv_yr}}/year), Dubsado Premier ($525/year), Studio Ninja Pro ($270/year), VSCO Workspace inside VSCO One ($499.99/year), 17hats ($600/year), Fotostudio Pro (€28/month), or Octoa (€210/year)—confirm five practical details during your trial window. First, verify that your country’s bank account, currency, and VAT/sales-tax rules are supported natively (especially outside the US and Canada). Second, check whether online discovery-call scheduling and workflow automations are included in the tier you priced, not gated behind an upgrade."
           }
         ],
         "cls": ""
@@ -24573,6 +24670,22 @@
         "ext": true
       },
       {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "See our full "
+          },
+          {
+            "t": "HoneyBook pricing guide",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": " to estimate the annual cost of running your photography business through the platform."
+          }
+        ]
+      },
+      {
         "type": "h2",
         "id": "faq",
         "text": "Frequently asked questions"
@@ -24585,7 +24698,7 @@
             "b": true
           },
           {
-            "t": "HoneyBook (US/Canada) and Pixieset Studio Manager are typically the quickest to launch because their templates, contracts, and invoice flows require less custom wiring than Dubsado."
+            "t": "HoneyBook (US, Canada, UK & Australia) and Pixieset Studio Manager are typically the quickest to launch because their templates, contracts, and invoice flows require less custom wiring than Dubsado."
           }
         ],
         "cls": ""
@@ -24631,16 +24744,16 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
             "t": "Is Dubsado cheaper than HoneyBook? ",
             "b": true
           },
           {
-            "t": "On annual billing, Dubsado Starter ($335/yr) is $25/yr cheaper than HoneyBook Starter ($360/yr), while HoneyBook Essentials ($456/yr) is $69/yr cheaper than Dubsado Premier ($525/yr). On monthly billing, Dubsado Premier ($55/mo) is $4/mo cheaper than HoneyBook Essentials ($59/mo)."
+            "t": "At documented standard annual pricing, {{hb:cmp_bcfp_starter}}; {{hb:cmp_bcfp_faq_starter_adv}}), and {{hb:cmp_bcfp_faq_essentials_std}}. If HoneyBook Essentials is available at its advertised {{hb:essentials_adv_yr}}/yr annual rate, {{hb:cmp_bcfp_faq_essentials_adv}}. On monthly billing, {{hb:cmp_bcfp_mo}}."
           }
-        ],
-        "cls": ""
+        ]
       }
     ]
   },
@@ -29538,9 +29651,26 @@
       },
       {
         "type": "p",
+        "cls": "",
         "runs": [
           {
-            "t": "Larger wedding studios that rely on multi-branch automated workflows, complex payment reminders, or deep multi-shooter pipelines still tend to pair Pixieset galleries with a dedicated CRM like Dubsado ($335–$525/yr), HoneyBook ($360–$456/yr), or Studio Ninja ($160–$270/yr). See our "
+            "t": "Larger wedding studios that rely on multi-branch automated workflows, complex payment reminders, or deep multi-shooter pipelines still tend to pair Pixieset galleries with a dedicated CRM like Dubsado ($335–$525/yr), "
+          },
+          {
+            "t": "HoneyBook pricing",
+            "href": "/honeybook-pricing"
+          },
+          {
+            "t": " ({{hb:starter_std_yr}}–{{hb:essentials_std_yr}}/yr standard annual reference for Starter and Essentials), or Studio Ninja ($160–$270/yr)."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "See our "
           },
           {
             "t": "best CRM for photographers guide",
@@ -29556,8 +29686,7 @@
           {
             "t": " to see where Studio Manager fits."
           }
-        ],
-        "cls": ""
+        ]
       },
       {
         "type": "proscons",
@@ -31160,6 +31289,2776 @@
           }
         ],
         "cls": ""
+      }
+    ]
+  },
+  "honeybook-pricing": {
+    "title": "HoneyBook Pricing Explained: What Photographers Actually Pay",
+    "meta": "By The Photo Testers team · Published December 21, 2026 · Updated December 21, 2026 · 14 min read",
+    "disclosure": "Research-based pricing guide built from HoneyBook’s official pricing pages, payment processing documentation, and membership policies checked on 21 Dec 2026. No hands-on software testing was performed for this article. Some links are affiliate links.",
+    "blocks": [
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "An eight-hour wedding might involve weeks of emails, contracts, payment reminders, questionnaires and scheduling before the photographer even picks up a camera."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook brings these administrative tasks into one platform. For photographers managing dozens of clients throughout the year, that can make the booking process considerably easier."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "But how much does HoneyBook actually cost?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The subscription is only one part of the calculation. Payment processing fees, optional services and the features available on each membership plan can significantly change your annual expenditure."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "This guide compares HoneyBook’s three subscription plans and calculates what a working photography business could realistically expect to spend."
+          }
+        ]
+      },
+      {
+        "type": "box",
+        "blocks": [
+          {
+            "type": "p",
+            "cls": "",
+            "runs": [
+              {
+                "t": "Quick answer: ",
+                "b": true
+              },
+              {
+                "t": "HoneyBook’s documented standard US pricing starts at {{hb:starter_std_mo}} per month when billed annually ({{hb:starter_std_yr}}/year) or {{hb:starter_mo}} when billed monthly. Essentials costs {{hb:essentials_std_mo}} per month on standard annual billing ({{hb:essentials_std_yr}}/year), while Premium costs {{hb:premium_std_mo}} per month ({{hb:premium_std_yr}}/year)."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "cls": "",
+            "runs": [
+              {
+                "t": "Payment processing fees are additional, starting at 1.5% for US ACH bank transfers and 2.9% plus $0.25 for manually entered Visa and Mastercard payments. For established wedding photographers who need automated workflows and expanded scheduling, Essentials is likely to offer the most practical balance between features and cost. HoneyBook also offers a 30-day free trial without requiring a credit card. Temporary promotions may affect the subscription prices displayed at checkout."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "how-this-guide-was-researched",
+        "text": "How this guide was researched"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "This guide is based on HoneyBook’s official pricing information, product documentation, payment processing terms and membership policies checked on 21 Dec 2026."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The annual cost examples are independently calculated using hypothetical photography businesses. No hands-on software testing was performed for this article."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "All subscription prices and payment processing examples are in US dollars unless otherwise stated."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "how-much-does-honeybook-cost",
+        "text": "How much does HoneyBook cost?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook offers three main subscription plans: Starter, Essentials and Premium."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Each plan provides a different combination of client management, scheduling, automation, reporting and team collaboration features."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook documented standard US subscription rates, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "Best for"
+            }
+          ],
+          [
+            {
+              "t": "Monthly Billing"
+            }
+          ],
+          [
+            {
+              "t": "Annual Billing Equivalent"
+            }
+          ],
+          [
+            {
+              "t": "Annual Reference Cost"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Starter"
+              }
+            ],
+            [
+              {
+                "t": "Solo photographers with straightforward bookings"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_mo}}/month"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_std_mo}}/month"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_std_yr}}/year"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Essentials"
+              }
+            ],
+            [
+              {
+                "t": "Established wedding & portrait photographers"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_mo}}/month"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_mo}}/month"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}/year"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Premium"
+              }
+            ],
+            [
+              {
+                "t": "Larger studios & multi-brand teams"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_mo}}/month"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_std_mo}}/month"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_std_yr}}/year"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "These figures represent HoneyBook’s documented standard US subscription rates."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "why-different-websites-show-different-honeybook-prices",
+        "text": "Why different websites show different HoneyBook prices"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Photographers researching HoneyBook may encounter different subscription prices depending on when they visit the website and which offer they see."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook’s public pricing materials have displayed more than one set of annual subscription rates."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook documented annual reference rates vs advertised annual equivalents, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "Documented Annual Reference"
+            }
+          ],
+          [
+            {
+              "t": "Advertised Annual Equivalent"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Starter"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_std_yr}} ({{hb:starter_std_mo}}/mo)"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_adv_yr}} ({{hb:starter_adv_mo}}/mo)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Essentials"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}} ({{hb:essentials_std_mo}}/mo)"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_adv_yr}} ({{hb:essentials_adv_mo}}/mo)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Premium"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_std_yr}} ({{hb:premium_std_mo}}/mo)"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_adv_yr}} ({{hb:premium_adv_mo}}/mo)"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook identifies some of its advertised discounts as introductory offers for new customers. The amount you pay when subscribing may therefore differ from the price you encounter when renewing your membership."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Before purchasing, confirm the initial payment, billing frequency, promotional duration and applicable renewal terms at checkout. For consistency, the budgeting examples in this article use the documented standard reference rates."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Official sources: "
+          },
+          {
+            "t": "HoneyBook pricing",
+            "href": "https://www.honeybook.com/pricing",
+            "ext": 1
+          },
+          {
+            "t": " and "
+          },
+          {
+            "t": "HoneyBook subscription and payment fees",
+            "href": "https://www.honeybook.com/blog/honeybook-payment-fees",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-monthly-vs-annual-pricing",
+        "text": "HoneyBook monthly vs annual pricing"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The difference between monthly and annual billing becomes more noticeable on higher subscription plans."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook 12 months of monthly billing vs standard annual billing, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "12 Months of Monthly Billing"
+            }
+          ],
+          [
+            {
+              "t": "Standard Annual Billing"
+            }
+          ],
+          [
+            {
+              "t": "Potential Annual Saving"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Starter"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_12mo}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_std_yr}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_save}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Essentials"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_12mo}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_save}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Premium"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_12mo}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_std_yr}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:premium_save}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Monthly billing provides additional flexibility for photographers who are still evaluating whether HoneyBook fits their business. Annual billing becomes more attractive once you are confident that the platform supports your booking and client-management workflow. These calculations exclude temporary promotions and applicable taxes."
+          }
+        ]
+      },
+      {
+        "type": "img",
+        "src": "/assets/charts/honeybook-monthly-vs-annual.webp",
+        "alt": "HoneyBook monthly and annual subscription costs compared across Starter Essentials and Premium plans",
+        "cap": "Annual subscription costs calculated from documented standard US rates. Temporary promotions and applicable taxes are excluded.",
+        "ratio": "1200/660"
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-starter-vs-essentials-vs-premium",
+        "text": "HoneyBook Starter vs Essentials vs Premium"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Choosing the right HoneyBook plan depends on how you manage your photography business. A photographer handling occasional portrait sessions has different requirements from a wedding studio managing multiple photographers, client inquiries and overlapping projects."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook Starter, Essentials and Premium features compared, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Feature"
+            }
+          ],
+          [
+            {
+              "t": "Starter"
+            }
+          ],
+          [
+            {
+              "t": "Essentials"
+            }
+          ],
+          [
+            {
+              "t": "Premium"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Unlimited clients and projects"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Contracts and invoices"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Online payments"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Client portal"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Live lead forms"
+              }
+            ],
+            [
+              {
+                "t": "2"
+              }
+            ],
+            [
+              {
+                "t": "10"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Scheduling"
+              }
+            ],
+            [
+              {
+                "t": "One session type"
+              }
+            ],
+            [
+              {
+                "t": "Multiple session types"
+              }
+            ],
+            [
+              {
+                "t": "Multiple session types"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Workflow automations"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "QuickBooks Online integration"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Additional team members"
+              }
+            ],
+            [
+              {
+                "t": "None"
+              }
+            ],
+            [
+              {
+                "t": "Up to 2"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Photo gallery storage"
+              }
+            ],
+            [
+              {
+                "t": "200 GB"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Video allowance"
+              }
+            ],
+            [
+              {
+                "t": "2 hours"
+              }
+            ],
+            [
+              {
+                "t": "8 hours"
+              }
+            ],
+            [
+              {
+                "t": "15 hours"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Priority support"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Multiple companies"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "No"
+              }
+            ],
+            [
+              {
+                "t": "Yes"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Sources: "
+          },
+          {
+            "t": "HoneyBook membership plans",
+            "href": "https://www.honeybook.com/pricing",
+            "ext": 1
+          },
+          {
+            "t": ", "
+          },
+          {
+            "t": "HoneyBook scheduling documentation",
+            "href": "https://help.honeybook.com/en/articles/3614050-create-a-session-type-in-honeybook",
+            "ext": 1
+          },
+          {
+            "t": ", and "
+          },
+          {
+            "t": "HoneyBook photo gallery documentation",
+            "href": "https://help.honeybook.com/en/articles/15714707-create-and-share-photo-galleries-in-honeybook",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-starter",
+        "text": "HoneyBook Starter: is the cheapest plan enough?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Best for solo photographers with straightforward booking workflows. ",
+            "b": true
+          },
+          {
+            "t": "Standard annual reference cost: {{hb:starter_std_yr}}."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Starter covers many of the essential administrative tasks involved in running a photography business. You can manage client inquiries, prepare proposals, send contracts, collect payments and maintain records of individual photography projects."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "For example, a portrait photographer completing five bookings each month could potentially manage the entire booking process using Starter. The main limitations become apparent when you begin offering multiple appointment types, managing additional team members or automating repetitive administrative tasks."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "what-honeybook-starter-includes",
+        "text": "What HoneyBook Starter includes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Unlimited client and project management."
+            }
+          ],
+          [
+            {
+              "t": "Contracts and proposals."
+            }
+          ],
+          [
+            {
+              "t": "Invoicing and payment collection."
+            }
+          ],
+          [
+            {
+              "t": "Client portal and professional templates."
+            }
+          ],
+          [
+            {
+              "t": "Basic reporting and two live lead forms."
+            }
+          ],
+          [
+            {
+              "t": "One scheduling session type."
+            }
+          ],
+          [
+            {
+              "t": "200 GB of photo gallery storage and up to two hours of video storage."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "who-should-choose-starter",
+        "text": "Who should choose Starter?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Starter is worth considering if you work independently, handle a relatively small number of bookings and are comfortable managing client communication manually. It is also a reasonable starting point for photographers moving away from spreadsheets and separate invoicing tools. However, photographers who regularly manage complicated wedding booking workflows may find its automation limitations restrictive."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-essentials",
+        "text": "HoneyBook Essentials: the best fit for many wedding photographers"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Best for established wedding and portrait photography businesses. ",
+            "b": true
+          },
+          {
+            "t": "Standard annual reference cost: {{hb:essentials_std_yr}}."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Essentials becomes particularly useful when you regularly repeat the same administrative tasks for every client. Consider a typical wedding photography booking:"
+          }
+        ]
+      },
+      {
+        "type": "ol",
+        "items": [
+          [
+            {
+              "t": "A couple submits an inquiry."
+            }
+          ],
+          [
+            {
+              "t": "You arrange an introductory consultation."
+            }
+          ],
+          [
+            {
+              "t": "You send a proposal and contract."
+            }
+          ],
+          [
+            {
+              "t": "The couple pays a booking deposit."
+            }
+          ],
+          [
+            {
+              "t": "You send a wedding questionnaire."
+            }
+          ],
+          [
+            {
+              "t": "You arrange a final planning meeting."
+            }
+          ],
+          [
+            {
+              "t": "You collect the remaining balance."
+            }
+          ],
+          [
+            {
+              "t": "You deliver the completed photographs."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Without an organized system, these tasks can involve several applications, repeated emails and manual reminders. HoneyBook Essentials provides automation and scheduling functionality that can help streamline parts of this process."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "what-essentials-adds",
+        "text": "What Essentials adds"
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Workflow automations and expanded scheduling (multiple session types)."
+            }
+          ],
+          [
+            {
+              "t": "QuickBooks Online integration."
+            }
+          ],
+          [
+            {
+              "t": "Up to two additional team members (separate from bookkeeper access)."
+            }
+          ],
+          [
+            {
+              "t": "Up to 10 live lead forms and SMS reminders."
+            }
+          ],
+          [
+            {
+              "t": "Removal of HoneyBook branding from supported client-facing features."
+            }
+          ],
+          [
+            {
+              "t": "Unlimited photo gallery storage, up to eight hours of video storage, and more extensive reporting."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "is-the-essentials-upgrade-worth-it",
+        "text": "Is the upgrade worth it?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "At standard annual pricing, Essentials costs {{hb:essentials_upgrade_diff}} more than Starter. For a photographer completing 30 weddings annually, that represents an additional {{hb:upgrade_per_wedding_30}} per wedding. If you value your working time at $50 per hour, the upgrade needs to save approximately {{hb:upgrade_breakeven_mins_30}} minutes per wedding to recover that subscription difference."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "Additional annual cost of HoneyBook Essentials over Starter per wedding, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Weddings Per Year"
+            }
+          ],
+          [
+            {
+              "t": "Additional Cost Per Wedding"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "10"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:upgrade_per_wedding_10}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "20"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:upgrade_per_wedding_20}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "30"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:upgrade_per_wedding_30}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "40"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:upgrade_per_wedding_40}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "50"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:upgrade_per_wedding_50}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "These figures illustrate the subscription difference only. Actual time savings depend on how effectively you configure your workflow. If scheduling is a major part of your purchasing decision, read our guide to the "
+          },
+          {
+            "t": "best photography CRM with a built-in scheduler",
+            "href": "/photography-crm-built-in-scheduler"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-premium",
+        "text": "HoneyBook Premium: when is it worth upgrading?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Best for larger photography studios and businesses managing multiple brands. ",
+            "b": true
+          },
+          {
+            "t": "Standard annual reference cost: {{hb:premium_std_yr}}."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Premium provides additional functionality for photography businesses that require more extensive collaboration, reporting and account management. Its main advantages include:"
+          }
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Unlimited additional team members and multiple companies."
+            }
+          ],
+          [
+            {
+              "t": "Advanced reporting and priority support."
+            }
+          ],
+          [
+            {
+              "t": "Unlimited live lead forms."
+            }
+          ],
+          [
+            {
+              "t": "Unlimited photo gallery storage and up to 15 hours of video storage."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Premium costs $720 more per year than Essentials at standard annual rates. For a solo photographer, that additional expenditure may be difficult to justify. For a studio managing several photographers, an administrative assistant and multiple photography brands, the additional functionality could make more financial sense. The decision should depend on which specific operational problems the additional features solve."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-transaction-fees",
+        "text": "HoneyBook transaction fees explained"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "One of the most important expenses to consider when choosing HoneyBook is payment processing. Your subscription gives you access to the platform, but processing electronic client payments creates additional charges."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook documented US payment processing rates and fees on a $3,000 payment, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Payment Method"
+            }
+          ],
+          [
+            {
+              "t": "Processing Fee"
+            }
+          ],
+          [
+            {
+              "t": "Fee on a $3,000 Payment"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "ACH bank transfer"
+              }
+            ],
+            [
+              {
+                "t": "1.5%"
+              }
+            ],
+            [
+              {
+                "t": "$45"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Manually entered Visa or Mastercard"
+              }
+            ],
+            [
+              {
+                "t": "2.9% + $0.25"
+              }
+            ],
+            [
+              {
+                "t": "$87.25"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "American Express or Discover"
+              }
+            ],
+            [
+              {
+                "t": "3.4% + $0.09"
+              }
+            ],
+            [
+              {
+                "t": "$102.09"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Card stored on file"
+              }
+            ],
+            [
+              {
+                "t": "3.4% + $0.09"
+              }
+            ],
+            [
+              {
+                "t": "$102.09"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Cash or check received outside HoneyBook"
+              }
+            ],
+            [
+              {
+                "t": "No HoneyBook processing fee"
+              }
+            ],
+            [
+              {
+                "t": "$0"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Source: "
+          },
+          {
+            "t": "HoneyBook payment processing fees",
+            "href": "https://www.honeybook.com/blog/honeybook-payment-fees",
+            "ext": 1
+          },
+          {
+            "t": ". Rates can vary by country and individual payment arrangements."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "wedding-booking-payment-fees",
+        "text": "How much does HoneyBook charge on a wedding booking?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Imagine a wedding photographer charging $3,000 for a photography package. The client pays a $1,000 booking deposit, followed by a $2,000 final payment. If both payments are made using manually entered Visa or Mastercard details:"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "Example HoneyBook Visa/Mastercard processing fees on a two-payment $3,000 wedding booking, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Payment"
+            }
+          ],
+          [
+            {
+              "t": "Processing Fee"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "$1,000 deposit"
+              }
+            ],
+            [
+              {
+                "t": "$29.25"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "$2,000 final payment"
+              }
+            ],
+            [
+              {
+                "t": "$58.25"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Total processing fees"
+              }
+            ],
+            [
+              {
+                "t": "$87.50"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Remaining revenue"
+              }
+            ],
+            [
+              {
+                "t": "$2,912.50"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "If both payments are made through ACH bank transfers, the total processing fee would be $45. That creates a difference of $42.50 from a single wedding booking. Across 30 similar wedding bookings, the difference would reach $1,275. These examples assume the photographer absorbs the processing fees and that the same standard transaction rates apply throughout the year."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "real-annual-cost-for-photographers",
+        "text": "What does HoneyBook really cost a photographer per year?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The most useful way to evaluate HoneyBook pricing is to combine subscription costs with expected transaction volumes. Consider three hypothetical photography businesses using the Essentials plan at its standard annual reference rate of {{hb:essentials_std_yr}}. Each example assumes an average payment transaction of $1,000."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "example-1-part-time-photographer",
+        "text": "Example 1: Part-time photographer ($20,000 annual payments, 20 transactions)"
+      },
+      {
+        "type": "table",
+        "caption": "Estimated annual HoneyBook Essentials cost for a part-time photographer processing $20,000, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Expense"
+            }
+          ],
+          [
+            {
+              "t": "ACH Payments"
+            }
+          ],
+          [
+            {
+              "t": "Visa/Mastercard"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Annual subscription"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Processing fees"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_20k_ach_fee}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_20k_card_fee}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Total annual cost"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_20k_ach_total}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_20k_card_total}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "example-2-full-time-photographer",
+        "text": "Example 2: Full-time photographer ($60,000 annual payments, 60 transactions)"
+      },
+      {
+        "type": "table",
+        "caption": "Estimated annual HoneyBook Essentials cost for a full-time photographer processing $60,000, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Expense"
+            }
+          ],
+          [
+            {
+              "t": "ACH Payments"
+            }
+          ],
+          [
+            {
+              "t": "Visa/Mastercard"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Annual subscription"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Processing fees"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_60k_ach_fee}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_60k_card_fee}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Total annual cost"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_60k_ach_total}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_60k_card_total}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "example-3-established-studio",
+        "text": "Example 3: Established photography studio ($120,000 annual payments, 120 transactions)"
+      },
+      {
+        "type": "table",
+        "caption": "Estimated annual HoneyBook Essentials cost for an established studio processing $120,000, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Expense"
+            }
+          ],
+          [
+            {
+              "t": "ACH Payments"
+            }
+          ],
+          [
+            {
+              "t": "Visa/Mastercard"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Annual subscription"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Processing fees"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_120k_ach_fee}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_120k_card_fee}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Total annual cost"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_120k_ach_total}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:scen_120k_card_total}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "img",
+        "src": "/assets/charts/honeybook-annual-cost-comparison.webp",
+        "alt": "HoneyBook annual subscription and payment processing costs at three photography business revenue levels",
+        "cap": "Estimated annual costs using HoneyBook Essentials at {{hb:essentials_std_yr}} per year, average transactions of $1,000 and standard US payment processing rates.",
+        "ratio": "1200/660"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The difference between ACH and manually entered Visa or Mastercard payments reaches $1,710 annually in the third example. This is why evaluating the subscription price alone can give photographers an incomplete picture of their annual software and payment processing expenses."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Payment processing fees also exist on competing platforms, so compare the complete cost of each arrangement before switching providers. These calculations exclude optional add-ons, taxes, refunds, disputes, instant deposits, negotiated rates and other payment-related expenses. Our free "
+          },
+          {
+            "t": "Photography Pricing Calculator",
+            "href": "/tools/pricing-calculator"
+          },
+          {
+            "t": " can help you account for software subscriptions, business expenses and hidden working hours when calculating what to charge clients."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "does-honeybook-include-client-galleries",
+        "text": "Does HoneyBook include client galleries?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook offers native photo and video galleries for photography and videography businesses. This is an important consideration for photographers who currently pay for separate CRM and gallery delivery subscriptions."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook native photo and video gallery storage allowances by plan, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Membership Plan"
+            }
+          ],
+          [
+            {
+              "t": "Photo Storage"
+            }
+          ],
+          [
+            {
+              "t": "Video Allowance"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Starter"
+              }
+            ],
+            [
+              {
+                "t": "200 GB"
+              }
+            ],
+            [
+              {
+                "t": "2 hours"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Essentials"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited"
+              }
+            ],
+            [
+              {
+                "t": "8 hours"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Premium"
+              }
+            ],
+            [
+              {
+                "t": "Unlimited"
+              }
+            ],
+            [
+              {
+                "t": "15 hours"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "t": "Password-protected galleries and client favorite selections."
+            }
+          ],
+          [
+            {
+              "t": "Download controls, watermarking, and gallery expiration settings."
+            }
+          ],
+          [
+            {
+              "t": "Photo collections, sets, and customizable gallery presentation."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Source: "
+          },
+          {
+            "t": "HoneyBook client gallery documentation",
+            "href": "https://help.honeybook.com/en/articles/15714707-create-and-share-photo-galleries-in-honeybook",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "could-honeybook-replace-a-separate-gallery-subscription",
+        "text": "Could HoneyBook replace a separate gallery subscription?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Potentially, depending on your workflow. A photographer primarily delivering digital photographs may find HoneyBook’s built-in galleries sufficient. For example, if you currently spend $240 annually on a separate gallery subscription and find HoneyBook’s gallery functionality suitable, consolidating both services could offset part of your CRM subscription."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "Hypothetical cost comparison: Starter plus separate gallery subscription vs Essentials with built-in galleries, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Software Arrangement"
+            }
+          ],
+          [
+            {
+              "t": "Annual Subscription Cost"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "HoneyBook Starter"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_std_yr}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Separate gallery subscription (example)"
+              }
+            ],
+            [
+              {
+                "t": "$240"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Combined annual expense"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_plus_240_gallery}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "HoneyBook Essentials with built-in galleries"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "In this particular example, upgrading to Essentials while replacing the separate gallery subscription would leave the annual subscription expenditure unchanged, while adding workflow automation and expanded scheduling. However, photographers who rely heavily on automated print marketing, album sales, specialized print laboratories or advanced proofing should evaluate these features individually before switching."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook’s Gallery Store is currently documented as a beta offering for US-based photography accounts, with US-only order fulfillment ("
+          },
+          {
+            "t": "HoneyBook Gallery Store policies",
+            "href": "https://help.honeybook.com/en/articles/16945580-gallery-store-policies-orders-fulfillment",
+            "ext": 1
+          },
+          {
+            "t": "). For a detailed comparison of specialized platforms, read our guide to the "
+          },
+          {
+            "t": "best client gallery software for photographers",
+            "href": "/best-client-gallery-software"
+          },
+          {
+            "t": ", or estimate your current storage spend with our "
+          },
+          {
+            "t": "Gallery Cost Calculator",
+            "href": "/tools/gallery-cost-calculator"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "additional-honeybook-costs",
+        "text": "Are there any additional HoneyBook costs?"
+      },
+      {
+        "type": "h3",
+        "id": "instant-deposit-fees",
+        "text": "Instant deposit fees"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook offers optional instant deposits for eligible card payments. Its published payment processing guide lists an additional 1% charge for this service, on top of ordinary payment processing fees. ACH bank transfers are ineligible for instant deposits."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook Balance customers may qualify for free instant deposits on eligible credit card payments below $15,000. Eligibility requirements, applicable minimum charges and account-specific terms should be checked before using this feature. Sources: "
+          },
+          {
+            "t": "HoneyBook payment fees",
+            "href": "https://www.honeybook.com/blog/honeybook-payment-fees",
+            "ext": 1
+          },
+          {
+            "t": " and "
+          },
+          {
+            "t": "HoneyBook Balance payment documentation",
+            "href": "https://help.honeybook.com/en/articles/8107965-how-payments-are-different-with-a-honeybook-balance-account",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "business-phone-and-two-way-sms",
+        "text": "Business phone and two-way SMS"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook offers an optional business phone and messaging service for eligible members in the United States and Canada:"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook optional Business Phone and two-way SMS add-on tiers (US and Canada), checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Monthly Add-On Price"
+            }
+          ],
+          [
+            {
+              "t": "Included Credits"
+            }
+          ],
+          [
+            {
+              "t": "Annual Base Cost"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "$8/month"
+              }
+            ],
+            [
+              {
+                "t": "300"
+              }
+            ],
+            [
+              {
+                "t": "$96"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "$15/month"
+              }
+            ],
+            [
+              {
+                "t": "700"
+              }
+            ],
+            [
+              {
+                "t": "$180"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "$20/month"
+              }
+            ],
+            [
+              {
+                "t": "1,000"
+              }
+            ],
+            [
+              {
+                "t": "$240"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Incoming and outgoing messages consume credits, and voice calls also use credits based on duration. A separate one-time carrier registration fee applies, and additional credit bundles can be purchased automatically when your balance reaches zero. Automated SMS reminders and a dedicated two-way business messaging service are separate features. Source: "
+          },
+          {
+            "t": "HoneyBook Business Phone and SMS documentation",
+            "href": "https://help.honeybook.com/en/articles/15123809-getting-started-with-business-phone-sms",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "other-expenses-to-consider",
+        "text": "Other expenses to consider"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Depending on your photography business, you may also need to budget for accounting software subscriptions, additional marketing applications, website hosting, specialized gallery delivery platforms, email marketing tools, and applicable subscription taxes. Include them only where relevant when comparing total software costs."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-uk-and-australia",
+        "text": "Is HoneyBook available in the UK and Australia?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Yes. HoneyBook officially announced its expansion into the United Kingdom and Australia in May 2026. HoneyBook currently supports businesses located in the United States, Canada, United Kingdom, and Australia."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Subscription prices, supported payment methods, processing fees and individual feature availability can vary between countries. UK photographers should review the official "
+          },
+          {
+            "t": "HoneyBook UK pricing page",
+            "href": "https://www.honeybook.com/uk/pricing",
+            "ext": 1
+          },
+          {
+            "t": " before subscribing. Source: "
+          },
+          {
+            "t": "HoneyBook UK and Australia launch announcement",
+            "href": "https://www.honeybook.com/blog/honeybook-now-available-uk-australia",
+            "ext": 1
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "is-honeybook-cheaper-than-dubsado",
+        "text": "Is HoneyBook cheaper than Dubsado?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook and Dubsado both help photographers manage inquiries, contracts, invoices, scheduling and automated workflows. The answer depends on which subscription tiers and billing arrangements you compare."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook vs Dubsado standard monthly and annual reference pricing compared, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Plan"
+            }
+          ],
+          [
+            {
+              "t": "Monthly Billing"
+            }
+          ],
+          [
+            {
+              "t": "Annual Reference Cost"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "HoneyBook Starter"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_mo}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:starter_std_yr}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Dubsado Starter"
+              }
+            ],
+            [
+              {
+                "t": "$35"
+              }
+            ],
+            [
+              {
+                "t": "$335"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "HoneyBook Essentials"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_mo}}"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:essentials_std_yr}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Dubsado Premier"
+              }
+            ],
+            [
+              {
+                "t": "$55"
+              }
+            ],
+            [
+              {
+                "t": "$525"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "At documented standard annual pricing, {{hb:cmp_hbp_starter_std}}; {{hb:cmp_hbp_starter_adv_clause}}. For photographers requiring workflow automations, {{hb:cmp_hbp_essentials_std}}. However, introductory pricing can change that comparison: if HoneyBook Essentials is available at an advertised annual equivalent of {{hb:essentials_adv_yr}}, {{hb:cmp_hbp_essentials_adv}}."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "HoneyBook Essentials vs Dubsado Premier annual and monthly price differences, checked 21 Dec 2026",
+        "head": [
+          [
+            {
+              "t": "Comparison"
+            }
+          ],
+          [
+            {
+              "t": "Difference"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "t": "Standard annual HoneyBook Essentials ({{hb:essentials_std_yr}}) vs Dubsado Premier ($525)"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:tbl_diff_essentials_std_vs_dub_premier}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Advertised {{hb:essentials_adv_yr}} HoneyBook Essentials vs Dubsado Premier ($525)"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:tbl_diff_essentials_adv_vs_dub_premier}}"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Standard monthly Essentials ({{hb:essentials_mo}}) vs Premier ($55)"
+              }
+            ],
+            [
+              {
+                "t": "{{hb:tbl_diff_essentials_mo_vs_dub_premier}}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The subscription price is only one consideration. Photographers should also compare scheduling requirements, automation capabilities, payment processing arrangements, team access, client gallery functionality, integration costs, and the time required to configure workflows."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Read our detailed "
+          },
+          {
+            "t": "Dubsado vs HoneyBook comparison",
+            "href": "/dubsado-vs-honeybook"
+          },
+          {
+            "t": " for a closer look at how both platforms fit photography businesses. If you are exploring other options, our guide to the "
+          },
+          {
+            "t": "best HoneyBook alternatives for photographers",
+            "href": "/honeybook-alternatives-photographers"
+          },
+          {
+            "t": " covers additional CRM platforms and pricing structures."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "honeybook-pros-and-cons",
+        "text": "HoneyBook pros and cons"
+      },
+      {
+        "type": "proscons",
+        "pros": [
+          [
+            {
+              "t": "Centralized client and project management with unlimited clients and projects on the entry-level subscription."
+            }
+          ],
+          [
+            {
+              "t": "Integrated contracts, proposals, invoices, and online payment collection."
+            }
+          ],
+          [
+            {
+              "t": "Workflow automation and multiple scheduling session types on Essentials and Premium."
+            }
+          ],
+          [
+            {
+              "t": "Built-in photography galleries (200 GB on Starter; unlimited on Essentials and Premium)."
+            }
+          ],
+          [
+            {
+              "t": "30-day free trial without a credit card, plus a separate 60-day money-back guarantee."
+            }
+          ]
+        ],
+        "cons": [
+          [
+            {
+              "t": "Payment processing charges (1.5% ACH; 2.9% + $0.25 Visa/MC) increase total annual expenditure."
+            }
+          ],
+          [
+            {
+              "t": "Starter is limited to one scheduling session type, two lead forms, and no workflow automations."
+            }
+          ],
+          [
+            {
+              "t": "Two-way business phone and SMS costs extra ($8–$20/month plus carrier registration, US & Canada)."
+            }
+          ],
+          [
+            {
+              "t": "Promotional subscription prices may differ from standard renewal rates."
+            }
+          ],
+          [
+            {
+              "t": "Certain features (such as Gallery Store beta and Business Phone) are restricted by country, and larger studios may require the $1,308/year Premium tier."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "is-honeybook-worth-it",
+        "text": "Is HoneyBook worth it for photographers?"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The value of HoneyBook depends largely on how much administrative work your photography business generates."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "for-beginner-photographers",
+        "text": "For beginner photographers"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Starter may be sufficient if you manage a small number of bookings and need a centralized system for contracts, invoicing and client records."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "for-portrait-photographers",
+        "text": "For portrait photographers"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Essentials becomes more attractive if you offer multiple session types, manage frequent bookings or want to automate appointment communication."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "for-wedding-photographers",
+        "text": "For wedding photographers"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Essentials is likely to provide the most practical balance between subscription cost and workflow functionality. Wedding bookings frequently involve consultations, booking deposits, questionnaires, payment schedules and communication extending over several months. Automating even a small portion of these tasks can make the additional subscription cost easier to justify. See our "
+          },
+          {
+            "t": "best CRM for wedding photographers",
+            "href": "/best-crm-wedding-photographers"
+          },
+          {
+            "t": " guide for wedding-specific comparisons."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "for-photography-studios",
+        "text": "For photography studios"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Premium deserves consideration when you manage multiple companies, require additional team access or need more extensive reporting. Before upgrading, identify the specific limitations you are experiencing on your current plan."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "our-verdict",
+        "text": "Our verdict"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "HoneyBook Starter is the most affordable option for photographers who need basic client management, contracts and invoicing. Essentials is our preferred starting point for established photographers who want to automate recurring administrative tasks and manage multiple appointment types. Premium is better suited to larger studios with more complex operational requirements."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "The most important consideration is the complete annual cost of running your photography business. Calculate your expected payment processing fees, identify which existing subscriptions HoneyBook could replace and estimate the time you could save through automation. Those figures will give you a more useful purchasing decision than the advertised monthly subscription price alone."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "For a broader comparison of available platforms, explore our guide to the "
+          },
+          {
+            "t": "best CRM software for photographers",
+            "href": "/best-crm-for-photographers"
+          },
+          {
+            "t": "."
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "text": "Check current HoneyBook plans (30-day free trial)",
+        "href": "/go/honeybook?to=pricing",
+        "ext": true
+      },
+      {
+        "type": "h2",
+        "id": "faq",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "How much does HoneyBook cost per month? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook’s standard US monthly subscription prices are {{hb:starter_mo}} for Starter, {{hb:essentials_mo}} for Essentials and {{hb:premium_mo}} for Premium. Annual billing and temporary promotional offers may reduce the effective monthly cost."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "How much does HoneyBook cost per year? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook’s documented standard annual subscription costs are {{hb:starter_std_yr}} for Starter, {{hb:essentials_std_yr}} for Essentials and {{hb:premium_std_yr}} for Premium, excluding transaction fees, optional services and applicable taxes."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Is HoneyBook free? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook offers a 30-day free trial without requiring a credit card. Continued access to its paid business-management functionality requires a subscription."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Does HoneyBook take a percentage of payments? ",
+            "b": true
+          },
+          {
+            "t": "Yes. HoneyBook charges payment processing fees on electronic transactions. Standard US ACH payments cost 1.5%, while manually entered Visa and Mastercard payments cost 2.9% plus $0.25 per transaction."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "What is the cheapest HoneyBook plan? ",
+            "b": true
+          },
+          {
+            "t": "Starter is HoneyBook’s least expensive membership. Its documented standard price is {{hb:starter_std_mo}} per month when billed annually or {{hb:starter_mo}} when billed monthly."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "What is the difference between HoneyBook Starter and Essentials? ",
+            "b": true
+          },
+          {
+            "t": "Starter provides essential client management, invoicing and contract functionality. Essentials adds expanded scheduling, workflow automation, up to two additional team members, QuickBooks Online integration and unlimited photo gallery storage."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Does HoneyBook offer a free trial without a credit card? ",
+            "b": true
+          },
+          {
+            "t": "Yes. HoneyBook offers a 30-day free trial without requiring credit or debit card details. Some advanced features may have eligibility restrictions."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Can I cancel HoneyBook at any time? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook allows membership cancellation. Access generally continues until the end of the current subscription period. HoneyBook also documents a 60-day money-back guarantee from the membership start date, subject to its refund conditions."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Which HoneyBook plan is best for wedding photographers? ",
+            "b": true
+          },
+          {
+            "t": "Essentials is a strong option for established wedding photographers who need automated communication, expanded scheduling and integrated business workflows. Starter may be sufficient for simpler requirements."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Does HoneyBook include photo galleries? ",
+            "b": true
+          },
+          {
+            "t": "Yes. HoneyBook provides native client galleries for photographers and videographers. Starter includes 200 GB of photo storage, while Essentials and Premium provide unlimited photo storage under the documented plan allowances."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Can HoneyBook replace Pixieset? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook’s integrated galleries may replace a separate gallery subscription for photographers with straightforward digital delivery requirements. Photographers who depend on specialized proofing, print marketing and advanced sales functionality should compare both platforms carefully."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "cls": "",
+        "runs": [
+          {
+            "t": "Is HoneyBook available outside the United States? ",
+            "b": true
+          },
+          {
+            "t": "HoneyBook currently supports businesses in the United States, Canada, United Kingdom and Australia. Pricing and individual feature availability vary by country."
+          }
+        ]
       }
     ]
   }

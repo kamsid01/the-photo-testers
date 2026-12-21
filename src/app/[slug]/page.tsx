@@ -41,6 +41,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: `/${slug}`,
     title: a.metaTitle || a.title,
     description: metaDesc,
+    ogTitle: a.ogTitle,
+    ogDescription: a.ogDescription,
     article: {
       published: a.date || '2026-07-01',
       modified: a.updated || a.date || '2026-12-09',

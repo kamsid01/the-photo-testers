@@ -1,6 +1,7 @@
 import siteRaw from '@/data/site.json';
 import articlesRaw from '@/data/articles.json';
 import { autoLinkRuns } from '@/lib/internal-links';
+import { resolveHoneyBookRegistryText } from '@/lib/honeybook-pricing';
 
 export interface Run {
   t: string;
@@ -70,6 +71,8 @@ export interface ArticleSummary {
   title: string;
   metaTitle?: string;
   metaDescription?: string;
+  ogTitle?: string;
+  ogDescription?: string;
   href: string;
   summary: string;
   readMins: number;
@@ -159,7 +162,7 @@ const IMG_META: Record<string, [number, number, string]> = {
 };
 
 export function runsText(rs?: Run[]): string {
-  return (rs || []).map((r) => r.t).join('');
+  return (rs || []).map((r) => resolveHoneyBookRegistryText(r.t)).join('');
 }
 
 export function formatRuns(rs?: Run[]): RenderedRun[] {
@@ -179,7 +182,7 @@ export function formatRuns(rs?: Run[]): RenderedRun[] {
       rel = isCommercial ? 'sponsored nofollow noopener' : 'noopener noreferrer';
     }
 
-    let text = r.t;
+    let text = resolveHoneyBookRegistryText(r.t);
     if (isGo && /^(view|visit|try free)$/i.test(text.trim())) {
       const slug = r.href!.replace(/^\/go\//, '').split(/[/?#]/)[0];
       const labelMap: Record<string, string> = {
@@ -412,7 +415,7 @@ export function buildArticlePageData(slug: string) {
         }
         const rest = rs.slice(k);
         if (rest[0]) rest[0] = { ...rest[0], t: rest[0].t.replace(/^\s+/, '') };
-        if (q.trim()) faq.push({ q: q.trim(), runs: formatRuns(rest) });
+        if (q.trim()) faq.push({ q: resolveHoneyBookRegistryText(q.trim()), runs: formatRuns(rest) });
       } else if (b.type === 'p' && (/^This guide is about software, not tax advice/i.test(t) || /^Note: This article is based on/i.test(t)) && b.runs) {
         disclaimerNote = { runs: formatRuns(b.runs) };
       } else if (b.type !== 'hr') {
@@ -526,7 +529,7 @@ export function buildArticlePageData(slug: string) {
         isImg: true,
         src: b.src,
         alt,
-        cap: b.cap || b.alt,
+        cap: resolveHoneyBookRegistryText(b.cap || b.alt || ''),
         w: im[0],
         h: im[1],
         pos: im[2],
@@ -695,8 +698,12 @@ export function buildArticlePageData(slug: string) {
     ),
     verdict: a.verdict || (verdict && verdict.bestFor && verdict.elsewhere && verdict.bottom ? verdict : null),
     hasPricing: !!a.pricing,
-    pricing: (a.pricing || []).map((p) => ({ plan: p[0], price: p[1], basis: p[2] })),
-    pricingNote: a.pricingNote || '',
+    pricing: (a.pricing || []).map((p) => ({
+      plan: resolveHoneyBookRegistryText(p[0]),
+      price: resolveHoneyBookRegistryText(p[1]),
+      basis: resolveHoneyBookRegistryText(p[2]),
+    })),
+    pricingNote: resolveHoneyBookRegistryText(a.pricingNote || ''),
     hasDecision: T === 'comparison',
     hasDecisionLead: !!decisionLead,
     decisionLead,

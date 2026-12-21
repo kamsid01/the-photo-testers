@@ -4,6 +4,7 @@
  * Runs against the served local production build (default http://127.0.0.1:3000).
  */
 import fs from 'fs';
+import { runHtmlComponentPricingChecks } from './pricing-rules.mjs';
 
 const BASE = process.env.BASE_URL || 'http://127.0.0.1:3000';
 const STRICT_META = process.argv.includes('--strict-meta');
@@ -42,8 +43,8 @@ const confirmedVendorNames = new Set();
 
 // Explicit allow-list of derived comparison calculations (e.g. annual differences, worked volume examples)
 const DERIVED_ALLOWLIST_NUMBERS = new Set([
-  // HoneyBook vs Dubsado deltas (A1): $360 - $335 = $25; $525 - $456 = $69; $59 - $55 = $4; $55 - $35 = $20
-  4, 25, 69,
+  // HoneyBook vs Dubsado deltas & HoneyBook documented standard annual reference rates (Dec 21, 2026)
+  4, 13, 25, 29, 49, 63, 69, 84, 109, 348, 588, 1308,
   // Worked annual volume math / break-even examples (e.g. 20-50 weddings/yr, Imagen payg vs Aftershoot)
   0, 0.01, 0.05, 0.06, 0.07, 0.08, 0.09, 1, 2, 3, 5, 6, 7, 10, 12, 15, 20, 24, 30, 35, 36, 40, 45, 50,
   60, 75, 80, 90, 96, 100, 108, 120, 144, 150, 160, 180, 192, 200, 210, 240, 250, 252, 270, 282, 288,
@@ -294,10 +295,8 @@ for (const loc of locs) {
     failures.push(`${path}: garbled "nth or" string found`);
   }
 
-  // Round 4 Item 8: "30-day" within 80 chars of "HoneyBook"
-  if (/HoneyBook[\s\S]{0,80}30-day|30-day[\s\S]{0,80}HoneyBook/i.test(plainText)) {
-    failures.push(`${path}: "30-day" appears within 80 characters of "HoneyBook"`);
-  }
+  // Section 12/13 component-level HTML + mathematical pricing & editorial checks
+  failures.push(...runHtmlComponentPricingChecks(html, path));
 
   // I.3: "Check the vendor's page" for a confirmed vendor (specifically in At-a-glance / VendorFacts)
   if (/Check the vendor(?:'|&#x27;|’)?s page/i.test(plainText)) {
@@ -478,7 +477,7 @@ for (const loc of locs) {
     // I.2: Registry price consistency check on table rows and sentences naming a confirmed vendor
     const bodyHtml = extractArticleBodyHtml(html);
     const knownWrongVendorPrices = [
-      { vendor: /\bHoneyBook\b/i, bad: /\$(?:22|29|49|348|588)\b/ },
+      { vendor: /\bHoneyBook\b/i, bad: /\$22\b/ },
       { vendor: /\bVSCO Workspace\b/i, bad: /\$(?:21\.99|24\.99|263\.88)\b/ },
       { vendor: /\b17hats\b/i, bad: /\$(?:15|180)\b/ },
       { vendor: /\bNarrative Select\b/i, bad: /\$(?:18|216)\b/ },
@@ -515,29 +514,31 @@ for (const loc of locs) {
       }
     }
 
-    // Round 4 Item 8: Fail if a vendor name appears within 80 chars of a price belonging exclusively to another vendor
+    // Round 4 Item 8 + Follow-Up 2 Section 13C: Fail if a vendor name appears within 80 chars of a price belonging exclusively to another vendor(s)
+    // Contextual protection for $1,548: valid for Imagen AI (Limitless annual) and HoneyBook (Premium 12-month monthly billing = $129 x 12)
     const exclusiveVendorPrices = [
-      { price: 499.99, owner: 'VSCO Workspace' },
-      { price: 41.67, owner: 'VSCO Workspace' },
-      { price: 525, owner: 'Dubsado' },
-      { price: 335, owner: 'Dubsado' },
-      { price: 456, owner: 'HoneyBook' },
-      { price: 996, owner: 'HoneyBook' },
-      { price: 1548, owner: 'Imagen AI' },
-      { price: 249, owner: 'Excire Foto' },
-      { price: 299, owner: 'Photo Mechanic' },
+      { price: 499.99, owners: ['VSCO Workspace'] },
+      { price: 41.67, owners: ['VSCO Workspace'] },
+      { price: 525, owners: ['Dubsado'] },
+      { price: 335, owners: ['Dubsado'] },
+      { price: 456, owners: ['HoneyBook'] },
+      { price: 996, owners: ['HoneyBook'] },
+      { price: 1548, owners: ['Imagen AI', 'HoneyBook'] },
+      { price: 249, owners: ['Excire Foto'] },
+      { price: 299, owners: ['Photo Mechanic'] },
     ];
     for (const chunk of rowsAndSentences) {
-      for (const { price, owner } of exclusiveVendorPrices) {
-        const pRe = new RegExp(`\\$${String(price).replace('.', '\\.')}\\b`);
+      for (const { price, owners } of exclusiveVendorPrices) {
+        const formatted = price >= 1000 ? price.toLocaleString('en-US') : String(price);
+        const pRe = new RegExp(`\\$(?:${String(price).replace('.', '\\.')}|${formatted.replace('.', '\\.')})\\b`);
         const pm = pRe.exec(chunk);
         if (!pm) continue;
         const win = chunk.slice(Math.max(0, pm.index - 80), pm.index + 80);
-        if (new RegExp(owner, 'i').test(win)) continue;
+        if (owners.some((o) => new RegExp(o, 'i').test(win))) continue;
         for (const otherName of confirmedVendorNames) {
-          if (otherName === owner) continue;
+          if (owners.includes(otherName)) continue;
           if (new RegExp(`\\b${otherName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(win)) {
-            failures.push(`${path}: "${otherName}" within 80 chars of $${price} (belongs to ${owner}) in "${win.slice(0, 100)}"`);
+            failures.push(`${path}: "${otherName}" within 80 chars of $${formatted} (belongs to ${owners.join(' / ')}) in "${win.slice(0, 100)}"`);
             break;
           }
         }
